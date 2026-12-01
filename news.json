@@ -1,109 +1,245 @@
 {
-  "update_cst": "2026-12-01 18:01:12 北京时间",
+  "update_cst": "2026-12-02 06:01:24 北京时间",
   "total_count": 30,
   "source_stat": {
     "China Buzzing": 10,
-    "The Economist": 2,
-    "Bloomberg": 13,
+    "The Economist": 4,
+    "Bloomberg": 7,
     "Financial Times": 2,
-    "Wall Street Journal": 0,
-    "Reuters": 3
+    "Wall Street Journal": 1,
+    "Reuters": 6
   },
   "china_news": [
     {
       "source": "China Buzzing",
-      "title_en": "中国驳斥美国商业咨询，捍卫涉外法规 - Anadolu Ajansı",
-      "title_cn": "中国驳斥美国商业咨询，捍卫涉外法规 - Anadolu Ajansı",
-      "url": "https://www.aa.com.tr/en/asia-pacific/china-rejects-us-business-advisory-defends-foreign-related-regulations/4143753",
-      "pub_raw": "2026-12-01T09:32:17.000Z",
-      "pub_sort_dt": "2026-12-01 17:32:17"
+      "title_en": "中国国家发改委2026年10天对外投资规则 - CASRAI",
+      "title_cn": "中国国家发改委2026年10天对外投资规则 - CASRAI",
+      "url": "https://casrai.org/news/china-ndrc-outbound-investment-10-day-notice-semiconductor-ai-2026",
+      "pub_raw": "2026-12-01T20:36:52.000Z",
+      "pub_sort_dt": "2026-12-02 04:36:52"
     },
     {
       "source": "China Buzzing",
-      "title_en": "中国离岸信托规则增加家庭纠纷的可能性 - Bloomberg Law News",
-      "title_cn": "中国离岸信托规则增加家庭纠纷的可能性 - Bloomberg Law News",
-      "url": "https://news.bloomberglaw.com/tax-insights-and-commentary/chinas-offshore-trust-rules-raise-potential-for-family-disputes",
-      "pub_raw": "2026-12-01T09:30:00.000Z",
-      "pub_sort_dt": "2026-12-01 17:30:00"
+      "title_en": "联邦大陪审团起诉一名被指控前往密歇根州为中国收集情报的女子 - ClickOnDetroit | WDIV Local 4",
+      "title_cn": "联邦大陪审团的一项起诉被指控前往科罗拉多州为中国收集情报的女子 - ClickOnDetroit | WDIV 本地 4",
+      "url": "https://www.clickondetroit.com/news/local/2026/12/01/federal-grand-jury-charges-woman-accused-of-coming-to-michigan-to-gather-intelligence-for-china/",
+      "pub_raw": "2026-12-01T20:35:43.000Z",
+      "pub_sort_dt": "2026-12-02 04:35:43"
     },
     {
       "source": "China Buzzing",
-      "title_en": "中国十大搅拌槽供应商：面向2027年全球市场的绿色矿业解决方案 - EIN Presswire",
-      "title_cn": "中国十大搅拌槽供应商：面向2027年全球市场的绿色矿业解决方案 - EIN Presswire",
-      "url": "https://www.einpresswire.com/article/959996862/top-10-agitation-tank-suppliers-of-china-green-mining-solutions-for-2027-global-markets",
-      "pub_raw": "2026-12-01T09:04:00.000Z",
-      "pub_sort_dt": "2026-12-01 17:04:00"
+      "title_en": "中国共产党人过于相信股市 - The Economist",
+      "title_cn": "中国共产党人坚信股市 - 经济学人",
+      "url": "https://www.economist.com/finance-and-economics/2026/12/01/chinas-communists-have-too-much-faith-in-the-stock-market",
+      "pub_raw": "2026-12-01T20:29:23.000Z",
+      "pub_sort_dt": "2026-12-02 04:29:23"
     },
     {
       "source": "China Buzzing",
-      "title_en": "美卓通过在中国进行两项重大收购扩大泵业务 - International Mining",
-      "title_cn": "美卓通过在中国进行两项重大收购扩大泵业务 - International Mining",
-      "url": "https://im-mining.com/2026/12/01/metso-expands-pumps-business-with-two-major-acquisitions-in-china/",
-      "pub_raw": "2026-12-01T09:00:36.000Z",
-      "pub_sort_dt": "2026-12-01 17:00:36"
+      "title_en": "观点有 Jensen Huang 也好，没有也罢，中国都面临人工智能问题 - The New York Times",
+      "title_cn": "观点有黄仁勋也好，没有也罢，中国都面临人工智能问题 - 纽约时报",
+      "url": "https://www.nytimes.com/2026/12/01/opinion/international-world/china-ai-jensen-huang-nvidia.html",
+      "pub_raw": "2026-12-01T20:00:06.000Z",
+      "pub_sort_dt": "2026-12-02 04:00:06"
     },
     {
       "source": "China Buzzing",
-      "title_en": "独特设计：高速直升机无人机将在珠海航展亮相 - South China Morning Post",
-      "title_cn": "独特设计：高速直升机无人机将在珠海航展亮相 - South China Morning Post",
-      "url": "https://www.scmp.com/news/china/military/article/3376390/unusual-design-new-high-speed-helicopter-drone-set-be-revealed-zhuhai-air-show",
-      "pub_raw": "2026-12-01T09:00:09.000Z",
-      "pub_sort_dt": "2026-12-01 17:00:09"
+      "title_en": "中国的间谍机构是如何运作的？：Here & Now Anytime - NPR",
+      "title_cn": "中国的间谍机构如何运作？：随时随地 - NPR",
+      "url": "https://www.npr.org/2026/12/01/nx-s1-6060343/how-does-chinas-spy-agency-operate",
+      "pub_raw": "2026-12-01T19:59:56.000Z",
+      "pub_sort_dt": "2026-12-02 03:59:56"
     },
     {
       "source": "China Buzzing",
-      "title_en": "成本上升，台湾服务器制造商重返中国 - digitimes",
-      "title_cn": "成本上升，台湾服务器制造商重返中国 - digitimes",
-      "url": "https://www.digitimes.com/news/a20261201VL222/taiwan-manufacturing-production-2026-hardware.html",
-      "pub_raw": "2026-12-01T08:55:00.000Z",
-      "pub_sort_dt": "2026-12-01 16:55:00"
+      "title_en": "中国担心沦为美国政治斗争的牺牲品 - The Economist",
+      "title_cn": "中国担心沦为美国政治斗争的牺牲品 - 《经济学人》",
+      "url": "https://www.economist.com/international/2026/12/01/china-fears-being-caught-in-the-crossfire-of-american-politics",
+      "pub_raw": "2026-12-01T19:56:34.000Z",
+      "pub_sort_dt": "2026-12-02 03:56:34"
     },
     {
       "source": "China Buzzing",
-      "title_en": "超越全球第二大进口市场：中国不断扩大的需求如何推动全球增长？ - People's Daily Online",
-      "title_cn": "超越全球第二大进口市场：中国不断扩大的需求如何推动全球增长？ - People's Daily Online",
-      "url": "https://en.people.cn/n3/2026/1201/c90000-20525031.html",
-      "pub_raw": "2026-12-01T08:49:00.000Z",
-      "pub_sort_dt": "2026-12-01 16:49:00"
+      "title_en": "Nvidia风波加剧中国采取报复行动的风险。以下是需要关注的方面。 - Barron's",
+      "title_cn": "Nvidia风波加强中国采取报复行动的风险。以下是需要关注的方面。 - Barron's",
+      "url": "https://www.barrons.com/articles/nvidia-fallout-china-retaliation-risk-f8617ebd",
+      "pub_raw": "2026-12-01T19:09:00.000Z",
+      "pub_sort_dt": "2026-12-02 03:09:00"
     },
     {
       "source": "China Buzzing",
-      "title_en": "Lexus在中国失去定价能力，车商纷纷退缩 - Jiemian.com",
-      "title_cn": "Lexus在中国失去定价能力，车商纷纷退缩 - Jiemian.com",
-      "url": "https://m.jiemian.com/article/15395504.html",
-      "pub_raw": "2026-12-01T08:43:35.000Z",
-      "pub_sort_dt": "2026-12-01 16:43:35"
+      "title_en": "随着北京在科技和清洁能源领域取得全球领先地位，欧洲如何被中国甩在后面 - EUobserver",
+      "title_cn": "随着北京在科技和清洁能源领域取得全球领先地位，中国如何被甩在后面 - EUobserver",
+      "url": "https://euobserver.com/252930/how-europe-got-derailed-by-china-as-beijing-takes-global-lead-on-technology-and-clean-energy/",
+      "pub_raw": "2026-12-01T19:00:00.000Z",
+      "pub_sort_dt": "2026-12-02 03:00:00"
     },
     {
       "source": "China Buzzing",
-      "title_en": "中国将对49个国家的免签政策延期 - DW.com",
-      "title_cn": "中国将对49个国家的免签政策延期 - DW.com",
-      "url": "https://www.dw.com/en/china-extends-visa-free-policy-for-49-countries-including-germany/a-80103191",
-      "pub_raw": "2026-12-01T08:32:54.000Z",
-      "pub_sort_dt": "2026-12-01 16:32:54"
+      "title_en": "拜耳向中国工厂投资5.5亿美元，最高向翰森ADC投资32.5亿美元 - BioWorld News",
+      "title_cn": "拜耳向中国工厂投资5.5亿美元，最高向约翰森ADC投资32.5亿美元 - BioWorld News",
+      "url": "https://www.bioworld.com/articles/735732-bayer-puts-550m-in-china-facility-up-to-325b-for-hansoh-adc",
+      "pub_raw": "2026-12-01T18:57:36.000Z",
+      "pub_sort_dt": "2026-12-02 02:57:36"
     },
     {
       "source": "China Buzzing",
-      "title_en": "智库称，中国原油进口量将在2027年反弹，但将错过峰值 - The China-Global South Project",
-      "title_cn": "智库称，中国原油进口量将在2027年反弹，但将错过峰值 - The China-Global South Project",
-      "url": "https://chinaglobalsouth.com/2026/12/01/china-crude-oil-imports-2027-forecast/",
-      "pub_raw": "2026-12-01T08:12:50.000Z",
-      "pub_sort_dt": "2026-12-01 16:12:50"
+      "title_en": "中国 Space Origin 获得数千万元人民币种子轮融资 - Dealroom",
+      "title_cn": "中国太空起源获得数千万元种子轮融资 - Dealroom",
+      "url": "https://app.dealroom.co/news/note/china-s-space-origin-raises-tens-of-millions-of-yuan-in-seed-funding",
+      "pub_raw": "2026-12-01T18:48:31.000Z",
+      "pub_sort_dt": "2026-12-02 02:48:31"
     }
   ],
   "media_news": [
     {
+      "source": "The Economist",
+      "title_en": "中国共产党人对股市过于有信心",
+      "title_cn": "中国共产党人对股市过剩有信心",
+      "url": "https://www.economist.com/finance-and-economics/2026/12/01/chinas-communists-have-too-much-faith-in-the-stock-market",
+      "pub_raw": "2026-12-01T21:19:39.781Z",
+      "pub_sort_dt": "2026-12-02 05:19:39"
+    },
+    {
+      "source": "The Economist",
+      "title_en": "中国担心成为美国政治交锋的牺牲品",
+      "title_cn": "中国担心成为美国政治交锋的牺牲品",
+      "url": "https://www.economist.com/international/2026/12/01/china-fears-being-caught-in-the-crossfire-of-american-politics",
+      "pub_raw": "2026-12-01T20:47:36.737Z",
+      "pub_sort_dt": "2026-12-02 04:47:36"
+    },
+    {
+      "source": "Reuters",
+      "title_en": "中国称美国商业风险咨询歪曲事实",
+      "title_cn": "中国称美国商业风险咨询歪曲事实",
+      "url": "https://reut.rs/48TtlVP",
+      "pub_raw": "2026-12-01T19:11:51.811Z",
+      "pub_sort_dt": "2026-12-02 03:11:51"
+    },
+    {
+      "source": "Reuters",
+      "title_en": "英伟达黄仁勋称，在与艾丽丝·黄接触期间，他不认为她是中国间谍",
+      "title_cn": "英伟达黄仁勋称，在与艾丽丝·黄接触期间，他不认为她是中国间谍",
+      "url": "https://reut.rs/4f3aDi6",
+      "pub_raw": "2026-12-01T18:39:42.709Z",
+      "pub_sort_dt": "2026-12-02 02:39:42"
+    },
+    {
+      "source": "The Economist",
+      "title_en": "美国新的芯片管制将对中国人工智能产业造成沉重打击",
+      "title_cn": "美国新的芯片计算将对中国人工智能产业造成沉重打击",
+      "url": "https://www.economist.com/business/2026/12/01/americas-new-chip-controls-will-hit-chinas-ai-industry-hard",
+      "pub_raw": "2026-12-01T18:07:50.035Z",
+      "pub_sort_dt": "2026-12-02 02:07:50"
+    },
+    {
       "source": "Bloomberg",
-      "title_en": "中国国家主席习近平欢迎对朝鲜进行国事访问的金正恩",
-      "title_cn": "中国国家主席习近平欢迎对朝鲜进行国事访问的金正恩",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-30/kim-jong-un-heads-to-china-for-state-visit-at-xi-s-invitation",
-      "pub_raw": "2026-12-01T09:19:46.757Z",
-      "pub_sort_dt": "2026-12-01 17:19:46"
+      "title_en": "莫雷诺称，下周将对禁止中国汽车的法案进行投票",
+      "title_cn": "莫雷诺称，下周将禁止中国汽车的法案进行投票",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/bill-to-ban-chinese-cars-headed-for-vote-next-week-moreno-says",
+      "pub_raw": "2026-12-01T16:47:43.227Z",
+      "pub_sort_dt": "2026-12-02 00:47:43"
+    },
+    {
+      "source": "Wall Street Journal",
+      "title_en": "金正恩抵达北京，手中筹码比以往任何时候都多",
+      "title_cn": "金正恩北京，筹码比以往任何时候都多",
+      "url": "https://on.wsj.com/4jaMOHv",
+      "pub_raw": "2026-12-01T16:47:42.199Z",
+      "pub_sort_dt": "2026-12-02 00:47:42"
+    },
+    {
+      "source": "Financial Times",
+      "title_en": "英国因中国安保人员疑似使用电击枪召见中国大使",
+      "title_cn": "英国因中国安保人员疑似使用电击枪召见中国大使",
+      "url": "https://www.ft.com/content/c2955d86-143c-471e-8e0a-78293103c9b0?syn-25a6b1a6=1",
+      "pub_raw": "2026-12-01T16:15:38.635Z",
+      "pub_sort_dt": "2026-12-02 00:15:38"
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "中国驳斥美国商业风险警告，称限制措施损害企业",
+      "title_cn": "中国驳斥美国商业风险警告，称限制措施损害企业",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/china-rejects-us-business-risk-warning-says-curbs-hurt-firms",
+      "pub_raw": "2026-12-01T14:55:43.731Z",
+      "pub_sort_dt": "2026-12-01 22:55:43"
+    },
+    {
+      "source": "Reuters",
+      "title_en": "Nvidia的黄仁勋称，他不相信黄爱丽丝是中国情报人员",
+      "title_cn": "Nvidia的黄仁勋称，他不相信黄爱丽丝是中国情报人员",
+      "url": "https://reut.rs/4f8an1a",
+      "pub_raw": "2026-12-01T14:39:48.836Z",
+      "pub_sort_dt": "2026-12-01 22:39:48"
+    },
+    {
+      "source": "Reuters",
+      "title_en": "希腊机构称，中国团体可能是针对政府部门发动网络攻击的幕后黑手",
+      "title_cn": "希腊机构称，中国团体可能是针对政府部门发起网络攻击的幕后黑手",
+      "url": "https://reut.rs/4lkMwPE",
+      "pub_raw": "2026-12-01T14:07:39.299Z",
+      "pub_sort_dt": "2026-12-01 22:07:39"
+    },
+    {
+      "source": "Financial Times",
+      "title_en": "黄仁勋称，他没有向涉嫌为中国从事间谍活动的人提供敏感信息",
+      "title_cn": "黄仁勋称，他没有向涉嫌为中国从事间谍活动的人提供敏感信息",
+      "url": "https://www.ft.com/content/b13343d9-0394-4a01-b904-4ac3cb0236a7?syn-25a6b1a6=1",
+      "pub_raw": "2026-12-01T14:07:39.264Z",
+      "pub_sort_dt": "2026-12-01 22:07:39"
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "忘掉“格林斯潘看跌期权”吧。中国展示了什么才是真正的市场支持",
+      "title_cn": "忘掉“格林斯潘看跌选项”吧。中国展示的内容才是真正的市场支持",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-01/forget-the-greenspan-put-china-shows-what-real-market-support-is",
+      "pub_raw": "2026-12-01T12:15:45.001Z",
+      "pub_sort_dt": "2026-12-01 20:15:45"
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "习近平的机器人管控向特朗普表明，中国手中有牌可打",
+      "title_cn": "习近平的机器人管控向特朗普表演，中国手里有牌可打",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/xi-s-robot-curbs-show-trump-that-china-has-more-cards-to-play",
+      "pub_raw": "2026-12-01T11:27:35.909Z",
+      "pub_sort_dt": "2026-12-01 19:27:35"
+    },
+    {
+      "source": "The Economist",
+      "title_en": "《战情室》通讯：中国不断变化的核战略",
+      "title_cn": "《战情室》通讯：中国不断变化的核战略",
+      "url": "https://www.economist.com/china/2026/12/01/the-war-room-newsletter-chinas-shifting-nuclear-strategy",
+      "pub_raw": "2026-12-01T11:11:37.528Z",
+      "pub_sort_dt": "2026-12-01 19:11:37"
+    },
+    {
+      "source": "Reuters",
+      "title_en": "丰田和现代面临被针对中国的“欧洲制造”规则挤压的风险",
+      "title_cn": "丰田和现代面临被针对中国的“欧洲制造”规则挤压的风险",
+      "url": "https://reut.rs/4zSTSgO",
+      "pub_raw": "2026-12-01T11:11:37.446Z",
+      "pub_sort_dt": "2026-12-01 19:11:37"
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "中国经济放缓蔓延至出口商，显示增长势头进一步减弱",
+      "title_cn": "中国经济放缓至出口商，显示增长势头进一步减弱",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/china-manufacturing-gauge-shows-slowest-activity-in-three-months",
+      "pub_raw": "2026-12-01T10:23:39.820Z",
+      "pub_sort_dt": "2026-12-01 18:23:39"
+    },
+    {
+      "source": "Reuters",
+      "title_en": "中国将免签政策延长至2028年底",
+      "title_cn": "中国将免签政策延长至2028年底",
+      "url": "https://reut.rs/4l4ma4z",
+      "pub_raw": "2026-12-01T10:07:51.632Z",
+      "pub_sort_dt": "2026-12-01 18:07:51"
     },
     {
       "source": "Bloomberg",
       "title_en": "中国地方政府融资平台债券发行遇冷后提高收益率",
-      "title_cn": "中国地方政府融资平台债券发行遇冷后提高收益率",
+      "title_cn": "中国一系列融资平台债券发行遇冷后提高",
       "url": "https://www.bloomberg.com/news/articles/2026-12-01/chinese-lgfv-offers-higher-yield-after-bond-sale-falls-through",
       "pub_raw": "2026-12-01T08:47:31.325Z",
       "pub_sort_dt": "2026-12-01 16:47:31"
@@ -111,241 +247,241 @@
     {
       "source": "Bloomberg",
       "title_en": "台湾反对派在选举失利仅两天后访问北京",
-      "title_cn": "台湾反对派在选举失利仅两天后访问北京",
+      "title_cn": "台湾反对派在选举中失利仅两天后访问北京",
       "url": "https://www.bloomberg.com/news/articles/2026-11-30/china-seeks-closer-ties-with-taiwan-opposition-after-election",
       "pub_raw": "2026-12-01T08:47:31.311Z",
       "pub_sort_dt": "2026-12-01 16:47:31"
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "LVMH任命路易威登新任CEO，应对中国市场低迷",
-      "title_cn": "LVMH任命路易威登新任CEO，应对中国市场低迷",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-30/lvmh-appoints-deputy-damien-bertrand-as-louis-vuitton-s-ceo",
-      "pub_raw": "2026-12-01T08:32:11.454Z",
-      "pub_sort_dt": "2026-12-01 16:32:11"
-    },
-    {
-      "source": "Reuters",
-      "title_en": "朝鲜金正恩乘坐装甲列车抵达北京进行国事访问",
-      "title_cn": "朝鲜金正恩乘坐装甲列车抵达北京进行国事访问",
-      "url": "https://reut.rs/3X5IX61",
-      "pub_raw": "2026-12-01T08:32:11.423Z",
-      "pub_sort_dt": "2026-12-01 16:32:11"
-    },
-    {
-      "source": "Reuters",
-      "title_en": "来自朝鲜的慢速列车：金正恩如何前往中国",
-      "title_cn": "来自朝鲜的慢速列车：金正恩如何前往中国",
-      "url": "https://reut.rs/4jlFfMT",
-      "pub_raw": "2026-12-01T08:32:11.419Z",
-      "pub_sort_dt": "2026-12-01 16:32:11"
-    },
-    {
-      "source": "Reuters",
-      "title_en": "民间PMI显示，中国工厂活动扩张速度为3个月来最慢",
-      "title_cn": "民间PMI显示，中国工厂活动扩张速度为3个月来最慢",
-      "url": "https://reut.rs/4zWuiYv",
-      "pub_raw": "2026-12-01T07:59:34.474Z",
-      "pub_sort_dt": "2026-12-01 15:59:34"
-    },
-    {
-      "source": "Financial Times",
-      "title_en": "上海市委书记神秘落马",
-      "title_cn": "上海市委书记神秘落马",
-      "url": "https://www.ft.com/content/f40035b1-c9ad-4ae5-972f-78a03acb7cd9?syn-25a6b1a6=1",
-      "pub_raw": "2026-12-01T07:23:12.731Z",
-      "pub_sort_dt": "2026-12-01 15:23:12"
-    },
-    {
-      "source": "Financial Times",
-      "title_en": "在美国新的芯片管制措施出台之际，Nscale与中国的人工智能交易面临审查",
-      "title_cn": "在美国新的芯片管制措施出台之际，Nscale与中国的人工智能交易面临审查",
-      "url": "https://www.ft.com/content/29cbb76b-4482-4515-913b-3f0fb090f20f?syn-25a6b1a6=1",
-      "pub_raw": "2026-12-01T05:19:56.972Z",
-      "pub_sort_dt": "2026-12-01 13:19:56"
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "中国限制峰会期间出行，澳门博彩业低迷持续",
-      "title_cn": "中国限制峰会期间出行，澳门博彩业低迷持续",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-01/macau-gaming-slump-extends-as-china-curbs-travel-for-summit",
-      "pub_raw": "2026-12-01T05:03:54.766Z",
-      "pub_sort_dt": "2026-12-01 13:03:54"
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "交易员关注新一轮刺激措施，中国房地产股大涨",
-      "title_cn": "交易员关注新一轮刺激措施，中国房地产股大涨",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-01/chinese-property-stocks-soar-as-traders-eye-fresh-stimulus",
-      "pub_raw": "2026-12-01T04:47:55.617Z",
-      "pub_sort_dt": "2026-12-01 12:47:55"
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "中国股票融资买入额创2024年以来最快增速",
-      "title_cn": "中国股票融资买入额创2024年以来最快增速",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-01/chinese-stock-margin-purchases-rise-at-fastest-pace-since-2024",
-      "pub_raw": "2026-12-01T04:02:01.071Z",
-      "pub_sort_dt": "2026-12-01 12:02:01"
-    },
-    {
-      "source": "The Economist",
-      "title_en": "中国的人工智能创业者正试图离开中国",
-      "title_cn": "中国的人工智能创业者正试图离开中国",
-      "url": "https://www.economist.com/china/2026/11/30/chinas-ai-entrepreneurs-are-trying-to-leave-the-country",
-      "pub_raw": "2026-12-01T03:20:28.324Z",
-      "pub_sort_dt": "2026-12-01 11:20:28"
-    },
-    {
-      "source": "The Economist",
-      "title_en": "台湾执政党在地方选举中取得进展",
-      "title_cn": "台湾执政党在地方选举中取得进展",
-      "url": "https://www.economist.com/asia/2026/11/29/taiwans-ruling-party-gains-ground-in-local-elections",
-      "pub_raw": "2026-12-01T03:20:28.125Z",
-      "pub_sort_dt": "2026-12-01 11:20:28"
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "中国经济放缓蔓延至出口商，工厂疲软态势加剧",
-      "title_cn": "中国经济放缓蔓延至出口商，工厂疲软态势加剧",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-01/china-manufacturing-gauge-shows-slowest-activity-in-three-months",
-      "pub_raw": "2026-12-01T03:20:28.035Z",
-      "pub_sort_dt": "2026-12-01 11:20:28"
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "中国如何管理人民币：汇率与货币工具解析",
-      "title_cn": "中国如何管理人民币：汇率与货币工具解析",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-01/how-china-manages-the-yuan-exchange-rates-currency-tools-explained",
-      "pub_raw": "2026-12-01T03:20:28.032Z",
-      "pub_sort_dt": "2026-12-01 11:20:28"
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "英国部长访问中国和香港，或与欧盟产生摩擦",
-      "title_cn": "英国部长访问中国和香港，或与欧盟产生摩擦",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-01/uk-minister-s-trip-to-china-hong-kong-risks-friction-with-eu",
-      "pub_raw": "2026-12-01T03:20:28.005Z",
-      "pub_sort_dt": "2026-12-01 11:20:28"
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "美国就中国发布商业警示，新规重塑供应链",
-      "title_cn": "美国就中国发布商业警示，新规重塑供应链",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-30/us-warns-on-rising-china-risks-as-new-rules-target-supply-chains",
-      "pub_raw": "2026-12-01T03:20:27.888Z",
-      "pub_sort_dt": "2026-12-01 11:20:27"
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "中国打击跨境赌博以遏制资本外逃",
-      "title_cn": "中国打击跨境赌博以遏制资本外逃",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-30/china-cracks-down-on-cross-border-betting-to-curb-capital-flight",
-      "pub_raw": "2026-12-01T03:20:27.791Z",
-      "pub_sort_dt": "2026-12-01 11:20:27"
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "出于安全担忧，中国限制人形机器人出口",
-      "title_cn": "出于安全担忧，中国限制人形机器人出口",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-30/china-curbs-some-humanoid-robot-exports-over-security-concerns",
-      "pub_raw": "2026-12-01T03:20:27.739Z",
-      "pub_sort_dt": "2026-12-01 11:20:27"
     }
   ],
   "news": [
     {
       "source": "China Buzzing",
-      "title_en": "中国驳斥美国商业咨询，捍卫涉外法规 - Anadolu Ajansı",
-      "title_cn": "中国驳斥美国商业咨询，捍卫涉外法规 - Anadolu Ajansı",
-      "url": "https://www.aa.com.tr/en/asia-pacific/china-rejects-us-business-advisory-defends-foreign-related-regulations/4143753",
-      "pub_raw": "2026-12-01T09:32:17.000Z",
-      "pub_sort_dt": "2026-12-01 17:32:17"
+      "title_en": "中国国家发改委2026年10天对外投资规则 - CASRAI",
+      "title_cn": "中国国家发改委2026年10天对外投资规则 - CASRAI",
+      "url": "https://casrai.org/news/china-ndrc-outbound-investment-10-day-notice-semiconductor-ai-2026",
+      "pub_raw": "2026-12-01T20:36:52.000Z",
+      "pub_sort_dt": "2026-12-02 04:36:52"
     },
     {
       "source": "China Buzzing",
-      "title_en": "中国离岸信托规则增加家庭纠纷的可能性 - Bloomberg Law News",
-      "title_cn": "中国离岸信托规则增加家庭纠纷的可能性 - Bloomberg Law News",
-      "url": "https://news.bloomberglaw.com/tax-insights-and-commentary/chinas-offshore-trust-rules-raise-potential-for-family-disputes",
-      "pub_raw": "2026-12-01T09:30:00.000Z",
-      "pub_sort_dt": "2026-12-01 17:30:00"
+      "title_en": "联邦大陪审团起诉一名被指控前往密歇根州为中国收集情报的女子 - ClickOnDetroit | WDIV Local 4",
+      "title_cn": "联邦大陪审团的一项起诉被指控前往科罗拉多州为中国收集情报的女子 - ClickOnDetroit | WDIV 本地 4",
+      "url": "https://www.clickondetroit.com/news/local/2026/12/01/federal-grand-jury-charges-woman-accused-of-coming-to-michigan-to-gather-intelligence-for-china/",
+      "pub_raw": "2026-12-01T20:35:43.000Z",
+      "pub_sort_dt": "2026-12-02 04:35:43"
     },
     {
       "source": "China Buzzing",
-      "title_en": "中国十大搅拌槽供应商：面向2027年全球市场的绿色矿业解决方案 - EIN Presswire",
-      "title_cn": "中国十大搅拌槽供应商：面向2027年全球市场的绿色矿业解决方案 - EIN Presswire",
-      "url": "https://www.einpresswire.com/article/959996862/top-10-agitation-tank-suppliers-of-china-green-mining-solutions-for-2027-global-markets",
-      "pub_raw": "2026-12-01T09:04:00.000Z",
-      "pub_sort_dt": "2026-12-01 17:04:00"
+      "title_en": "中国共产党人过于相信股市 - The Economist",
+      "title_cn": "中国共产党人坚信股市 - 经济学人",
+      "url": "https://www.economist.com/finance-and-economics/2026/12/01/chinas-communists-have-too-much-faith-in-the-stock-market",
+      "pub_raw": "2026-12-01T20:29:23.000Z",
+      "pub_sort_dt": "2026-12-02 04:29:23"
     },
     {
       "source": "China Buzzing",
-      "title_en": "美卓通过在中国进行两项重大收购扩大泵业务 - International Mining",
-      "title_cn": "美卓通过在中国进行两项重大收购扩大泵业务 - International Mining",
-      "url": "https://im-mining.com/2026/12/01/metso-expands-pumps-business-with-two-major-acquisitions-in-china/",
-      "pub_raw": "2026-12-01T09:00:36.000Z",
-      "pub_sort_dt": "2026-12-01 17:00:36"
+      "title_en": "观点有 Jensen Huang 也好，没有也罢，中国都面临人工智能问题 - The New York Times",
+      "title_cn": "观点有黄仁勋也好，没有也罢，中国都面临人工智能问题 - 纽约时报",
+      "url": "https://www.nytimes.com/2026/12/01/opinion/international-world/china-ai-jensen-huang-nvidia.html",
+      "pub_raw": "2026-12-01T20:00:06.000Z",
+      "pub_sort_dt": "2026-12-02 04:00:06"
     },
     {
       "source": "China Buzzing",
-      "title_en": "独特设计：高速直升机无人机将在珠海航展亮相 - South China Morning Post",
-      "title_cn": "独特设计：高速直升机无人机将在珠海航展亮相 - South China Morning Post",
-      "url": "https://www.scmp.com/news/china/military/article/3376390/unusual-design-new-high-speed-helicopter-drone-set-be-revealed-zhuhai-air-show",
-      "pub_raw": "2026-12-01T09:00:09.000Z",
-      "pub_sort_dt": "2026-12-01 17:00:09"
+      "title_en": "中国的间谍机构是如何运作的？：Here & Now Anytime - NPR",
+      "title_cn": "中国的间谍机构如何运作？：随时随地 - NPR",
+      "url": "https://www.npr.org/2026/12/01/nx-s1-6060343/how-does-chinas-spy-agency-operate",
+      "pub_raw": "2026-12-01T19:59:56.000Z",
+      "pub_sort_dt": "2026-12-02 03:59:56"
     },
     {
       "source": "China Buzzing",
-      "title_en": "成本上升，台湾服务器制造商重返中国 - digitimes",
-      "title_cn": "成本上升，台湾服务器制造商重返中国 - digitimes",
-      "url": "https://www.digitimes.com/news/a20261201VL222/taiwan-manufacturing-production-2026-hardware.html",
-      "pub_raw": "2026-12-01T08:55:00.000Z",
-      "pub_sort_dt": "2026-12-01 16:55:00"
+      "title_en": "中国担心沦为美国政治斗争的牺牲品 - The Economist",
+      "title_cn": "中国担心沦为美国政治斗争的牺牲品 - 《经济学人》",
+      "url": "https://www.economist.com/international/2026/12/01/china-fears-being-caught-in-the-crossfire-of-american-politics",
+      "pub_raw": "2026-12-01T19:56:34.000Z",
+      "pub_sort_dt": "2026-12-02 03:56:34"
     },
     {
       "source": "China Buzzing",
-      "title_en": "超越全球第二大进口市场：中国不断扩大的需求如何推动全球增长？ - People's Daily Online",
-      "title_cn": "超越全球第二大进口市场：中国不断扩大的需求如何推动全球增长？ - People's Daily Online",
-      "url": "https://en.people.cn/n3/2026/1201/c90000-20525031.html",
-      "pub_raw": "2026-12-01T08:49:00.000Z",
-      "pub_sort_dt": "2026-12-01 16:49:00"
+      "title_en": "Nvidia风波加剧中国采取报复行动的风险。以下是需要关注的方面。 - Barron's",
+      "title_cn": "Nvidia风波加强中国采取报复行动的风险。以下是需要关注的方面。 - Barron's",
+      "url": "https://www.barrons.com/articles/nvidia-fallout-china-retaliation-risk-f8617ebd",
+      "pub_raw": "2026-12-01T19:09:00.000Z",
+      "pub_sort_dt": "2026-12-02 03:09:00"
     },
     {
       "source": "China Buzzing",
-      "title_en": "Lexus在中国失去定价能力，车商纷纷退缩 - Jiemian.com",
-      "title_cn": "Lexus在中国失去定价能力，车商纷纷退缩 - Jiemian.com",
-      "url": "https://m.jiemian.com/article/15395504.html",
-      "pub_raw": "2026-12-01T08:43:35.000Z",
-      "pub_sort_dt": "2026-12-01 16:43:35"
+      "title_en": "随着北京在科技和清洁能源领域取得全球领先地位，欧洲如何被中国甩在后面 - EUobserver",
+      "title_cn": "随着北京在科技和清洁能源领域取得全球领先地位，中国如何被甩在后面 - EUobserver",
+      "url": "https://euobserver.com/252930/how-europe-got-derailed-by-china-as-beijing-takes-global-lead-on-technology-and-clean-energy/",
+      "pub_raw": "2026-12-01T19:00:00.000Z",
+      "pub_sort_dt": "2026-12-02 03:00:00"
     },
     {
       "source": "China Buzzing",
-      "title_en": "中国将对49个国家的免签政策延期 - DW.com",
-      "title_cn": "中国将对49个国家的免签政策延期 - DW.com",
-      "url": "https://www.dw.com/en/china-extends-visa-free-policy-for-49-countries-including-germany/a-80103191",
-      "pub_raw": "2026-12-01T08:32:54.000Z",
-      "pub_sort_dt": "2026-12-01 16:32:54"
+      "title_en": "拜耳向中国工厂投资5.5亿美元，最高向翰森ADC投资32.5亿美元 - BioWorld News",
+      "title_cn": "拜耳向中国工厂投资5.5亿美元，最高向约翰森ADC投资32.5亿美元 - BioWorld News",
+      "url": "https://www.bioworld.com/articles/735732-bayer-puts-550m-in-china-facility-up-to-325b-for-hansoh-adc",
+      "pub_raw": "2026-12-01T18:57:36.000Z",
+      "pub_sort_dt": "2026-12-02 02:57:36"
     },
     {
       "source": "China Buzzing",
-      "title_en": "智库称，中国原油进口量将在2027年反弹，但将错过峰值 - The China-Global South Project",
-      "title_cn": "智库称，中国原油进口量将在2027年反弹，但将错过峰值 - The China-Global South Project",
-      "url": "https://chinaglobalsouth.com/2026/12/01/china-crude-oil-imports-2027-forecast/",
-      "pub_raw": "2026-12-01T08:12:50.000Z",
-      "pub_sort_dt": "2026-12-01 16:12:50"
+      "title_en": "中国 Space Origin 获得数千万元人民币种子轮融资 - Dealroom",
+      "title_cn": "中国太空起源获得数千万元种子轮融资 - Dealroom",
+      "url": "https://app.dealroom.co/news/note/china-s-space-origin-raises-tens-of-millions-of-yuan-in-seed-funding",
+      "pub_raw": "2026-12-01T18:48:31.000Z",
+      "pub_sort_dt": "2026-12-02 02:48:31"
+    },
+    {
+      "source": "The Economist",
+      "title_en": "中国共产党人对股市过于有信心",
+      "title_cn": "中国共产党人对股市过剩有信心",
+      "url": "https://www.economist.com/finance-and-economics/2026/12/01/chinas-communists-have-too-much-faith-in-the-stock-market",
+      "pub_raw": "2026-12-01T21:19:39.781Z",
+      "pub_sort_dt": "2026-12-02 05:19:39"
+    },
+    {
+      "source": "The Economist",
+      "title_en": "中国担心成为美国政治交锋的牺牲品",
+      "title_cn": "中国担心成为美国政治交锋的牺牲品",
+      "url": "https://www.economist.com/international/2026/12/01/china-fears-being-caught-in-the-crossfire-of-american-politics",
+      "pub_raw": "2026-12-01T20:47:36.737Z",
+      "pub_sort_dt": "2026-12-02 04:47:36"
+    },
+    {
+      "source": "Reuters",
+      "title_en": "中国称美国商业风险咨询歪曲事实",
+      "title_cn": "中国称美国商业风险咨询歪曲事实",
+      "url": "https://reut.rs/48TtlVP",
+      "pub_raw": "2026-12-01T19:11:51.811Z",
+      "pub_sort_dt": "2026-12-02 03:11:51"
+    },
+    {
+      "source": "Reuters",
+      "title_en": "英伟达黄仁勋称，在与艾丽丝·黄接触期间，他不认为她是中国间谍",
+      "title_cn": "英伟达黄仁勋称，在与艾丽丝·黄接触期间，他不认为她是中国间谍",
+      "url": "https://reut.rs/4f3aDi6",
+      "pub_raw": "2026-12-01T18:39:42.709Z",
+      "pub_sort_dt": "2026-12-02 02:39:42"
+    },
+    {
+      "source": "The Economist",
+      "title_en": "美国新的芯片管制将对中国人工智能产业造成沉重打击",
+      "title_cn": "美国新的芯片计算将对中国人工智能产业造成沉重打击",
+      "url": "https://www.economist.com/business/2026/12/01/americas-new-chip-controls-will-hit-chinas-ai-industry-hard",
+      "pub_raw": "2026-12-01T18:07:50.035Z",
+      "pub_sort_dt": "2026-12-02 02:07:50"
     },
     {
       "source": "Bloomberg",
-      "title_en": "中国国家主席习近平欢迎对朝鲜进行国事访问的金正恩",
-      "title_cn": "中国国家主席习近平欢迎对朝鲜进行国事访问的金正恩",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-30/kim-jong-un-heads-to-china-for-state-visit-at-xi-s-invitation",
-      "pub_raw": "2026-12-01T09:19:46.757Z",
-      "pub_sort_dt": "2026-12-01 17:19:46"
+      "title_en": "莫雷诺称，下周将对禁止中国汽车的法案进行投票",
+      "title_cn": "莫雷诺称，下周将禁止中国汽车的法案进行投票",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/bill-to-ban-chinese-cars-headed-for-vote-next-week-moreno-says",
+      "pub_raw": "2026-12-01T16:47:43.227Z",
+      "pub_sort_dt": "2026-12-02 00:47:43"
+    },
+    {
+      "source": "Wall Street Journal",
+      "title_en": "金正恩抵达北京，手中筹码比以往任何时候都多",
+      "title_cn": "金正恩北京，筹码比以往任何时候都多",
+      "url": "https://on.wsj.com/4jaMOHv",
+      "pub_raw": "2026-12-01T16:47:42.199Z",
+      "pub_sort_dt": "2026-12-02 00:47:42"
+    },
+    {
+      "source": "Financial Times",
+      "title_en": "英国因中国安保人员疑似使用电击枪召见中国大使",
+      "title_cn": "英国因中国安保人员疑似使用电击枪召见中国大使",
+      "url": "https://www.ft.com/content/c2955d86-143c-471e-8e0a-78293103c9b0?syn-25a6b1a6=1",
+      "pub_raw": "2026-12-01T16:15:38.635Z",
+      "pub_sort_dt": "2026-12-02 00:15:38"
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "中国驳斥美国商业风险警告，称限制措施损害企业",
+      "title_cn": "中国驳斥美国商业风险警告，称限制措施损害企业",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/china-rejects-us-business-risk-warning-says-curbs-hurt-firms",
+      "pub_raw": "2026-12-01T14:55:43.731Z",
+      "pub_sort_dt": "2026-12-01 22:55:43"
+    },
+    {
+      "source": "Reuters",
+      "title_en": "Nvidia的黄仁勋称，他不相信黄爱丽丝是中国情报人员",
+      "title_cn": "Nvidia的黄仁勋称，他不相信黄爱丽丝是中国情报人员",
+      "url": "https://reut.rs/4f8an1a",
+      "pub_raw": "2026-12-01T14:39:48.836Z",
+      "pub_sort_dt": "2026-12-01 22:39:48"
+    },
+    {
+      "source": "Reuters",
+      "title_en": "希腊机构称，中国团体可能是针对政府部门发动网络攻击的幕后黑手",
+      "title_cn": "希腊机构称，中国团体可能是针对政府部门发起网络攻击的幕后黑手",
+      "url": "https://reut.rs/4lkMwPE",
+      "pub_raw": "2026-12-01T14:07:39.299Z",
+      "pub_sort_dt": "2026-12-01 22:07:39"
+    },
+    {
+      "source": "Financial Times",
+      "title_en": "黄仁勋称，他没有向涉嫌为中国从事间谍活动的人提供敏感信息",
+      "title_cn": "黄仁勋称，他没有向涉嫌为中国从事间谍活动的人提供敏感信息",
+      "url": "https://www.ft.com/content/b13343d9-0394-4a01-b904-4ac3cb0236a7?syn-25a6b1a6=1",
+      "pub_raw": "2026-12-01T14:07:39.264Z",
+      "pub_sort_dt": "2026-12-01 22:07:39"
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "忘掉“格林斯潘看跌期权”吧。中国展示了什么才是真正的市场支持",
+      "title_cn": "忘掉“格林斯潘看跌选项”吧。中国展示的内容才是真正的市场支持",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-01/forget-the-greenspan-put-china-shows-what-real-market-support-is",
+      "pub_raw": "2026-12-01T12:15:45.001Z",
+      "pub_sort_dt": "2026-12-01 20:15:45"
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "习近平的机器人管控向特朗普表明，中国手中有牌可打",
+      "title_cn": "习近平的机器人管控向特朗普表演，中国手里有牌可打",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/xi-s-robot-curbs-show-trump-that-china-has-more-cards-to-play",
+      "pub_raw": "2026-12-01T11:27:35.909Z",
+      "pub_sort_dt": "2026-12-01 19:27:35"
+    },
+    {
+      "source": "The Economist",
+      "title_en": "《战情室》通讯：中国不断变化的核战略",
+      "title_cn": "《战情室》通讯：中国不断变化的核战略",
+      "url": "https://www.economist.com/china/2026/12/01/the-war-room-newsletter-chinas-shifting-nuclear-strategy",
+      "pub_raw": "2026-12-01T11:11:37.528Z",
+      "pub_sort_dt": "2026-12-01 19:11:37"
+    },
+    {
+      "source": "Reuters",
+      "title_en": "丰田和现代面临被针对中国的“欧洲制造”规则挤压的风险",
+      "title_cn": "丰田和现代面临被针对中国的“欧洲制造”规则挤压的风险",
+      "url": "https://reut.rs/4zSTSgO",
+      "pub_raw": "2026-12-01T11:11:37.446Z",
+      "pub_sort_dt": "2026-12-01 19:11:37"
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "中国经济放缓蔓延至出口商，显示增长势头进一步减弱",
+      "title_cn": "中国经济放缓至出口商，显示增长势头进一步减弱",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/china-manufacturing-gauge-shows-slowest-activity-in-three-months",
+      "pub_raw": "2026-12-01T10:23:39.820Z",
+      "pub_sort_dt": "2026-12-01 18:23:39"
+    },
+    {
+      "source": "Reuters",
+      "title_en": "中国将免签政策延长至2028年底",
+      "title_cn": "中国将免签政策延长至2028年底",
+      "url": "https://reut.rs/4l4ma4z",
+      "pub_raw": "2026-12-01T10:07:51.632Z",
+      "pub_sort_dt": "2026-12-01 18:07:51"
     },
     {
       "source": "Bloomberg",
       "title_en": "中国地方政府融资平台债券发行遇冷后提高收益率",
-      "title_cn": "中国地方政府融资平台债券发行遇冷后提高收益率",
+      "title_cn": "中国一系列融资平台债券发行遇冷后提高",
       "url": "https://www.bloomberg.com/news/articles/2026-12-01/chinese-lgfv-offers-higher-yield-after-bond-sale-falls-through",
       "pub_raw": "2026-12-01T08:47:31.325Z",
       "pub_sort_dt": "2026-12-01 16:47:31"
@@ -353,146 +489,10 @@
     {
       "source": "Bloomberg",
       "title_en": "台湾反对派在选举失利仅两天后访问北京",
-      "title_cn": "台湾反对派在选举失利仅两天后访问北京",
+      "title_cn": "台湾反对派在选举中失利仅两天后访问北京",
       "url": "https://www.bloomberg.com/news/articles/2026-11-30/china-seeks-closer-ties-with-taiwan-opposition-after-election",
       "pub_raw": "2026-12-01T08:47:31.311Z",
       "pub_sort_dt": "2026-12-01 16:47:31"
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "LVMH任命路易威登新任CEO，应对中国市场低迷",
-      "title_cn": "LVMH任命路易威登新任CEO，应对中国市场低迷",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-30/lvmh-appoints-deputy-damien-bertrand-as-louis-vuitton-s-ceo",
-      "pub_raw": "2026-12-01T08:32:11.454Z",
-      "pub_sort_dt": "2026-12-01 16:32:11"
-    },
-    {
-      "source": "Reuters",
-      "title_en": "朝鲜金正恩乘坐装甲列车抵达北京进行国事访问",
-      "title_cn": "朝鲜金正恩乘坐装甲列车抵达北京进行国事访问",
-      "url": "https://reut.rs/3X5IX61",
-      "pub_raw": "2026-12-01T08:32:11.423Z",
-      "pub_sort_dt": "2026-12-01 16:32:11"
-    },
-    {
-      "source": "Reuters",
-      "title_en": "来自朝鲜的慢速列车：金正恩如何前往中国",
-      "title_cn": "来自朝鲜的慢速列车：金正恩如何前往中国",
-      "url": "https://reut.rs/4jlFfMT",
-      "pub_raw": "2026-12-01T08:32:11.419Z",
-      "pub_sort_dt": "2026-12-01 16:32:11"
-    },
-    {
-      "source": "Reuters",
-      "title_en": "民间PMI显示，中国工厂活动扩张速度为3个月来最慢",
-      "title_cn": "民间PMI显示，中国工厂活动扩张速度为3个月来最慢",
-      "url": "https://reut.rs/4zWuiYv",
-      "pub_raw": "2026-12-01T07:59:34.474Z",
-      "pub_sort_dt": "2026-12-01 15:59:34"
-    },
-    {
-      "source": "Financial Times",
-      "title_en": "上海市委书记神秘落马",
-      "title_cn": "上海市委书记神秘落马",
-      "url": "https://www.ft.com/content/f40035b1-c9ad-4ae5-972f-78a03acb7cd9?syn-25a6b1a6=1",
-      "pub_raw": "2026-12-01T07:23:12.731Z",
-      "pub_sort_dt": "2026-12-01 15:23:12"
-    },
-    {
-      "source": "Financial Times",
-      "title_en": "在美国新的芯片管制措施出台之际，Nscale与中国的人工智能交易面临审查",
-      "title_cn": "在美国新的芯片管制措施出台之际，Nscale与中国的人工智能交易面临审查",
-      "url": "https://www.ft.com/content/29cbb76b-4482-4515-913b-3f0fb090f20f?syn-25a6b1a6=1",
-      "pub_raw": "2026-12-01T05:19:56.972Z",
-      "pub_sort_dt": "2026-12-01 13:19:56"
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "中国限制峰会期间出行，澳门博彩业低迷持续",
-      "title_cn": "中国限制峰会期间出行，澳门博彩业低迷持续",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-01/macau-gaming-slump-extends-as-china-curbs-travel-for-summit",
-      "pub_raw": "2026-12-01T05:03:54.766Z",
-      "pub_sort_dt": "2026-12-01 13:03:54"
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "交易员关注新一轮刺激措施，中国房地产股大涨",
-      "title_cn": "交易员关注新一轮刺激措施，中国房地产股大涨",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-01/chinese-property-stocks-soar-as-traders-eye-fresh-stimulus",
-      "pub_raw": "2026-12-01T04:47:55.617Z",
-      "pub_sort_dt": "2026-12-01 12:47:55"
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "中国股票融资买入额创2024年以来最快增速",
-      "title_cn": "中国股票融资买入额创2024年以来最快增速",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-01/chinese-stock-margin-purchases-rise-at-fastest-pace-since-2024",
-      "pub_raw": "2026-12-01T04:02:01.071Z",
-      "pub_sort_dt": "2026-12-01 12:02:01"
-    },
-    {
-      "source": "The Economist",
-      "title_en": "中国的人工智能创业者正试图离开中国",
-      "title_cn": "中国的人工智能创业者正试图离开中国",
-      "url": "https://www.economist.com/china/2026/11/30/chinas-ai-entrepreneurs-are-trying-to-leave-the-country",
-      "pub_raw": "2026-12-01T03:20:28.324Z",
-      "pub_sort_dt": "2026-12-01 11:20:28"
-    },
-    {
-      "source": "The Economist",
-      "title_en": "台湾执政党在地方选举中取得进展",
-      "title_cn": "台湾执政党在地方选举中取得进展",
-      "url": "https://www.economist.com/asia/2026/11/29/taiwans-ruling-party-gains-ground-in-local-elections",
-      "pub_raw": "2026-12-01T03:20:28.125Z",
-      "pub_sort_dt": "2026-12-01 11:20:28"
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "中国经济放缓蔓延至出口商，工厂疲软态势加剧",
-      "title_cn": "中国经济放缓蔓延至出口商，工厂疲软态势加剧",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-01/china-manufacturing-gauge-shows-slowest-activity-in-three-months",
-      "pub_raw": "2026-12-01T03:20:28.035Z",
-      "pub_sort_dt": "2026-12-01 11:20:28"
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "中国如何管理人民币：汇率与货币工具解析",
-      "title_cn": "中国如何管理人民币：汇率与货币工具解析",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-01/how-china-manages-the-yuan-exchange-rates-currency-tools-explained",
-      "pub_raw": "2026-12-01T03:20:28.032Z",
-      "pub_sort_dt": "2026-12-01 11:20:28"
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "英国部长访问中国和香港，或与欧盟产生摩擦",
-      "title_cn": "英国部长访问中国和香港，或与欧盟产生摩擦",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-01/uk-minister-s-trip-to-china-hong-kong-risks-friction-with-eu",
-      "pub_raw": "2026-12-01T03:20:28.005Z",
-      "pub_sort_dt": "2026-12-01 11:20:28"
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "美国就中国发布商业警示，新规重塑供应链",
-      "title_cn": "美国就中国发布商业警示，新规重塑供应链",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-30/us-warns-on-rising-china-risks-as-new-rules-target-supply-chains",
-      "pub_raw": "2026-12-01T03:20:27.888Z",
-      "pub_sort_dt": "2026-12-01 11:20:27"
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "中国打击跨境赌博以遏制资本外逃",
-      "title_cn": "中国打击跨境赌博以遏制资本外逃",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-30/china-cracks-down-on-cross-border-betting-to-curb-capital-flight",
-      "pub_raw": "2026-12-01T03:20:27.791Z",
-      "pub_sort_dt": "2026-12-01 11:20:27"
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "出于安全担忧，中国限制人形机器人出口",
-      "title_cn": "出于安全担忧，中国限制人形机器人出口",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-30/china-curbs-some-humanoid-robot-exports-over-security-concerns",
-      "pub_raw": "2026-12-01T03:20:27.739Z",
-      "pub_sort_dt": "2026-12-01 11:20:27"
     }
   ]
 }
