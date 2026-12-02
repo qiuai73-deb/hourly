@@ -1,97 +1,217 @@
 {
-  "update_cst": "2026-12-02 18:01:16 北京时间",
+  "update_cst": "2026-12-03 06:01:11 北京时间",
   "total_count": 30,
   "source_stat": {
     "China Buzzing": 10,
-    "The Economist": 3,
-    "Bloomberg": 7,
-    "Financial Times": 5,
-    "Wall Street Journal": 1,
-    "Reuters": 4
+    "The Economist": 1,
+    "Bloomberg": 8,
+    "Financial Times": 1,
+    "Wall Street Journal": 0,
+    "Reuters": 10
   },
   "china_news": [
     {
       "source": "China Buzzing",
-      "title_en": "中国承诺在精英体育改革计划中终结“金牌至上” - Reuters",
-      "title_cn": "中国承诺在精英体育改革计划中终结“金牌至上” - Reuters",
-      "url": "https://www.reuters.com/sports/china-vows-end-gold-medal-supremacy-elite-sports-reform-plan-2026-12-02/",
-      "pub_raw": "2026-12-02T09:23:43.000Z",
-      "pub_sort_dt": "2026-12-02 17:23:43"
+      "title_en": "国际贸易热点话题 - 2026年12月 - 中国的两副面孔——习近平经济、经济困境与科技竞逐巅峰 - JD Supra",
+      "title_cn": "国际贸易热点话题 - 2026年12月 - 中国的两副面孔——习近平经济、经济困境与科技竞逐巅峰 - JD Supra",
+      "url": "https://www.jdsupra.com/legalnews/hot-topics-in-international-trade-5140440/",
+      "pub_raw": "2026-12-02T20:49:58.000Z",
+      "pub_sort_dt": "2026-12-03 04:49:58"
     },
     {
       "source": "China Buzzing",
-      "title_en": "中国高端食品礼品市场：超越传统礼盒 - SIAL Network",
-      "title_cn": "中国高端食品礼品市场：超越传统礼盒 - SIAL Network",
-      "url": "https://news.google.com/read/CBMilAFBVV95cUxQWFdDdlJvSzNtREhQR1lMdGpwZXBFSTNldVNoS3g2a01xaHpsX2FDR3ExUkFuWFJwZFhEbGJCcG5ySWdCMzMzNkRVdU5iTkhCYU9IeTExZXZPVmhDVnpxcWIxVzl1OFJZRVJjOHg2bmk1UFktX05tZ25FZi13TlpDdnlQakZBeU9Fb1prVFgyTmFXaEZy?hl=en-US&gl=US&ceid=US%3Aen",
-      "pub_raw": "2026-12-02T08:51:21.000Z",
-      "pub_sort_dt": "2026-12-02 16:51:21"
+      "title_en": "美国对华新芯片限制并非全都明智 - The Economist",
+      "title_cn": "美国对华新芯片限制并非全都明智 - The Economist",
+      "url": "https://www.economist.com/business/2026/12/02/not-all-americas-new-chip-curbs-on-china-are-well-advised",
+      "pub_raw": "2026-12-02T20:09:33.000Z",
+      "pub_sort_dt": "2026-12-03 04:09:33"
     },
     {
       "source": "China Buzzing",
-      "title_en": "中国中免集团在张家界荷花国际机场开设到达厅门店 - Moodie Davitt Report",
-      "title_cn": "中国中免集团在张家界荷花国际机场开设到达厅门店 - Moodie Davitt Report",
-      "url": "https://news.google.com/read/CBMiwAFBVV95cUxPM3BUY1lqTWxiTTVubkhLUjBTcVpWSGpRci1uX1JzWGRHRGxyLW5QRXBsdjlhNDdZMUFxbTh1Mk5ZbVkzUTdQMnp2aU9XNEwxelR3NVBaVjZLUDUzX2ZuempGNGlFWk5jc0liX2tFWFFfam9ZZjJRRkU0X0NqTjczX3dZY1UwRlRITFhUQ1ZsdkNUOWhoWDBCTzhOREhPSUwxOWdhcEsxbTAway1QQXhqNDZVVXRISTM5S1dTYUxIMkU?hl=en-US&gl=US&ceid=US%3Aen",
-      "pub_raw": "2026-12-02T08:45:35.000Z",
-      "pub_sort_dt": "2026-12-02 16:45:35"
+      "title_en": "马克龙号召欧洲企业在人工智能领域挑战美国和中国 - Bloomberg.com",
+      "title_cn": "马克龙号召欧洲企业在人工智能领域挑战美国和中国 - Bloomberg.com",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-02/macron-rallies-european-firms-to-challenge-us-and-china-in-ai",
+      "pub_raw": "2026-12-02T19:27:44.000Z",
+      "pub_sort_dt": "2026-12-03 03:27:44"
     },
     {
       "source": "China Buzzing",
-      "title_en": "中国和美国市场持续疲软，沃尔沃汽车销量下滑 - WSJ",
-      "title_cn": "中国和美国市场持续疲软，沃尔沃汽车销量下滑 - WSJ",
-      "url": "https://news.google.com/read/CBMinwFBVV95cUxPdEVTUDg4RXQ1LUF3a0tNdFU5cDgwZFJBZExBNTlxU1BYMzRpNUpLWHdWWXhnT1JiWlVySllzRUJOVjBkYkF1U2ZGVm5yOW5QbWZJVzlRMF9sZ1BLd1lOZGRXRGsyQTlSeTNPbnFpSHdVNjBkTFU5cVRXZDBwbDRUdVo1RC1GUGt6MUhNRVpvMUItcjhRS0dfeTByc29hdEU?hl=en-US&gl=US&ceid=US%3Aen",
-      "pub_raw": "2026-12-02T08:45:00.000Z",
-      "pub_sort_dt": "2026-12-02 16:45:00"
+      "title_en": "中美AI大分手 - The Atlantic",
+      "title_cn": "中美AI大分手 - The Atlantic",
+      "url": "https://www.theatlantic.com/technology/2026/12/china-us-ai-divorce/689623/",
+      "pub_raw": "2026-12-02T19:08:50.000Z",
+      "pub_sort_dt": "2026-12-03 03:08:50"
     },
     {
       "source": "China Buzzing",
-      "title_en": "外交部副部长苗得雨出席阿联酋国庆招待会 - 中华人民共和国外交部",
-      "title_cn": "外交部副部长苗得雨出席阿联酋国庆招待会 - 中华人民共和国外交部",
-      "url": "https://www.fmprc.gov.cn/mfa_eng/xw/wjbxw/202612/t20261202_12071797.html",
-      "pub_raw": "2026-12-02T08:39:00.000Z",
-      "pub_sort_dt": "2026-12-02 16:39:00"
+      "title_en": "威尔伯·罗斯警告：美国可能因中国“势不可挡”的芯片主导权攻势而面临“严重”后果 - Fox Business",
+      "title_cn": "威尔伯·罗斯警告：美国可能因中国“势不可挡”的芯片主导权攻势而面临“严重”后果 - Fox Business",
+      "url": "https://www.foxbusiness.com/media/us-could-face-severe-consequences-chinas-relentless-push-chip-dominance-wilbur-ross-warns",
+      "pub_raw": "2026-12-02T19:06:00.000Z",
+      "pub_sort_dt": "2026-12-03 03:06:00"
     },
     {
       "source": "China Buzzing",
-      "title_en": "中国烹饪获联合国教科文组织文化遗产地位 - BBC",
-      "title_cn": "中国烹饪获联合国教科文组织文化遗产地位 - BBC",
-      "url": "https://www.bbc.com/news/articles/cqd01k4znkpko",
-      "pub_raw": "2026-12-02T08:23:26.000Z",
-      "pub_sort_dt": "2026-12-02 16:23:26"
+      "title_en": "走进 Super Zhuanzhuan：中国二手奢侈品行业的颠覆者 - WWD",
+      "title_cn": "走进 Super Zhuanzhuan：中国二手奢侈品行业的颠覆者 - WWD",
+      "url": "https://wwd.com/business-news/retail/super-zhuan-china-secondhand-luxury-shanghai-flagship-1239475433/",
+      "pub_raw": "2026-12-02T18:37:07.000Z",
+      "pub_sort_dt": "2026-12-03 02:37:07"
     },
     {
       "source": "China Buzzing",
-      "title_en": "中国供应紧张叠加人工智能热潮，铜价上涨 - Finimize",
-      "title_cn": "中国供应紧张叠加人工智能热潮，铜价上涨 - Finimize",
-      "url": "https://finimize.com/content/copper-climbed-as-chinas-supply-crunch-met-an-ai-bounce",
-      "pub_raw": "2026-12-02T08:04:16.000Z",
-      "pub_sort_dt": "2026-12-02 16:04:16"
+      "title_en": "中国2026年出口：海关数据及企业关键趋势 - China Briefing",
+      "title_cn": "中国2026年出口：海关数据及企业关键趋势 - China Briefing",
+      "url": "https://www.china-briefing.com/news/chinas-exports-in-2026-what-the-latest-customs-data-reveal-for-businesses/",
+      "pub_raw": "2026-12-02T18:31:55.000Z",
+      "pub_sort_dt": "2026-12-03 02:31:55"
     },
     {
       "source": "China Buzzing",
-      "title_en": "诺华支持中国胆固醇管理倡议 - China Daily Global Edition",
-      "title_cn": "诺华支持中国胆固醇管理倡议 - China Daily Global Edition",
-      "url": "https://global.chinadaily.com.cn/a/202612/02/WS6b0fcbafe4b03ebf8519fe4c.html",
-      "pub_raw": "2026-12-02T07:41:34.000Z",
-      "pub_sort_dt": "2026-12-02 15:41:34"
+      "title_en": "鲁比奥誓言，若中国获得英伟达芯片，将追究责任 - NBC News",
+      "title_cn": "鲁比奥誓言，若中国获得英伟达芯片，将追究责任 - NBC News",
+      "url": "https://www.nbcnews.com/politics/national-security/rubio-vows-accountability-china-received-nvidia-chips-rcna612366",
+      "pub_raw": "2026-12-02T18:12:09.000Z",
+      "pub_sort_dt": "2026-12-03 02:12:09"
     },
     {
       "source": "China Buzzing",
-      "title_en": "BCI-Sonics 融资3000万美元，推动中国超声脑机接口发展 - Dealroom",
-      "title_cn": "BCI-Sonics 融资3000万美元，推动中国超声脑机接口发展 - Dealroom",
-      "url": "https://app.dealroom.co/news/note/bci-sonics-raises-30m-to-advance-ultrasound-brain-interfaces-in-china",
-      "pub_raw": "2026-12-02T07:34:11.000Z",
-      "pub_sort_dt": "2026-12-02 15:34:11"
+      "title_en": "中美登月竞赛已进入关键阶段，北京准备测试新型火箭和“月球飞船” - Nautilus | Science Connected",
+      "title_cn": "中美登月竞赛已进入关键阶段，北京准备测试新型火箭和“月球飞船” - Nautilus | Science Connected",
+      "url": "https://nautil.us/the-u-s-china-moon-race-has-reached-a-critical-stage-as-beijing-prepares-to-test-its-new-rocket-and-lunar-ship-1287275",
+      "pub_raw": "2026-12-02T18:02:11.000Z",
+      "pub_sort_dt": "2026-12-03 02:02:11"
     },
     {
       "source": "China Buzzing",
-      "title_en": "中国科学家的生发梳；装载大米的无人机：7项科学亮点 - South China Morning Post",
-      "title_cn": "中国科学家的生发梳；装载大米的无人机：7项科学亮点 - South China Morning Post",
-      "url": "https://www.scmp.com/news/china/science/article/3376546/chinese-scientists-hair-growth-comb-historic-china-space-mission-7-science-highlights",
-      "pub_raw": "2026-12-02T07:30:09.000Z",
-      "pub_sort_dt": "2026-12-02 15:30:09"
+      "title_en": "台湾官员警告称，中国可能在台湾2028年选举后“采取重大行动” - Breaking Defense",
+      "title_cn": "台湾官员警告称，中国可能在台湾2028年选举后“采取重大行动” - Breaking Defense",
+      "url": "https://breakingdefense.com/2026/12/china-could-launch-something-major-after-taiwans-2028-elections-taiwanese-official-warns/",
+      "pub_raw": "2026-12-02T17:18:28.000Z",
+      "pub_sort_dt": "2026-12-03 01:18:28"
     }
   ],
   "media_news": [
+    {
+      "source": "Reuters",
+      "title_en": "美国众议院定于下周就禁止中国汽车进行表决",
+      "title_cn": "美国众议院定于下周就禁止中国汽车进行表决",
+      "url": "https://reut.rs/4lpoumy",
+      "pub_raw": "2026-12-02T20:16:56.963Z",
+      "pub_sort_dt": "2026-12-03 04:16:56"
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "贸易流向转向中国，美国铜进口量骤降",
+      "title_cn": "贸易流向转向中国，美国铜进口量骤降",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/us-copper-imports-plunge-as-tariff-driven-trade-loses-steam",
+      "pub_raw": "2026-12-02T19:10:46.419Z",
+      "pub_sort_dt": "2026-12-03 03:10:46"
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "塞内加尔债权人小组召开会议，中国和法国共同担任主席",
+      "title_cn": "塞内加尔债权人小组召开会议，中国和法国共同担任主席",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-02/senegal-creditor-group-convenes-with-china-france-as-co-chairs",
+      "pub_raw": "2026-12-02T18:20:10.988Z",
+      "pub_sort_dt": "2026-12-03 02:20:10"
+    },
+    {
+      "source": "The Economist",
+      "title_en": "金正恩希望中国认可朝鲜的核武器",
+      "title_cn": "金正恩希望中国认可朝鲜的核武器",
+      "url": "https://www.economist.com/china/2026/12/02/kim-jong-un-wants-chinas-blessing-of-north-koreas-nukes",
+      "pub_raw": "2026-12-02T17:08:14.188Z",
+      "pub_sort_dt": "2026-12-03 01:08:14"
+    },
+    {
+      "source": "Reuters",
+      "title_en": "特斯拉11月中国制造电动汽车销量同比下降1.1%",
+      "title_cn": "特斯拉11月中国制造电动汽车销量同比下降1.1%",
+      "url": "https://reut.rs/4jNRG5w",
+      "pub_raw": "2026-12-02T17:08:13.668Z",
+      "pub_sort_dt": "2026-12-03 01:08:13"
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Gucci母公司因中国困境和法国骚乱对奢侈品行业发出警示",
+      "title_cn": "Gucci母公司因中国困境和法国骚乱对奢侈品行业发出警示",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-02/gucci-owner-flags-soft-luxury-sector-on-china-woes-french-riots",
+      "pub_raw": "2026-12-02T15:43:47.668Z",
+      "pub_sort_dt": "2026-12-02 23:43:47"
+    },
+    {
+      "source": "Reuters",
+      "title_en": "美国议员将就芯片走私至中国一事质询 Nvidia 总法律顾问",
+      "title_cn": "美国议员将就芯片走私至中国一事质询 Nvidia 总法律顾问",
+      "url": "https://reut.rs/4jPEzjl",
+      "pub_raw": "2026-12-02T15:11:52.132Z",
+      "pub_sort_dt": "2026-12-02 23:11:52"
+    },
+    {
+      "source": "Reuters",
+      "title_en": "遭受“中国冲击”重创后，北卡罗来纳州一地区随着乡村地区复苏再次发展",
+      "title_cn": "遭受“中国冲击”重创后，北卡罗来纳州一地区随着乡村地区复苏再次发展",
+      "url": "https://reut.rs/4tye465",
+      "pub_raw": "2026-12-02T14:55:42.470Z",
+      "pub_sort_dt": "2026-12-02 22:55:42"
+    },
+    {
+      "source": "Reuters",
+      "title_en": "受中国和美国需求拖累，Volvo Cars 9月至11月销量下降17%",
+      "title_cn": "受中国和美国需求拖累，Volvo Cars 9月至11月销量下降17%",
+      "url": "https://reut.rs/4Cwcrdz",
+      "pub_raw": "2026-12-02T14:23:46.951Z",
+      "pub_sort_dt": "2026-12-02 22:23:46"
+    },
+    {
+      "source": "Reuters",
+      "title_en": "中国承诺在精英体育改革计划中终结“金牌至上”",
+      "title_cn": "中国承诺在精英体育改革计划中终结“金牌至上”",
+      "url": "https://reut.rs/4txuADv",
+      "pub_raw": "2026-12-02T14:07:37.460Z",
+      "pub_sort_dt": "2026-12-02 22:07:37"
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "中国的能源转型正变得更加由市场驱动",
+      "title_cn": "中国的能源转型正变得更加由市场驱动",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-02/china-s-energy-transition-is-becoming-more-market-driven",
+      "pub_raw": "2026-12-02T12:47:37.472Z",
+      "pub_sort_dt": "2026-12-02 20:47:37"
+    },
+    {
+      "source": "Reuters",
+      "title_en": "北京对金正恩的热情欢迎掩盖了围绕俄罗斯和特朗普的紧张关系",
+      "title_cn": "北京对金正恩的热情欢迎掩盖了围绕俄罗斯和特朗普的紧张关系",
+      "url": "https://reut.rs/49uwtYo",
+      "pub_raw": "2026-12-02T12:47:37.054Z",
+      "pub_sort_dt": "2026-12-02 20:47:37"
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "英国的中国汽车",
+      "title_cn": "英国的中国汽车",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-02/chinese-cars-in-the-uk",
+      "pub_raw": "2026-12-02T12:15:43.164Z",
+      "pub_sort_dt": "2026-12-02 20:15:43"
+    },
+    {
+      "source": "Reuters",
+      "title_en": "朝鲜领导人金正恩此次对中国进行国事访问，谁陪同前往？",
+      "title_cn": "朝鲜领导人金正恩此次对中国进行国事访问，谁陪同前往？",
+      "url": "https://reut.rs/4AnAkT9",
+      "pub_raw": "2026-12-02T12:15:42.885Z",
+      "pub_sort_dt": "2026-12-02 20:15:42"
+    },
+    {
+      "source": "Reuters",
+      "title_en": "播客：沃伦·巴菲特、中国太空武器与阿拉斯加啤酒走私案",
+      "title_cn": "播客：沃伦·巴菲特、中国太空武器与阿拉斯加啤酒走私案",
+      "url": "https://reut.rs/4txg9zj",
+      "pub_raw": "2026-12-02T11:27:44.446Z",
+      "pub_sort_dt": "2026-12-02 19:27:44"
+    },
     {
       "source": "Bloomberg",
       "title_en": "黄仁勋称英伟达芯片被转运至中国，推翻此前否认",
@@ -131,208 +251,208 @@
       "url": "https://www.bloomberg.com/news/articles/2026-12-02/palm-oil-rises-as-chinese-and-indian-buying-boost-sentiment",
       "pub_raw": "2026-12-02T06:23:34.047Z",
       "pub_sort_dt": "2026-12-02 14:23:34"
-    },
-    {
-      "source": "Financial Times",
-      "title_en": "黄仁勋承认英伟达芯片被走私进入中国",
-      "title_cn": "黄仁勋承认英伟达芯片被走私进入中国",
-      "url": "https://www.ft.com/content/efe15b29-ac21-474b-aa6a-9f64c636a450?syn-25a6b1a6=1",
-      "pub_raw": "2026-12-02T05:35:32.672Z",
-      "pub_sort_dt": "2026-12-02 13:35:32"
-    },
-    {
-      "source": "Financial Times",
-      "title_en": "完全由中国学生填满的英国大学课程",
-      "title_cn": "完全由中国学生填满的英国大学课程",
-      "url": "https://www.ft.com/content/23d9e67e-d274-4065-a10e-005d265b7cea?syn-25a6b1a6=1",
-      "pub_raw": "2026-12-02T05:35:31.690Z",
-      "pub_sort_dt": "2026-12-02 13:35:31"
-    },
-    {
-      "source": "Reuters",
-      "title_en": "Cox Automotive称，中国汽车品牌2027年在英国的市场份额可能达到25%",
-      "title_cn": "Cox Automotive称，中国汽车品牌2027年在英国的市场份额可能达到25%",
-      "url": "https://reut.rs/4zZg74X",
-      "pub_raw": "2026-12-02T05:19:34.973Z",
-      "pub_sort_dt": "2026-12-02 13:19:34"
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "中国债券收益率在疲软数据和降息预期推动下重拾跌势",
-      "title_cn": "中国债券收益率在疲软数据和降息预期推动下重拾跌势",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-02/china-bond-yields-resume-grind-lower-on-weak-data-rate-cut-hope",
-      "pub_raw": "2026-12-02T03:11:32.380Z",
-      "pub_sort_dt": "2026-12-02 11:11:32"
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "受中国采购和美国压榨量回升推动，大豆价差转为升水",
-      "title_cn": "受中国采购和美国压榨量回升推动，大豆价差转为升水",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-02/soybean-spread-flips-to-premium-on-china-sales-us-crush-pickup",
-      "pub_raw": "2026-12-02T02:55:40.438Z",
-      "pub_sort_dt": "2026-12-02 10:55:40"
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "预计明年中国汽车将占英国汽车销量的四分之一",
-      "title_cn": "预计明年中国汽车将占英国汽车销量的四分之一",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-02/chinese-autos-tipped-to-capture-one-in-four-uk-sales-next-year",
-      "pub_raw": "2026-12-02T00:15:48.787Z",
-      "pub_sort_dt": "2026-12-02 08:15:48"
-    },
-    {
-      "source": "Financial Times",
-      "title_en": "FirstFT：黄仁勋称，他没有向被指控为中国间谍的人提供敏感信息",
-      "title_cn": "FirstFT：黄仁勋称，他没有向被指控为中国间谍的人提供敏感信息",
-      "url": "https://www.ft.com/content/53126a42-5e35-48bd-915b-4b54f6b67bd6?syn-25a6b1a6=1",
-      "pub_raw": "2026-12-01T22:07:45.066Z",
-      "pub_sort_dt": "2026-12-02 06:07:45"
-    },
-    {
-      "source": "The Economist",
-      "title_en": "中国共产党人对股市过于有信心",
-      "title_cn": "中国共产党人对股市过于有信心",
-      "url": "https://www.economist.com/finance-and-economics/2026/12/01/chinas-communists-have-too-much-faith-in-the-stock-market",
-      "pub_raw": "2026-12-01T21:19:39.781Z",
-      "pub_sort_dt": "2026-12-02 05:19:39"
-    },
-    {
-      "source": "The Economist",
-      "title_en": "中国担心成为美国政治交锋的牺牲品",
-      "title_cn": "中国担心成为美国政治交锋的牺牲品",
-      "url": "https://www.economist.com/international/2026/12/01/china-fears-being-caught-in-the-crossfire-of-american-politics",
-      "pub_raw": "2026-12-01T20:47:36.737Z",
-      "pub_sort_dt": "2026-12-02 04:47:36"
-    },
-    {
-      "source": "Reuters",
-      "title_en": "中国称美国商业风险咨询歪曲事实",
-      "title_cn": "中国称美国商业风险咨询歪曲事实",
-      "url": "https://reut.rs/48TtlVP",
-      "pub_raw": "2026-12-01T19:11:51.811Z",
-      "pub_sort_dt": "2026-12-02 03:11:51"
-    },
-    {
-      "source": "Reuters",
-      "title_en": "英伟达黄仁勋称，在与艾丽丝·黄接触期间，他不认为她是中国间谍",
-      "title_cn": "英伟达黄仁勋称，在与艾丽丝·黄接触期间，他不认为她是中国间谍",
-      "url": "https://reut.rs/4f3aDi6",
-      "pub_raw": "2026-12-01T18:39:42.709Z",
-      "pub_sort_dt": "2026-12-02 02:39:42"
-    },
-    {
-      "source": "The Economist",
-      "title_en": "美国新的芯片管制将对中国人工智能产业造成沉重打击",
-      "title_cn": "美国新的芯片管制将对中国人工智能产业造成沉重打击",
-      "url": "https://www.economist.com/business/2026/12/01/americas-new-chip-controls-will-hit-chinas-ai-industry-hard",
-      "pub_raw": "2026-12-01T18:07:50.035Z",
-      "pub_sort_dt": "2026-12-02 02:07:50"
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "莫雷诺称，下周将对禁止中国汽车的法案进行投票",
-      "title_cn": "莫雷诺称，下周将对禁止中国汽车的法案进行投票",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-01/bill-to-ban-chinese-cars-headed-for-vote-next-week-moreno-says",
-      "pub_raw": "2026-12-01T16:47:43.227Z",
-      "pub_sort_dt": "2026-12-02 00:47:43"
-    },
-    {
-      "source": "Wall Street Journal",
-      "title_en": "金正恩抵达北京，手中筹码比以往任何时候都多",
-      "title_cn": "金正恩抵达北京，手中筹码比以往任何时候都多",
-      "url": "https://on.wsj.com/4jaMOHv",
-      "pub_raw": "2026-12-01T16:47:42.199Z",
-      "pub_sort_dt": "2026-12-02 00:47:42"
-    },
-    {
-      "source": "Financial Times",
-      "title_en": "英国因中国安保人员疑似使用电击枪召见中国大使",
-      "title_cn": "英国因中国安保人员疑似使用电击枪召见中国大使",
-      "url": "https://www.ft.com/content/c2955d86-143c-471e-8e0a-78293103c9b0?syn-25a6b1a6=1",
-      "pub_raw": "2026-12-01T16:15:38.635Z",
-      "pub_sort_dt": "2026-12-02 00:15:38"
     }
   ],
   "news": [
     {
       "source": "China Buzzing",
-      "title_en": "中国承诺在精英体育改革计划中终结“金牌至上” - Reuters",
-      "title_cn": "中国承诺在精英体育改革计划中终结“金牌至上” - Reuters",
-      "url": "https://www.reuters.com/sports/china-vows-end-gold-medal-supremacy-elite-sports-reform-plan-2026-12-02/",
-      "pub_raw": "2026-12-02T09:23:43.000Z",
-      "pub_sort_dt": "2026-12-02 17:23:43"
+      "title_en": "国际贸易热点话题 - 2026年12月 - 中国的两副面孔——习近平经济、经济困境与科技竞逐巅峰 - JD Supra",
+      "title_cn": "国际贸易热点话题 - 2026年12月 - 中国的两副面孔——习近平经济、经济困境与科技竞逐巅峰 - JD Supra",
+      "url": "https://www.jdsupra.com/legalnews/hot-topics-in-international-trade-5140440/",
+      "pub_raw": "2026-12-02T20:49:58.000Z",
+      "pub_sort_dt": "2026-12-03 04:49:58"
     },
     {
       "source": "China Buzzing",
-      "title_en": "中国高端食品礼品市场：超越传统礼盒 - SIAL Network",
-      "title_cn": "中国高端食品礼品市场：超越传统礼盒 - SIAL Network",
-      "url": "https://news.google.com/read/CBMilAFBVV95cUxQWFdDdlJvSzNtREhQR1lMdGpwZXBFSTNldVNoS3g2a01xaHpsX2FDR3ExUkFuWFJwZFhEbGJCcG5ySWdCMzMzNkRVdU5iTkhCYU9IeTExZXZPVmhDVnpxcWIxVzl1OFJZRVJjOHg2bmk1UFktX05tZ25FZi13TlpDdnlQakZBeU9Fb1prVFgyTmFXaEZy?hl=en-US&gl=US&ceid=US%3Aen",
-      "pub_raw": "2026-12-02T08:51:21.000Z",
-      "pub_sort_dt": "2026-12-02 16:51:21"
+      "title_en": "美国对华新芯片限制并非全都明智 - The Economist",
+      "title_cn": "美国对华新芯片限制并非全都明智 - The Economist",
+      "url": "https://www.economist.com/business/2026/12/02/not-all-americas-new-chip-curbs-on-china-are-well-advised",
+      "pub_raw": "2026-12-02T20:09:33.000Z",
+      "pub_sort_dt": "2026-12-03 04:09:33"
     },
     {
       "source": "China Buzzing",
-      "title_en": "中国中免集团在张家界荷花国际机场开设到达厅门店 - Moodie Davitt Report",
-      "title_cn": "中国中免集团在张家界荷花国际机场开设到达厅门店 - Moodie Davitt Report",
-      "url": "https://news.google.com/read/CBMiwAFBVV95cUxPM3BUY1lqTWxiTTVubkhLUjBTcVpWSGpRci1uX1JzWGRHRGxyLW5QRXBsdjlhNDdZMUFxbTh1Mk5ZbVkzUTdQMnp2aU9XNEwxelR3NVBaVjZLUDUzX2ZuempGNGlFWk5jc0liX2tFWFFfam9ZZjJRRkU0X0NqTjczX3dZY1UwRlRITFhUQ1ZsdkNUOWhoWDBCTzhOREhPSUwxOWdhcEsxbTAway1QQXhqNDZVVXRISTM5S1dTYUxIMkU?hl=en-US&gl=US&ceid=US%3Aen",
-      "pub_raw": "2026-12-02T08:45:35.000Z",
-      "pub_sort_dt": "2026-12-02 16:45:35"
+      "title_en": "马克龙号召欧洲企业在人工智能领域挑战美国和中国 - Bloomberg.com",
+      "title_cn": "马克龙号召欧洲企业在人工智能领域挑战美国和中国 - Bloomberg.com",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-02/macron-rallies-european-firms-to-challenge-us-and-china-in-ai",
+      "pub_raw": "2026-12-02T19:27:44.000Z",
+      "pub_sort_dt": "2026-12-03 03:27:44"
     },
     {
       "source": "China Buzzing",
-      "title_en": "中国和美国市场持续疲软，沃尔沃汽车销量下滑 - WSJ",
-      "title_cn": "中国和美国市场持续疲软，沃尔沃汽车销量下滑 - WSJ",
-      "url": "https://news.google.com/read/CBMinwFBVV95cUxPdEVTUDg4RXQ1LUF3a0tNdFU5cDgwZFJBZExBNTlxU1BYMzRpNUpLWHdWWXhnT1JiWlVySllzRUJOVjBkYkF1U2ZGVm5yOW5QbWZJVzlRMF9sZ1BLd1lOZGRXRGsyQTlSeTNPbnFpSHdVNjBkTFU5cVRXZDBwbDRUdVo1RC1GUGt6MUhNRVpvMUItcjhRS0dfeTByc29hdEU?hl=en-US&gl=US&ceid=US%3Aen",
-      "pub_raw": "2026-12-02T08:45:00.000Z",
-      "pub_sort_dt": "2026-12-02 16:45:00"
+      "title_en": "中美AI大分手 - The Atlantic",
+      "title_cn": "中美AI大分手 - The Atlantic",
+      "url": "https://www.theatlantic.com/technology/2026/12/china-us-ai-divorce/689623/",
+      "pub_raw": "2026-12-02T19:08:50.000Z",
+      "pub_sort_dt": "2026-12-03 03:08:50"
     },
     {
       "source": "China Buzzing",
-      "title_en": "外交部副部长苗得雨出席阿联酋国庆招待会 - 中华人民共和国外交部",
-      "title_cn": "外交部副部长苗得雨出席阿联酋国庆招待会 - 中华人民共和国外交部",
-      "url": "https://www.fmprc.gov.cn/mfa_eng/xw/wjbxw/202612/t20261202_12071797.html",
-      "pub_raw": "2026-12-02T08:39:00.000Z",
-      "pub_sort_dt": "2026-12-02 16:39:00"
+      "title_en": "威尔伯·罗斯警告：美国可能因中国“势不可挡”的芯片主导权攻势而面临“严重”后果 - Fox Business",
+      "title_cn": "威尔伯·罗斯警告：美国可能因中国“势不可挡”的芯片主导权攻势而面临“严重”后果 - Fox Business",
+      "url": "https://www.foxbusiness.com/media/us-could-face-severe-consequences-chinas-relentless-push-chip-dominance-wilbur-ross-warns",
+      "pub_raw": "2026-12-02T19:06:00.000Z",
+      "pub_sort_dt": "2026-12-03 03:06:00"
     },
     {
       "source": "China Buzzing",
-      "title_en": "中国烹饪获联合国教科文组织文化遗产地位 - BBC",
-      "title_cn": "中国烹饪获联合国教科文组织文化遗产地位 - BBC",
-      "url": "https://www.bbc.com/news/articles/cqd01k4znkpko",
-      "pub_raw": "2026-12-02T08:23:26.000Z",
-      "pub_sort_dt": "2026-12-02 16:23:26"
+      "title_en": "走进 Super Zhuanzhuan：中国二手奢侈品行业的颠覆者 - WWD",
+      "title_cn": "走进 Super Zhuanzhuan：中国二手奢侈品行业的颠覆者 - WWD",
+      "url": "https://wwd.com/business-news/retail/super-zhuan-china-secondhand-luxury-shanghai-flagship-1239475433/",
+      "pub_raw": "2026-12-02T18:37:07.000Z",
+      "pub_sort_dt": "2026-12-03 02:37:07"
     },
     {
       "source": "China Buzzing",
-      "title_en": "中国供应紧张叠加人工智能热潮，铜价上涨 - Finimize",
-      "title_cn": "中国供应紧张叠加人工智能热潮，铜价上涨 - Finimize",
-      "url": "https://finimize.com/content/copper-climbed-as-chinas-supply-crunch-met-an-ai-bounce",
-      "pub_raw": "2026-12-02T08:04:16.000Z",
-      "pub_sort_dt": "2026-12-02 16:04:16"
+      "title_en": "中国2026年出口：海关数据及企业关键趋势 - China Briefing",
+      "title_cn": "中国2026年出口：海关数据及企业关键趋势 - China Briefing",
+      "url": "https://www.china-briefing.com/news/chinas-exports-in-2026-what-the-latest-customs-data-reveal-for-businesses/",
+      "pub_raw": "2026-12-02T18:31:55.000Z",
+      "pub_sort_dt": "2026-12-03 02:31:55"
     },
     {
       "source": "China Buzzing",
-      "title_en": "诺华支持中国胆固醇管理倡议 - China Daily Global Edition",
-      "title_cn": "诺华支持中国胆固醇管理倡议 - China Daily Global Edition",
-      "url": "https://global.chinadaily.com.cn/a/202612/02/WS6b0fcbafe4b03ebf8519fe4c.html",
-      "pub_raw": "2026-12-02T07:41:34.000Z",
-      "pub_sort_dt": "2026-12-02 15:41:34"
+      "title_en": "鲁比奥誓言，若中国获得英伟达芯片，将追究责任 - NBC News",
+      "title_cn": "鲁比奥誓言，若中国获得英伟达芯片，将追究责任 - NBC News",
+      "url": "https://www.nbcnews.com/politics/national-security/rubio-vows-accountability-china-received-nvidia-chips-rcna612366",
+      "pub_raw": "2026-12-02T18:12:09.000Z",
+      "pub_sort_dt": "2026-12-03 02:12:09"
     },
     {
       "source": "China Buzzing",
-      "title_en": "BCI-Sonics 融资3000万美元，推动中国超声脑机接口发展 - Dealroom",
-      "title_cn": "BCI-Sonics 融资3000万美元，推动中国超声脑机接口发展 - Dealroom",
-      "url": "https://app.dealroom.co/news/note/bci-sonics-raises-30m-to-advance-ultrasound-brain-interfaces-in-china",
-      "pub_raw": "2026-12-02T07:34:11.000Z",
-      "pub_sort_dt": "2026-12-02 15:34:11"
+      "title_en": "中美登月竞赛已进入关键阶段，北京准备测试新型火箭和“月球飞船” - Nautilus | Science Connected",
+      "title_cn": "中美登月竞赛已进入关键阶段，北京准备测试新型火箭和“月球飞船” - Nautilus | Science Connected",
+      "url": "https://nautil.us/the-u-s-china-moon-race-has-reached-a-critical-stage-as-beijing-prepares-to-test-its-new-rocket-and-lunar-ship-1287275",
+      "pub_raw": "2026-12-02T18:02:11.000Z",
+      "pub_sort_dt": "2026-12-03 02:02:11"
     },
     {
       "source": "China Buzzing",
-      "title_en": "中国科学家的生发梳；装载大米的无人机：7项科学亮点 - South China Morning Post",
-      "title_cn": "中国科学家的生发梳；装载大米的无人机：7项科学亮点 - South China Morning Post",
-      "url": "https://www.scmp.com/news/china/science/article/3376546/chinese-scientists-hair-growth-comb-historic-china-space-mission-7-science-highlights",
-      "pub_raw": "2026-12-02T07:30:09.000Z",
-      "pub_sort_dt": "2026-12-02 15:30:09"
+      "title_en": "台湾官员警告称，中国可能在台湾2028年选举后“采取重大行动” - Breaking Defense",
+      "title_cn": "台湾官员警告称，中国可能在台湾2028年选举后“采取重大行动” - Breaking Defense",
+      "url": "https://breakingdefense.com/2026/12/china-could-launch-something-major-after-taiwans-2028-elections-taiwanese-official-warns/",
+      "pub_raw": "2026-12-02T17:18:28.000Z",
+      "pub_sort_dt": "2026-12-03 01:18:28"
+    },
+    {
+      "source": "Reuters",
+      "title_en": "美国众议院定于下周就禁止中国汽车进行表决",
+      "title_cn": "美国众议院定于下周就禁止中国汽车进行表决",
+      "url": "https://reut.rs/4lpoumy",
+      "pub_raw": "2026-12-02T20:16:56.963Z",
+      "pub_sort_dt": "2026-12-03 04:16:56"
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "贸易流向转向中国，美国铜进口量骤降",
+      "title_cn": "贸易流向转向中国，美国铜进口量骤降",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/us-copper-imports-plunge-as-tariff-driven-trade-loses-steam",
+      "pub_raw": "2026-12-02T19:10:46.419Z",
+      "pub_sort_dt": "2026-12-03 03:10:46"
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "塞内加尔债权人小组召开会议，中国和法国共同担任主席",
+      "title_cn": "塞内加尔债权人小组召开会议，中国和法国共同担任主席",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-02/senegal-creditor-group-convenes-with-china-france-as-co-chairs",
+      "pub_raw": "2026-12-02T18:20:10.988Z",
+      "pub_sort_dt": "2026-12-03 02:20:10"
+    },
+    {
+      "source": "The Economist",
+      "title_en": "金正恩希望中国认可朝鲜的核武器",
+      "title_cn": "金正恩希望中国认可朝鲜的核武器",
+      "url": "https://www.economist.com/china/2026/12/02/kim-jong-un-wants-chinas-blessing-of-north-koreas-nukes",
+      "pub_raw": "2026-12-02T17:08:14.188Z",
+      "pub_sort_dt": "2026-12-03 01:08:14"
+    },
+    {
+      "source": "Reuters",
+      "title_en": "特斯拉11月中国制造电动汽车销量同比下降1.1%",
+      "title_cn": "特斯拉11月中国制造电动汽车销量同比下降1.1%",
+      "url": "https://reut.rs/4jNRG5w",
+      "pub_raw": "2026-12-02T17:08:13.668Z",
+      "pub_sort_dt": "2026-12-03 01:08:13"
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Gucci母公司因中国困境和法国骚乱对奢侈品行业发出警示",
+      "title_cn": "Gucci母公司因中国困境和法国骚乱对奢侈品行业发出警示",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-02/gucci-owner-flags-soft-luxury-sector-on-china-woes-french-riots",
+      "pub_raw": "2026-12-02T15:43:47.668Z",
+      "pub_sort_dt": "2026-12-02 23:43:47"
+    },
+    {
+      "source": "Reuters",
+      "title_en": "美国议员将就芯片走私至中国一事质询 Nvidia 总法律顾问",
+      "title_cn": "美国议员将就芯片走私至中国一事质询 Nvidia 总法律顾问",
+      "url": "https://reut.rs/4jPEzjl",
+      "pub_raw": "2026-12-02T15:11:52.132Z",
+      "pub_sort_dt": "2026-12-02 23:11:52"
+    },
+    {
+      "source": "Reuters",
+      "title_en": "遭受“中国冲击”重创后，北卡罗来纳州一地区随着乡村地区复苏再次发展",
+      "title_cn": "遭受“中国冲击”重创后，北卡罗来纳州一地区随着乡村地区复苏再次发展",
+      "url": "https://reut.rs/4tye465",
+      "pub_raw": "2026-12-02T14:55:42.470Z",
+      "pub_sort_dt": "2026-12-02 22:55:42"
+    },
+    {
+      "source": "Reuters",
+      "title_en": "受中国和美国需求拖累，Volvo Cars 9月至11月销量下降17%",
+      "title_cn": "受中国和美国需求拖累，Volvo Cars 9月至11月销量下降17%",
+      "url": "https://reut.rs/4Cwcrdz",
+      "pub_raw": "2026-12-02T14:23:46.951Z",
+      "pub_sort_dt": "2026-12-02 22:23:46"
+    },
+    {
+      "source": "Reuters",
+      "title_en": "中国承诺在精英体育改革计划中终结“金牌至上”",
+      "title_cn": "中国承诺在精英体育改革计划中终结“金牌至上”",
+      "url": "https://reut.rs/4txuADv",
+      "pub_raw": "2026-12-02T14:07:37.460Z",
+      "pub_sort_dt": "2026-12-02 22:07:37"
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "中国的能源转型正变得更加由市场驱动",
+      "title_cn": "中国的能源转型正变得更加由市场驱动",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-02/china-s-energy-transition-is-becoming-more-market-driven",
+      "pub_raw": "2026-12-02T12:47:37.472Z",
+      "pub_sort_dt": "2026-12-02 20:47:37"
+    },
+    {
+      "source": "Reuters",
+      "title_en": "北京对金正恩的热情欢迎掩盖了围绕俄罗斯和特朗普的紧张关系",
+      "title_cn": "北京对金正恩的热情欢迎掩盖了围绕俄罗斯和特朗普的紧张关系",
+      "url": "https://reut.rs/49uwtYo",
+      "pub_raw": "2026-12-02T12:47:37.054Z",
+      "pub_sort_dt": "2026-12-02 20:47:37"
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "英国的中国汽车",
+      "title_cn": "英国的中国汽车",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-02/chinese-cars-in-the-uk",
+      "pub_raw": "2026-12-02T12:15:43.164Z",
+      "pub_sort_dt": "2026-12-02 20:15:43"
+    },
+    {
+      "source": "Reuters",
+      "title_en": "朝鲜领导人金正恩此次对中国进行国事访问，谁陪同前往？",
+      "title_cn": "朝鲜领导人金正恩此次对中国进行国事访问，谁陪同前往？",
+      "url": "https://reut.rs/4AnAkT9",
+      "pub_raw": "2026-12-02T12:15:42.885Z",
+      "pub_sort_dt": "2026-12-02 20:15:42"
+    },
+    {
+      "source": "Reuters",
+      "title_en": "播客：沃伦·巴菲特、中国太空武器与阿拉斯加啤酒走私案",
+      "title_cn": "播客：沃伦·巴菲特、中国太空武器与阿拉斯加啤酒走私案",
+      "url": "https://reut.rs/4txg9zj",
+      "pub_raw": "2026-12-02T11:27:44.446Z",
+      "pub_sort_dt": "2026-12-02 19:27:44"
     },
     {
       "source": "Bloomberg",
@@ -373,126 +493,6 @@
       "url": "https://www.bloomberg.com/news/articles/2026-12-02/palm-oil-rises-as-chinese-and-indian-buying-boost-sentiment",
       "pub_raw": "2026-12-02T06:23:34.047Z",
       "pub_sort_dt": "2026-12-02 14:23:34"
-    },
-    {
-      "source": "Financial Times",
-      "title_en": "黄仁勋承认英伟达芯片被走私进入中国",
-      "title_cn": "黄仁勋承认英伟达芯片被走私进入中国",
-      "url": "https://www.ft.com/content/efe15b29-ac21-474b-aa6a-9f64c636a450?syn-25a6b1a6=1",
-      "pub_raw": "2026-12-02T05:35:32.672Z",
-      "pub_sort_dt": "2026-12-02 13:35:32"
-    },
-    {
-      "source": "Financial Times",
-      "title_en": "完全由中国学生填满的英国大学课程",
-      "title_cn": "完全由中国学生填满的英国大学课程",
-      "url": "https://www.ft.com/content/23d9e67e-d274-4065-a10e-005d265b7cea?syn-25a6b1a6=1",
-      "pub_raw": "2026-12-02T05:35:31.690Z",
-      "pub_sort_dt": "2026-12-02 13:35:31"
-    },
-    {
-      "source": "Reuters",
-      "title_en": "Cox Automotive称，中国汽车品牌2027年在英国的市场份额可能达到25%",
-      "title_cn": "Cox Automotive称，中国汽车品牌2027年在英国的市场份额可能达到25%",
-      "url": "https://reut.rs/4zZg74X",
-      "pub_raw": "2026-12-02T05:19:34.973Z",
-      "pub_sort_dt": "2026-12-02 13:19:34"
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "中国债券收益率在疲软数据和降息预期推动下重拾跌势",
-      "title_cn": "中国债券收益率在疲软数据和降息预期推动下重拾跌势",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-02/china-bond-yields-resume-grind-lower-on-weak-data-rate-cut-hope",
-      "pub_raw": "2026-12-02T03:11:32.380Z",
-      "pub_sort_dt": "2026-12-02 11:11:32"
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "受中国采购和美国压榨量回升推动，大豆价差转为升水",
-      "title_cn": "受中国采购和美国压榨量回升推动，大豆价差转为升水",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-02/soybean-spread-flips-to-premium-on-china-sales-us-crush-pickup",
-      "pub_raw": "2026-12-02T02:55:40.438Z",
-      "pub_sort_dt": "2026-12-02 10:55:40"
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "预计明年中国汽车将占英国汽车销量的四分之一",
-      "title_cn": "预计明年中国汽车将占英国汽车销量的四分之一",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-02/chinese-autos-tipped-to-capture-one-in-four-uk-sales-next-year",
-      "pub_raw": "2026-12-02T00:15:48.787Z",
-      "pub_sort_dt": "2026-12-02 08:15:48"
-    },
-    {
-      "source": "Financial Times",
-      "title_en": "FirstFT：黄仁勋称，他没有向被指控为中国间谍的人提供敏感信息",
-      "title_cn": "FirstFT：黄仁勋称，他没有向被指控为中国间谍的人提供敏感信息",
-      "url": "https://www.ft.com/content/53126a42-5e35-48bd-915b-4b54f6b67bd6?syn-25a6b1a6=1",
-      "pub_raw": "2026-12-01T22:07:45.066Z",
-      "pub_sort_dt": "2026-12-02 06:07:45"
-    },
-    {
-      "source": "The Economist",
-      "title_en": "中国共产党人对股市过于有信心",
-      "title_cn": "中国共产党人对股市过于有信心",
-      "url": "https://www.economist.com/finance-and-economics/2026/12/01/chinas-communists-have-too-much-faith-in-the-stock-market",
-      "pub_raw": "2026-12-01T21:19:39.781Z",
-      "pub_sort_dt": "2026-12-02 05:19:39"
-    },
-    {
-      "source": "The Economist",
-      "title_en": "中国担心成为美国政治交锋的牺牲品",
-      "title_cn": "中国担心成为美国政治交锋的牺牲品",
-      "url": "https://www.economist.com/international/2026/12/01/china-fears-being-caught-in-the-crossfire-of-american-politics",
-      "pub_raw": "2026-12-01T20:47:36.737Z",
-      "pub_sort_dt": "2026-12-02 04:47:36"
-    },
-    {
-      "source": "Reuters",
-      "title_en": "中国称美国商业风险咨询歪曲事实",
-      "title_cn": "中国称美国商业风险咨询歪曲事实",
-      "url": "https://reut.rs/48TtlVP",
-      "pub_raw": "2026-12-01T19:11:51.811Z",
-      "pub_sort_dt": "2026-12-02 03:11:51"
-    },
-    {
-      "source": "Reuters",
-      "title_en": "英伟达黄仁勋称，在与艾丽丝·黄接触期间，他不认为她是中国间谍",
-      "title_cn": "英伟达黄仁勋称，在与艾丽丝·黄接触期间，他不认为她是中国间谍",
-      "url": "https://reut.rs/4f3aDi6",
-      "pub_raw": "2026-12-01T18:39:42.709Z",
-      "pub_sort_dt": "2026-12-02 02:39:42"
-    },
-    {
-      "source": "The Economist",
-      "title_en": "美国新的芯片管制将对中国人工智能产业造成沉重打击",
-      "title_cn": "美国新的芯片管制将对中国人工智能产业造成沉重打击",
-      "url": "https://www.economist.com/business/2026/12/01/americas-new-chip-controls-will-hit-chinas-ai-industry-hard",
-      "pub_raw": "2026-12-01T18:07:50.035Z",
-      "pub_sort_dt": "2026-12-02 02:07:50"
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "莫雷诺称，下周将对禁止中国汽车的法案进行投票",
-      "title_cn": "莫雷诺称，下周将对禁止中国汽车的法案进行投票",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-01/bill-to-ban-chinese-cars-headed-for-vote-next-week-moreno-says",
-      "pub_raw": "2026-12-01T16:47:43.227Z",
-      "pub_sort_dt": "2026-12-02 00:47:43"
-    },
-    {
-      "source": "Wall Street Journal",
-      "title_en": "金正恩抵达北京，手中筹码比以往任何时候都多",
-      "title_cn": "金正恩抵达北京，手中筹码比以往任何时候都多",
-      "url": "https://on.wsj.com/4jaMOHv",
-      "pub_raw": "2026-12-01T16:47:42.199Z",
-      "pub_sort_dt": "2026-12-02 00:47:42"
-    },
-    {
-      "source": "Financial Times",
-      "title_en": "英国因中国安保人员疑似使用电击枪召见中国大使",
-      "title_cn": "英国因中国安保人员疑似使用电击枪召见中国大使",
-      "url": "https://www.ft.com/content/c2955d86-143c-471e-8e0a-78293103c9b0?syn-25a6b1a6=1",
-      "pub_raw": "2026-12-01T16:15:38.635Z",
-      "pub_sort_dt": "2026-12-02 00:15:38"
     }
   ]
 }
