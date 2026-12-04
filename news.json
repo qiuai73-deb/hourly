@@ -1,101 +1,221 @@
 {
-  "update_cst": "2026-12-04 18:01:11 北京时间",
+  "update_cst": "2026-12-05 06:01:28 北京时间",
   "total_count": 30,
   "source_stat": {
     "China Buzzing": 10,
-    "The Economist": 1,
-    "Bloomberg": 8,
-    "Financial Times": 1,
-    "Wall Street Journal": 1,
-    "Reuters": 9
+    "The Economist": 0,
+    "Bloomberg": 6,
+    "Financial Times": 4,
+    "Wall Street Journal": 0,
+    "Reuters": 10
   },
   "china_news": [
     {
       "source": "China Buzzing",
-      "title_en": "致命火灾后安全整治行动拖慢中国占主导地位的维修厂 - Lloyd's List",
-      "title_cn": "致命火灾后安全整治行动拖慢中国占主导地位的维修厂 - Lloyd's List",
-      "url": "https://www.lloydslist.com/LL1159437/Safety-crackdown-after-fatal-fire-slows-China%E2%80%99s-dominant-repair-yards",
-      "pub_raw": "2026-12-04T09:39:20.000Z",
-      "pub_sort_dt": "2026-12-04 17:39:20"
+      "title_en": "中国核电装机容量将超过法国——ANS / Nuclear Newswire - American Nuclear Society -- ANS",
+      "title_cn": "中国核电装机容量将超过法国——ANS / Nuclear Newswire - 美国核学会 -- ANS",
+      "url": "https://www.ans.org/news/2026-12-04/article-8637/china-to-surpass-france-in-nuclear-power-capacity/",
+      "pub_raw": "2026-12-04T21:26:29.000Z",
+      "pub_sort_dt": "2026-12-05 05:26:29"
     },
     {
       "source": "China Buzzing",
-      "title_en": "中国和美国正竞相将宇航员送上月球——谁将获胜？ - New Scientist",
-      "title_cn": "中国和美国正竞相将宇航员送上月球——谁将获胜？ - New Scientist",
-      "url": "https://www.newscientist.com/article/2602530-china-and-the-us-are-racing-to-put-astronauts-on-the-moon-who-will-win/",
-      "pub_raw": "2026-12-04T09:02:03.000Z",
-      "pub_sort_dt": "2026-12-04 17:02:03"
+      "title_en": "中国与台湾动态，2026年12月4日 - American Enterprise Institute - AEI",
+      "title_cn": "中国与台湾动态，2026年12月4日 - 美国企业研究所 - AEI",
+      "url": "https://www.aei.org/commentary/china-taiwan-update-december-4-2026/",
+      "pub_raw": "2026-12-04T20:34:41.000Z",
+      "pub_sort_dt": "2026-12-05 04:34:41"
     },
     {
       "source": "China Buzzing",
-      "title_en": "中国JeYou再获2.55亿美元B轮巨额融资，推进10个临床阶段项目 - Fierce Biotech",
-      "title_cn": "中国JeYou再获2.55亿美元B轮巨额融资，推进10个临床阶段项目 - Fierce Biotech",
-      "url": "https://www.fiercebiotech.com/biotech/chinas-jeyou-picks-255m-series-b",
-      "pub_raw": "2026-12-04T08:50:00.000Z",
-      "pub_sort_dt": "2026-12-04 16:50:00"
+      "title_en": "美国就 Nvidia、中国芯片举行听证会前，Lutnick 面临的压力不断增加 - U.S. News & World Report",
+      "title_cn": "美国对Nvidia、中国芯片发起威胁，Lutnick面临的压力不断增加 - 美国新闻与世界报道",
+      "url": "https://www.usnews.com/news/politics/articles/2026-12-04/pressure-mounts-on-lutnick-ahead-of-us-hearing-on-nvidia-china-chips",
+      "pub_raw": "2026-12-04T20:25:00.000Z",
+      "pub_sort_dt": "2026-12-05 04:25:00"
     },
     {
       "source": "China Buzzing",
-      "title_en": "中国车主看重可靠性、性能和设计 - China Daily",
-      "title_cn": "中国车主看重可靠性、性能和设计 - China Daily",
-      "url": "https://www.chinadaily.com.cn/a/202612/04/WS6b127b78e4b03ebf851a0583.html",
-      "pub_raw": "2026-12-04T08:36:06.000Z",
-      "pub_sort_dt": "2026-12-04 16:36:06"
+      "title_en": "据称，在人工智能的协助下，中国入侵了美国多个政府机构 - The New York Times",
+      "title_cn": "宣称，在人工智能的协助下，中国入侵了美国多个政府机构 - 纽约时报中文网",
+      "url": "https://www.nytimes.com/2026/12/04/us/politics/ai-china-computer-security.html",
+      "pub_raw": "2026-12-04T20:22:24.000Z",
+      "pub_sort_dt": "2026-12-05 04:22:24"
     },
     {
       "source": "China Buzzing",
-      "title_en": "中国车主重视可靠性、性能和设计 - China Daily Global Edition",
-      "title_cn": "中国车主重视可靠性、性能和设计 - China Daily Global Edition",
-      "url": "https://global.chinadaily.com.cn/a/202612/04/WS6b127b78e4b03ebf851a0583.html",
-      "pub_raw": "2026-12-04T08:36:06.000Z",
-      "pub_sort_dt": "2026-12-04 16:36:06"
+      "title_en": "报告：中国测试了天基拦截器 - Breaking Defense",
+      "title_cn": "报告：中国测试了天基拦截器 - Breaking Defense",
+      "url": "https://breakingdefense.com/2026/12/china-tested-a-space-based-interceptor-report/",
+      "pub_raw": "2026-12-04T20:08:34.000Z",
+      "pub_sort_dt": "2026-12-05 04:08:34"
     },
     {
       "source": "China Buzzing",
-      "title_en": "中国修订版军事术语表为部队提供新时代战争用语 - South China Morning Post",
-      "title_cn": "中国修订版军事术语表为部队提供新时代战争用语 - South China Morning Post",
-      "url": "https://www.scmp.com/news/china/military/article/3376834/chinas-revised-military-glossary-gives-troops-language-prepare-new-era-warfare",
-      "pub_raw": "2026-12-04T08:00:12.000Z",
-      "pub_sort_dt": "2026-12-04 16:00:12"
+      "title_en": "黄仁勋的证词揭示了对中国问题的盲点 - The New York Times",
+      "title_cn": "黄仁勋的证词揭示了对中国问题的盲点 - 纽约时报",
+      "url": "https://www.nytimes.com/2026/12/04/us/politics/jensen-huang-china-blind-spot.html",
+      "pub_raw": "2026-12-04T19:49:50.000Z",
+      "pub_sort_dt": "2026-12-05 03:49:50"
     },
     {
       "source": "China Buzzing",
-      "title_en": "跨国公司进一步聚焦中国业务 - chinadailyhk",
-      "title_cn": "跨国公司进一步聚焦中国业务 - chinadailyhk",
-      "url": "https://www.chinadailyasia.com/article/643750",
-      "pub_raw": "2026-12-04T07:55:29.000Z",
-      "pub_sort_dt": "2026-12-04 15:55:29"
+      "title_en": "中国的 Gestala 为超声波脑机接口融资 4500 万美元 - Dealroom",
+      "title_cn": "中国的 Gestala 为探针脑机接口融资 4500 万美元 - Dealroom",
+      "url": "https://app.dealroom.co/news/note/china-s-gestala-raises-45m-for-ultrasound-brain-interface",
+      "pub_raw": "2026-12-04T19:41:10.000Z",
+      "pub_sort_dt": "2026-12-05 03:41:10"
     },
     {
       "source": "China Buzzing",
-      "title_en": "中美芯片战时间线 - France 24",
-      "title_cn": "中美芯片战时间线 - France 24",
-      "url": "https://www.france24.com/en/live-news/20261204-the-us-china-chip-war-in-dates",
-      "pub_raw": "2026-12-04T07:25:20.000Z",
-      "pub_sort_dt": "2026-12-04 15:25:20"
+      "title_en": "美中人工智能“竞赛”实际上毫无意义 - Foreign Policy",
+      "title_cn": "美中人工智能“竞赛”实际上毫无意义 - 外交政策",
+      "url": "https://foreignpolicy.com/2026/12/04/us-china-ai-race-nvidia-jensen-huang-senate-hearing/",
+      "pub_raw": "2026-12-04T18:58:14.000Z",
+      "pub_sort_dt": "2026-12-05 02:58:14"
     },
     {
       "source": "China Buzzing",
-      "title_en": "2026年中国五家信誉良好的车顶帐篷制造商：推动户外露营解决方案发展 - EIN Presswire",
-      "title_cn": "2026年中国五家信誉良好的车顶帐篷制造商：推动户外露营解决方案发展 - EIN Presswire",
-      "url": "https://www.einpresswire.com/article/960650819/five-reputable-rooftop-tent-manufacturers-in-china-2026-advancing-outdoor-camping-solutions",
-      "pub_raw": "2026-12-04T07:19:00.000Z",
-      "pub_sort_dt": "2026-12-04 15:19:00"
+      "title_en": "苏丹军队取得进展之际，中国签署1,400万美元重建协议 - Al-Monitor",
+      "title_cn": "苏丹军队取得进展之际，中国签署1,400万美元重建协议 - Al-Monitor",
+      "url": "https://www.al-monitor.com/originals/2026/12/china-signs-14m-reconstruction-deal-sudan-army-makes-gains",
+      "pub_raw": "2026-12-04T18:43:49.000Z",
+      "pub_sort_dt": "2026-12-05 02:43:49"
     },
     {
       "source": "China Buzzing",
-      "title_en": "东盟—中国自贸协定“3.0升级议定书”生效 - Digital Watch Observatory",
-      "title_cn": "东盟—中国自贸协定“3.0升级议定书”生效 - Digital Watch Observatory",
-      "url": "https://dig.watch/updates/asean-china-fta-upgrade-protocol",
-      "pub_raw": "2026-12-04T06:37:01.000Z",
-      "pub_sort_dt": "2026-12-04 14:37:01"
+      "title_en": "独家：消息人士称，中国在前所未有的太空测试中向导弹发射卫星武器 - Reuters",
+      "title_cn": "独家：消息人士称，中国在太空测试中向导弹发射卫星武器 - 路透社",
+      "url": "https://www.reuters.com/world/china/china-fired-satellite-weapon-missile-unprecedented-space-test-sources-say-2026-12-04/",
+      "pub_raw": "2026-12-04T18:00:37.000Z",
+      "pub_sort_dt": "2026-12-05 02:00:37"
     }
   ],
   "media_news": [
     {
       "source": "Reuters",
+      "title_en": "礼来在中国推出减肥药片",
+      "title_cn": "礼来在中国生产减肥药片",
+      "url": "https://reut.rs/3XLGvBO",
+      "pub_raw": "2026-12-04T20:29:36.895Z",
+      "pub_sort_dt": "2026-12-05 04:29:36"
+    },
+    {
+      "source": "Reuters",
+      "title_en": "独家：消息人士称，中国在前所未有的太空测试中向导弹发射了卫星武器",
+      "title_cn": "独家：消息人士称，中国在太空测试中向导弹发射了卫星武器",
+      "url": "https://reut.rs/4BjWR3f",
+      "pub_raw": "2026-12-04T20:13:31.273Z",
+      "pub_sort_dt": "2026-12-05 04:13:31"
+    },
+    {
+      "source": "Financial Times",
+      "title_en": "Anthropic 和 OpenAI 系统易受中国国家级黑客攻击",
+      "title_cn": "Anthropic 和 OpenAI 系统易受中国国家级黑客攻击",
+      "url": "https://www.ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3?syn-25a6b1a6=1",
+      "pub_raw": "2026-12-04T20:13:31.184Z",
+      "pub_sort_dt": "2026-12-05 04:13:31"
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "尽管特朗普禁令，美国仍将允许中国关键矿产进入",
+      "title_cn": "尽管特朗普庭院，美国仍将允许中国关键矿产进入",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/pentagon-to-allow-chinese-critical-minerals-despite-trump-ban",
+      "pub_raw": "2026-12-04T15:41:45.603Z",
+      "pub_sort_dt": "2026-12-04 23:41:45"
+    },
+    {
+      "source": "Reuters",
+      "title_en": "欧洲央行博客称，欧洲需要重新调整资源配置，以应对中国科技竞争",
+      "title_cn": "欧洲央行博客称，欧洲需要重新调整资源配置，以应对中国科技竞争",
+      "url": "https://reut.rs/3X9mEfM",
+      "pub_raw": "2026-12-04T15:41:45.560Z",
+      "pub_sort_dt": "2026-12-04 23:41:45"
+    },
+    {
+      "source": "Reuters",
+      "title_en": "特斯拉在中国推出辅助驾驶升级，取得监管突破",
+      "title_cn": "特斯拉在中国推出辅助驾驶升级，取得监管突破",
+      "url": "https://reut.rs/491TXUB",
+      "pub_raw": "2026-12-04T15:25:45.209Z",
+      "pub_sort_dt": "2026-12-04 23:25:45"
+    },
+    {
+      "source": "Reuters",
+      "title_en": "独家：消息人士称，上海市委书记落马后，中国人工智能企业暂停IPO计划",
+      "title_cn": "独家：消息人士称，市委书记落马后，中国人工智能企业暂停IPO计划",
+      "url": "https://reut.rs/48ZPOAE",
+      "pub_raw": "2026-12-04T13:33:37.666Z",
+      "pub_sort_dt": "2026-12-04 21:33:37"
+    },
+    {
+      "source": "Financial Times",
+      "title_en": "中国采取行动，避免联合国气候科学机构资金耗尽",
+      "title_cn": "中国采取行动，避免联合国气候科学机构资金衰退",
+      "url": "https://www.ft.com/content/3f4cd809-8f46-44d5-88a7-4cbb188db03d?syn-25a6b1a6=1",
+      "pub_raw": "2026-12-04T12:45:50.064Z",
+      "pub_sort_dt": "2026-12-04 20:45:50"
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "美国最新行动可能如何影响中国2027年经济规划",
+      "title_cn": "美国最新行动可能如何影响中国2027年经济规划",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-04/how-china-s-2027-economic-plans-may-be-shaped-by-latest-us-action",
+      "pub_raw": "2026-12-04T12:13:37.523Z",
+      "pub_sort_dt": "2026-12-04 20:13:37"
+    },
+    {
+      "source": "Reuters",
+      "title_en": "在华盛顿遭受抨击之际，英伟达黄仁勋在中国找到同情",
+      "title_cn": "在华盛顿峰会上，英伟达黄仁勋在中国找到了共鸣",
+      "url": "https://reut.rs/4CLbAWw",
+      "pub_raw": "2026-12-04T12:13:37.473Z",
+      "pub_sort_dt": "2026-12-04 20:13:37"
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "特斯拉获得中国对高级驾驶辅助系统的部分批准",
+      "title_cn": "特斯拉获得中国对高级驾驶辅助系统的部分批准",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/tesla-gets-partial-china-nod-for-advanced-driver-assistance",
+      "pub_raw": "2026-12-04T11:25:37.797Z",
+      "pub_sort_dt": "2026-12-04 19:25:37"
+    },
+    {
+      "source": "Financial Times",
+      "title_en": "《GTA VI》因台湾旗帜在中国引发愤怒",
+      "title_cn": "《GTA VI》因台湾旗帜在中国引发愤怒",
+      "url": "https://www.ft.com/content/5feeaaa9-e3d0-4d3b-b861-6af23a4bb13a?syn-25a6b1a6=1",
+      "pub_raw": "2026-12-04T11:25:37.552Z",
+      "pub_sort_dt": "2026-12-04 19:25:37"
+    },
+    {
+      "source": "Reuters",
+      "title_en": "台湾招标采购预计10万吨美国原产小麦",
+      "title_cn": "台湾招标采购预计10万吨美国原产小麦",
+      "url": "https://reut.rs/4CLs7tu",
+      "pub_raw": "2026-12-04T11:09:52.032Z",
+      "pub_sort_dt": "2026-12-04 19:09:52"
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "桥水中国考虑推出新工具，宏观基金遭遇亏损",
+      "title_cn": "桥水中国考虑推出新工具，宏观基金遭遇亏损",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/bridgewater-china-mulls-new-tools-as-macro-funds-post-losses",
+      "pub_raw": "2026-12-04T10:21:34.528Z",
+      "pub_sort_dt": "2026-12-04 18:21:34"
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "《侠盗猎车手 VI》因台湾旗帜在中国引发反弹",
+      "title_cn": "《侠盗猎车手 VI》因台湾旗帜在中国引发反弹",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/gta-vi-sparks-china-backlash-over-depictation-of-taiwanese-flag",
+      "pub_raw": "2026-12-04T10:05:37.933Z",
+      "pub_sort_dt": "2026-12-04 18:05:37"
+    },
+    {
+      "source": "Reuters",
       "title_en": "香港法院判定三人谋杀模特罪名成立",
-      "title_cn": "香港法院判定三人谋杀模特罪名成立",
+      "title_cn": "香港法院判定三人谋杀名成立",
       "url": "https://reut.rs/4AJap8F",
       "pub_raw": "2026-12-04T09:33:31.417Z",
       "pub_sort_dt": "2026-12-04 17:33:31"
@@ -103,18 +223,10 @@
     {
       "source": "Reuters",
       "title_en": "中国将在其规模最大的航展上展示隐形战机和机器人士兵",
-      "title_cn": "中国将在其规模最大的航展上展示隐形战机和机器人士兵",
+      "title_cn": "中国将在其规模最大的航展上隐形展示战机和机器人士兵",
       "url": "https://reut.rs/4geGVXJ",
       "pub_raw": "2026-12-04T09:01:58.288Z",
       "pub_sort_dt": "2026-12-04 17:01:58"
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "《GTA VI》因描绘台湾旗帜在中国引发反弹",
-      "title_cn": "《GTA VI》因描绘台湾旗帜在中国引发反弹",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/gta-vi-sparks-china-backlash-over-depictation-of-taiwanese-flag",
-      "pub_raw": "2026-12-04T07:41:30.870Z",
-      "pub_sort_dt": "2026-12-04 15:41:30"
     },
     {
       "source": "Reuters",
@@ -127,7 +239,7 @@
     {
       "source": "Bloomberg",
       "title_en": "中国将制定2027年经济规划，应对美国技术限制",
-      "title_cn": "中国将制定2027年经济规划，应对美国技术限制",
+      "title_cn": "中国将制定2027年经济规划，应对美国技术",
       "url": "https://www.bloomberg.com/news/articles/2026-12-03/china-set-to-map-out-2027-economic-plans-under-us-tech-pressure",
       "pub_raw": "2026-12-04T05:50:01.996Z",
       "pub_sort_dt": "2026-12-04 13:50:01"
@@ -139,205 +251,213 @@
       "url": "https://www.ft.com/content/8591fdf6-be02-4d6c-838c-083c67a6c0de?syn-25a6b1a6=1",
       "pub_raw": "2026-12-04T05:17:39.545Z",
       "pub_sort_dt": "2026-12-04 13:17:39"
-    },
-    {
-      "source": "Reuters",
-      "title_en": "驻台北高级外交官表示，德国与台湾的关系不由中国说了算",
-      "title_cn": "驻台北高级外交官表示，德国与台湾的关系不由中国说了算",
-      "url": "https://reut.rs/4jnr0Ze",
-      "pub_raw": "2026-12-04T05:02:06.499Z",
-      "pub_sort_dt": "2026-12-04 13:02:06"
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "中国试图为持续下跌的股市筑底",
-      "title_cn": "中国试图为持续下跌的股市筑底",
-      "url": "https://www.bloomberg.com/news/newsletters/2026-12-04/china-tries-to-build-a-floor-under-the-sliding-stock-market",
-      "pub_raw": "2026-12-04T04:45:42.490Z",
-      "pub_sort_dt": "2026-12-04 12:45:42"
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "中国人民银行加大年末流动性支持力度，以促进增长、缓解风险",
-      "title_cn": "中国人民银行加大年末流动性支持力度，以促进增长、缓解风险",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/pboc-boosts-year-end-liquidity-support-to-spur-growth-ease-risk",
-      "pub_raw": "2026-12-04T03:41:41.644Z",
-      "pub_sort_dt": "2026-12-04 11:41:41"
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "BI称，中国国家队11月买入创纪录规模的ETF",
-      "title_cn": "BI称，中国国家队11月买入创纪录规模的ETF",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/china-s-national-team-bought-record-etfs-in-november-says-bi",
-      "pub_raw": "2026-12-04T03:25:33.890Z",
-      "pub_sort_dt": "2026-12-04 11:25:33"
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "MiniMax发布采用中国芯片的新AI模型，股价飙升48%",
-      "title_cn": "MiniMax发布采用中国芯片的新AI模型，股价飙升48%",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-03/minimax-unveils-new-ai-model-built-to-run-on-chinese-chips",
-      "pub_raw": "2026-12-04T02:21:44.066Z",
-      "pub_sort_dt": "2026-12-04 10:21:44"
-    },
-    {
-      "source": "Reuters",
-      "title_en": "梅赛德斯-奔驰和UAW支持修订后的立法，禁止中国汽车进入美国",
-      "title_cn": "梅赛德斯-奔驰和UAW支持修订后的立法，禁止中国汽车进入美国",
-      "url": "https://reut.rs/4CGflMK",
-      "pub_raw": "2026-12-04T02:21:43.794Z",
-      "pub_sort_dt": "2026-12-04 10:21:43"
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "字节跳动在中国以外最大数据中心的贷款遭遇延迟",
-      "title_cn": "字节跳动在中国以外最大数据中心的贷款遭遇延迟",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-03/bytedance-s-brazil-data-center-push-hits-snag-after-us-crackdown",
-      "pub_raw": "2026-12-04T01:15:10.339Z",
-      "pub_sort_dt": "2026-12-04 09:15:10"
-    },
-    {
-      "source": "Reuters",
-      "title_en": "美国国务院称，中国将美国学者 Min Zin 转入刑事拘留设施",
-      "title_cn": "美国国务院称，中国将美国学者 Min Zin 转入刑事拘留设施",
-      "url": "https://reut.rs/48TAKEC",
-      "pub_raw": "2026-12-04T00:51:42.856Z",
-      "pub_sort_dt": "2026-12-04 08:51:42"
-    },
-    {
-      "source": "Reuters",
-      "title_en": "随着全球安全担忧加剧，中国人工智能模型助力发现加密漏洞",
-      "title_cn": "随着全球安全担忧加剧，中国人工智能模型助力发现加密漏洞",
-      "url": "https://reut.rs/4zXftET",
-      "pub_raw": "2026-12-03T22:37:34.374Z",
-      "pub_sort_dt": "2026-12-04 06:37:34"
-    },
-    {
-      "source": "Reuters",
-      "title_en": "中国在珠海航展前展示人形军用机器人",
-      "title_cn": "中国在珠海航展前展示人形军用机器人",
-      "url": "https://reut.rs/4fcQfel",
-      "pub_raw": "2026-12-03T21:17:50.277Z",
-      "pub_sort_dt": "2026-12-04 05:17:50"
-    },
-    {
-      "source": "Reuters",
-      "title_en": "随着全球对人工智能安全的担忧加剧，中国 DeepSeek 对开源模型设限",
-      "title_cn": "随着全球对人工智能安全的担忧加剧，中国 DeepSeek 对开源模型设限",
-      "url": "https://reut.rs/3XguLas",
-      "pub_raw": "2026-12-03T20:29:49.722Z",
-      "pub_sort_dt": "2026-12-04 04:29:49"
-    },
-    {
-      "source": "Wall Street Journal",
-      "title_en": "黄仁勋暗示，他与中国政府的接触有限",
-      "title_cn": "黄仁勋暗示，他与中国政府的接触有限",
-      "url": "https://on.wsj.com/4A0DhIg",
-      "pub_raw": "2026-12-03T18:21:48.830Z",
-      "pub_sort_dt": "2026-12-04 02:21:48"
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "PAG将中国资产变现的策略",
-      "title_cn": "PAG将中国资产变现的策略",
-      "url": "https://www.bloomberg.com/news/newsletters/2026-12-03/pag-s-playbook-for-monetizing-china-assets",
-      "pub_raw": "2026-12-03T15:09:54.284Z",
-      "pub_sort_dt": "2026-12-03 23:09:54"
-    },
-    {
-      "source": "The Economist",
-      "title_en": "中国地方政府越来越依赖随意罚款",
-      "title_cn": "中国地方政府越来越依赖随意罚款",
-      "url": "https://www.economist.com/china/2026/12/03/chinas-local-governments-rely-ever-more-on-arbitrary-fines",
-      "pub_raw": "2026-12-03T14:53:46.443Z",
-      "pub_sort_dt": "2026-12-03 22:53:46"
     }
   ],
   "news": [
     {
       "source": "China Buzzing",
-      "title_en": "致命火灾后安全整治行动拖慢中国占主导地位的维修厂 - Lloyd's List",
-      "title_cn": "致命火灾后安全整治行动拖慢中国占主导地位的维修厂 - Lloyd's List",
-      "url": "https://www.lloydslist.com/LL1159437/Safety-crackdown-after-fatal-fire-slows-China%E2%80%99s-dominant-repair-yards",
-      "pub_raw": "2026-12-04T09:39:20.000Z",
-      "pub_sort_dt": "2026-12-04 17:39:20"
+      "title_en": "中国核电装机容量将超过法国——ANS / Nuclear Newswire - American Nuclear Society -- ANS",
+      "title_cn": "中国核电装机容量将超过法国——ANS / Nuclear Newswire - 美国核学会 -- ANS",
+      "url": "https://www.ans.org/news/2026-12-04/article-8637/china-to-surpass-france-in-nuclear-power-capacity/",
+      "pub_raw": "2026-12-04T21:26:29.000Z",
+      "pub_sort_dt": "2026-12-05 05:26:29"
     },
     {
       "source": "China Buzzing",
-      "title_en": "中国和美国正竞相将宇航员送上月球——谁将获胜？ - New Scientist",
-      "title_cn": "中国和美国正竞相将宇航员送上月球——谁将获胜？ - New Scientist",
-      "url": "https://www.newscientist.com/article/2602530-china-and-the-us-are-racing-to-put-astronauts-on-the-moon-who-will-win/",
-      "pub_raw": "2026-12-04T09:02:03.000Z",
-      "pub_sort_dt": "2026-12-04 17:02:03"
+      "title_en": "中国与台湾动态，2026年12月4日 - American Enterprise Institute - AEI",
+      "title_cn": "中国与台湾动态，2026年12月4日 - 美国企业研究所 - AEI",
+      "url": "https://www.aei.org/commentary/china-taiwan-update-december-4-2026/",
+      "pub_raw": "2026-12-04T20:34:41.000Z",
+      "pub_sort_dt": "2026-12-05 04:34:41"
     },
     {
       "source": "China Buzzing",
-      "title_en": "中国JeYou再获2.55亿美元B轮巨额融资，推进10个临床阶段项目 - Fierce Biotech",
-      "title_cn": "中国JeYou再获2.55亿美元B轮巨额融资，推进10个临床阶段项目 - Fierce Biotech",
-      "url": "https://www.fiercebiotech.com/biotech/chinas-jeyou-picks-255m-series-b",
-      "pub_raw": "2026-12-04T08:50:00.000Z",
-      "pub_sort_dt": "2026-12-04 16:50:00"
+      "title_en": "美国就 Nvidia、中国芯片举行听证会前，Lutnick 面临的压力不断增加 - U.S. News & World Report",
+      "title_cn": "美国对Nvidia、中国芯片发起威胁，Lutnick面临的压力不断增加 - 美国新闻与世界报道",
+      "url": "https://www.usnews.com/news/politics/articles/2026-12-04/pressure-mounts-on-lutnick-ahead-of-us-hearing-on-nvidia-china-chips",
+      "pub_raw": "2026-12-04T20:25:00.000Z",
+      "pub_sort_dt": "2026-12-05 04:25:00"
     },
     {
       "source": "China Buzzing",
-      "title_en": "中国车主看重可靠性、性能和设计 - China Daily",
-      "title_cn": "中国车主看重可靠性、性能和设计 - China Daily",
-      "url": "https://www.chinadaily.com.cn/a/202612/04/WS6b127b78e4b03ebf851a0583.html",
-      "pub_raw": "2026-12-04T08:36:06.000Z",
-      "pub_sort_dt": "2026-12-04 16:36:06"
+      "title_en": "据称，在人工智能的协助下，中国入侵了美国多个政府机构 - The New York Times",
+      "title_cn": "宣称，在人工智能的协助下，中国入侵了美国多个政府机构 - 纽约时报中文网",
+      "url": "https://www.nytimes.com/2026/12/04/us/politics/ai-china-computer-security.html",
+      "pub_raw": "2026-12-04T20:22:24.000Z",
+      "pub_sort_dt": "2026-12-05 04:22:24"
     },
     {
       "source": "China Buzzing",
-      "title_en": "中国车主重视可靠性、性能和设计 - China Daily Global Edition",
-      "title_cn": "中国车主重视可靠性、性能和设计 - China Daily Global Edition",
-      "url": "https://global.chinadaily.com.cn/a/202612/04/WS6b127b78e4b03ebf851a0583.html",
-      "pub_raw": "2026-12-04T08:36:06.000Z",
-      "pub_sort_dt": "2026-12-04 16:36:06"
+      "title_en": "报告：中国测试了天基拦截器 - Breaking Defense",
+      "title_cn": "报告：中国测试了天基拦截器 - Breaking Defense",
+      "url": "https://breakingdefense.com/2026/12/china-tested-a-space-based-interceptor-report/",
+      "pub_raw": "2026-12-04T20:08:34.000Z",
+      "pub_sort_dt": "2026-12-05 04:08:34"
     },
     {
       "source": "China Buzzing",
-      "title_en": "中国修订版军事术语表为部队提供新时代战争用语 - South China Morning Post",
-      "title_cn": "中国修订版军事术语表为部队提供新时代战争用语 - South China Morning Post",
-      "url": "https://www.scmp.com/news/china/military/article/3376834/chinas-revised-military-glossary-gives-troops-language-prepare-new-era-warfare",
-      "pub_raw": "2026-12-04T08:00:12.000Z",
-      "pub_sort_dt": "2026-12-04 16:00:12"
+      "title_en": "黄仁勋的证词揭示了对中国问题的盲点 - The New York Times",
+      "title_cn": "黄仁勋的证词揭示了对中国问题的盲点 - 纽约时报",
+      "url": "https://www.nytimes.com/2026/12/04/us/politics/jensen-huang-china-blind-spot.html",
+      "pub_raw": "2026-12-04T19:49:50.000Z",
+      "pub_sort_dt": "2026-12-05 03:49:50"
     },
     {
       "source": "China Buzzing",
-      "title_en": "跨国公司进一步聚焦中国业务 - chinadailyhk",
-      "title_cn": "跨国公司进一步聚焦中国业务 - chinadailyhk",
-      "url": "https://www.chinadailyasia.com/article/643750",
-      "pub_raw": "2026-12-04T07:55:29.000Z",
-      "pub_sort_dt": "2026-12-04 15:55:29"
+      "title_en": "中国的 Gestala 为超声波脑机接口融资 4500 万美元 - Dealroom",
+      "title_cn": "中国的 Gestala 为探针脑机接口融资 4500 万美元 - Dealroom",
+      "url": "https://app.dealroom.co/news/note/china-s-gestala-raises-45m-for-ultrasound-brain-interface",
+      "pub_raw": "2026-12-04T19:41:10.000Z",
+      "pub_sort_dt": "2026-12-05 03:41:10"
     },
     {
       "source": "China Buzzing",
-      "title_en": "中美芯片战时间线 - France 24",
-      "title_cn": "中美芯片战时间线 - France 24",
-      "url": "https://www.france24.com/en/live-news/20261204-the-us-china-chip-war-in-dates",
-      "pub_raw": "2026-12-04T07:25:20.000Z",
-      "pub_sort_dt": "2026-12-04 15:25:20"
+      "title_en": "美中人工智能“竞赛”实际上毫无意义 - Foreign Policy",
+      "title_cn": "美中人工智能“竞赛”实际上毫无意义 - 外交政策",
+      "url": "https://foreignpolicy.com/2026/12/04/us-china-ai-race-nvidia-jensen-huang-senate-hearing/",
+      "pub_raw": "2026-12-04T18:58:14.000Z",
+      "pub_sort_dt": "2026-12-05 02:58:14"
     },
     {
       "source": "China Buzzing",
-      "title_en": "2026年中国五家信誉良好的车顶帐篷制造商：推动户外露营解决方案发展 - EIN Presswire",
-      "title_cn": "2026年中国五家信誉良好的车顶帐篷制造商：推动户外露营解决方案发展 - EIN Presswire",
-      "url": "https://www.einpresswire.com/article/960650819/five-reputable-rooftop-tent-manufacturers-in-china-2026-advancing-outdoor-camping-solutions",
-      "pub_raw": "2026-12-04T07:19:00.000Z",
-      "pub_sort_dt": "2026-12-04 15:19:00"
+      "title_en": "苏丹军队取得进展之际，中国签署1,400万美元重建协议 - Al-Monitor",
+      "title_cn": "苏丹军队取得进展之际，中国签署1,400万美元重建协议 - Al-Monitor",
+      "url": "https://www.al-monitor.com/originals/2026/12/china-signs-14m-reconstruction-deal-sudan-army-makes-gains",
+      "pub_raw": "2026-12-04T18:43:49.000Z",
+      "pub_sort_dt": "2026-12-05 02:43:49"
     },
     {
       "source": "China Buzzing",
-      "title_en": "东盟—中国自贸协定“3.0升级议定书”生效 - Digital Watch Observatory",
-      "title_cn": "东盟—中国自贸协定“3.0升级议定书”生效 - Digital Watch Observatory",
-      "url": "https://dig.watch/updates/asean-china-fta-upgrade-protocol",
-      "pub_raw": "2026-12-04T06:37:01.000Z",
-      "pub_sort_dt": "2026-12-04 14:37:01"
+      "title_en": "独家：消息人士称，中国在前所未有的太空测试中向导弹发射卫星武器 - Reuters",
+      "title_cn": "独家：消息人士称，中国在太空测试中向导弹发射卫星武器 - 路透社",
+      "url": "https://www.reuters.com/world/china/china-fired-satellite-weapon-missile-unprecedented-space-test-sources-say-2026-12-04/",
+      "pub_raw": "2026-12-04T18:00:37.000Z",
+      "pub_sort_dt": "2026-12-05 02:00:37"
+    },
+    {
+      "source": "Reuters",
+      "title_en": "礼来在中国推出减肥药片",
+      "title_cn": "礼来在中国生产减肥药片",
+      "url": "https://reut.rs/3XLGvBO",
+      "pub_raw": "2026-12-04T20:29:36.895Z",
+      "pub_sort_dt": "2026-12-05 04:29:36"
+    },
+    {
+      "source": "Reuters",
+      "title_en": "独家：消息人士称，中国在前所未有的太空测试中向导弹发射了卫星武器",
+      "title_cn": "独家：消息人士称，中国在太空测试中向导弹发射了卫星武器",
+      "url": "https://reut.rs/4BjWR3f",
+      "pub_raw": "2026-12-04T20:13:31.273Z",
+      "pub_sort_dt": "2026-12-05 04:13:31"
+    },
+    {
+      "source": "Financial Times",
+      "title_en": "Anthropic 和 OpenAI 系统易受中国国家级黑客攻击",
+      "title_cn": "Anthropic 和 OpenAI 系统易受中国国家级黑客攻击",
+      "url": "https://www.ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3?syn-25a6b1a6=1",
+      "pub_raw": "2026-12-04T20:13:31.184Z",
+      "pub_sort_dt": "2026-12-05 04:13:31"
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "尽管特朗普禁令，美国仍将允许中国关键矿产进入",
+      "title_cn": "尽管特朗普庭院，美国仍将允许中国关键矿产进入",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/pentagon-to-allow-chinese-critical-minerals-despite-trump-ban",
+      "pub_raw": "2026-12-04T15:41:45.603Z",
+      "pub_sort_dt": "2026-12-04 23:41:45"
+    },
+    {
+      "source": "Reuters",
+      "title_en": "欧洲央行博客称，欧洲需要重新调整资源配置，以应对中国科技竞争",
+      "title_cn": "欧洲央行博客称，欧洲需要重新调整资源配置，以应对中国科技竞争",
+      "url": "https://reut.rs/3X9mEfM",
+      "pub_raw": "2026-12-04T15:41:45.560Z",
+      "pub_sort_dt": "2026-12-04 23:41:45"
+    },
+    {
+      "source": "Reuters",
+      "title_en": "特斯拉在中国推出辅助驾驶升级，取得监管突破",
+      "title_cn": "特斯拉在中国推出辅助驾驶升级，取得监管突破",
+      "url": "https://reut.rs/491TXUB",
+      "pub_raw": "2026-12-04T15:25:45.209Z",
+      "pub_sort_dt": "2026-12-04 23:25:45"
+    },
+    {
+      "source": "Reuters",
+      "title_en": "独家：消息人士称，上海市委书记落马后，中国人工智能企业暂停IPO计划",
+      "title_cn": "独家：消息人士称，市委书记落马后，中国人工智能企业暂停IPO计划",
+      "url": "https://reut.rs/48ZPOAE",
+      "pub_raw": "2026-12-04T13:33:37.666Z",
+      "pub_sort_dt": "2026-12-04 21:33:37"
+    },
+    {
+      "source": "Financial Times",
+      "title_en": "中国采取行动，避免联合国气候科学机构资金耗尽",
+      "title_cn": "中国采取行动，避免联合国气候科学机构资金衰退",
+      "url": "https://www.ft.com/content/3f4cd809-8f46-44d5-88a7-4cbb188db03d?syn-25a6b1a6=1",
+      "pub_raw": "2026-12-04T12:45:50.064Z",
+      "pub_sort_dt": "2026-12-04 20:45:50"
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "美国最新行动可能如何影响中国2027年经济规划",
+      "title_cn": "美国最新行动可能如何影响中国2027年经济规划",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-04/how-china-s-2027-economic-plans-may-be-shaped-by-latest-us-action",
+      "pub_raw": "2026-12-04T12:13:37.523Z",
+      "pub_sort_dt": "2026-12-04 20:13:37"
+    },
+    {
+      "source": "Reuters",
+      "title_en": "在华盛顿遭受抨击之际，英伟达黄仁勋在中国找到同情",
+      "title_cn": "在华盛顿峰会上，英伟达黄仁勋在中国找到了共鸣",
+      "url": "https://reut.rs/4CLbAWw",
+      "pub_raw": "2026-12-04T12:13:37.473Z",
+      "pub_sort_dt": "2026-12-04 20:13:37"
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "特斯拉获得中国对高级驾驶辅助系统的部分批准",
+      "title_cn": "特斯拉获得中国对高级驾驶辅助系统的部分批准",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/tesla-gets-partial-china-nod-for-advanced-driver-assistance",
+      "pub_raw": "2026-12-04T11:25:37.797Z",
+      "pub_sort_dt": "2026-12-04 19:25:37"
+    },
+    {
+      "source": "Financial Times",
+      "title_en": "《GTA VI》因台湾旗帜在中国引发愤怒",
+      "title_cn": "《GTA VI》因台湾旗帜在中国引发愤怒",
+      "url": "https://www.ft.com/content/5feeaaa9-e3d0-4d3b-b861-6af23a4bb13a?syn-25a6b1a6=1",
+      "pub_raw": "2026-12-04T11:25:37.552Z",
+      "pub_sort_dt": "2026-12-04 19:25:37"
+    },
+    {
+      "source": "Reuters",
+      "title_en": "台湾招标采购预计10万吨美国原产小麦",
+      "title_cn": "台湾招标采购预计10万吨美国原产小麦",
+      "url": "https://reut.rs/4CLs7tu",
+      "pub_raw": "2026-12-04T11:09:52.032Z",
+      "pub_sort_dt": "2026-12-04 19:09:52"
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "桥水中国考虑推出新工具，宏观基金遭遇亏损",
+      "title_cn": "桥水中国考虑推出新工具，宏观基金遭遇亏损",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/bridgewater-china-mulls-new-tools-as-macro-funds-post-losses",
+      "pub_raw": "2026-12-04T10:21:34.528Z",
+      "pub_sort_dt": "2026-12-04 18:21:34"
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "《侠盗猎车手 VI》因台湾旗帜在中国引发反弹",
+      "title_cn": "《侠盗猎车手 VI》因台湾旗帜在中国引发反弹",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/gta-vi-sparks-china-backlash-over-depictation-of-taiwanese-flag",
+      "pub_raw": "2026-12-04T10:05:37.933Z",
+      "pub_sort_dt": "2026-12-04 18:05:37"
     },
     {
       "source": "Reuters",
       "title_en": "香港法院判定三人谋杀模特罪名成立",
-      "title_cn": "香港法院判定三人谋杀模特罪名成立",
+      "title_cn": "香港法院判定三人谋杀名成立",
       "url": "https://reut.rs/4AJap8F",
       "pub_raw": "2026-12-04T09:33:31.417Z",
       "pub_sort_dt": "2026-12-04 17:33:31"
@@ -345,18 +465,10 @@
     {
       "source": "Reuters",
       "title_en": "中国将在其规模最大的航展上展示隐形战机和机器人士兵",
-      "title_cn": "中国将在其规模最大的航展上展示隐形战机和机器人士兵",
+      "title_cn": "中国将在其规模最大的航展上隐形展示战机和机器人士兵",
       "url": "https://reut.rs/4geGVXJ",
       "pub_raw": "2026-12-04T09:01:58.288Z",
       "pub_sort_dt": "2026-12-04 17:01:58"
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "《GTA VI》因描绘台湾旗帜在中国引发反弹",
-      "title_cn": "《GTA VI》因描绘台湾旗帜在中国引发反弹",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/gta-vi-sparks-china-backlash-over-depictation-of-taiwanese-flag",
-      "pub_raw": "2026-12-04T07:41:30.870Z",
-      "pub_sort_dt": "2026-12-04 15:41:30"
     },
     {
       "source": "Reuters",
@@ -369,7 +481,7 @@
     {
       "source": "Bloomberg",
       "title_en": "中国将制定2027年经济规划，应对美国技术限制",
-      "title_cn": "中国将制定2027年经济规划，应对美国技术限制",
+      "title_cn": "中国将制定2027年经济规划，应对美国技术",
       "url": "https://www.bloomberg.com/news/articles/2026-12-03/china-set-to-map-out-2027-economic-plans-under-us-tech-pressure",
       "pub_raw": "2026-12-04T05:50:01.996Z",
       "pub_sort_dt": "2026-12-04 13:50:01"
@@ -381,118 +493,6 @@
       "url": "https://www.ft.com/content/8591fdf6-be02-4d6c-838c-083c67a6c0de?syn-25a6b1a6=1",
       "pub_raw": "2026-12-04T05:17:39.545Z",
       "pub_sort_dt": "2026-12-04 13:17:39"
-    },
-    {
-      "source": "Reuters",
-      "title_en": "驻台北高级外交官表示，德国与台湾的关系不由中国说了算",
-      "title_cn": "驻台北高级外交官表示，德国与台湾的关系不由中国说了算",
-      "url": "https://reut.rs/4jnr0Ze",
-      "pub_raw": "2026-12-04T05:02:06.499Z",
-      "pub_sort_dt": "2026-12-04 13:02:06"
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "中国试图为持续下跌的股市筑底",
-      "title_cn": "中国试图为持续下跌的股市筑底",
-      "url": "https://www.bloomberg.com/news/newsletters/2026-12-04/china-tries-to-build-a-floor-under-the-sliding-stock-market",
-      "pub_raw": "2026-12-04T04:45:42.490Z",
-      "pub_sort_dt": "2026-12-04 12:45:42"
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "中国人民银行加大年末流动性支持力度，以促进增长、缓解风险",
-      "title_cn": "中国人民银行加大年末流动性支持力度，以促进增长、缓解风险",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/pboc-boosts-year-end-liquidity-support-to-spur-growth-ease-risk",
-      "pub_raw": "2026-12-04T03:41:41.644Z",
-      "pub_sort_dt": "2026-12-04 11:41:41"
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "BI称，中国国家队11月买入创纪录规模的ETF",
-      "title_cn": "BI称，中国国家队11月买入创纪录规模的ETF",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/china-s-national-team-bought-record-etfs-in-november-says-bi",
-      "pub_raw": "2026-12-04T03:25:33.890Z",
-      "pub_sort_dt": "2026-12-04 11:25:33"
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "MiniMax发布采用中国芯片的新AI模型，股价飙升48%",
-      "title_cn": "MiniMax发布采用中国芯片的新AI模型，股价飙升48%",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-03/minimax-unveils-new-ai-model-built-to-run-on-chinese-chips",
-      "pub_raw": "2026-12-04T02:21:44.066Z",
-      "pub_sort_dt": "2026-12-04 10:21:44"
-    },
-    {
-      "source": "Reuters",
-      "title_en": "梅赛德斯-奔驰和UAW支持修订后的立法，禁止中国汽车进入美国",
-      "title_cn": "梅赛德斯-奔驰和UAW支持修订后的立法，禁止中国汽车进入美国",
-      "url": "https://reut.rs/4CGflMK",
-      "pub_raw": "2026-12-04T02:21:43.794Z",
-      "pub_sort_dt": "2026-12-04 10:21:43"
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "字节跳动在中国以外最大数据中心的贷款遭遇延迟",
-      "title_cn": "字节跳动在中国以外最大数据中心的贷款遭遇延迟",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-03/bytedance-s-brazil-data-center-push-hits-snag-after-us-crackdown",
-      "pub_raw": "2026-12-04T01:15:10.339Z",
-      "pub_sort_dt": "2026-12-04 09:15:10"
-    },
-    {
-      "source": "Reuters",
-      "title_en": "美国国务院称，中国将美国学者 Min Zin 转入刑事拘留设施",
-      "title_cn": "美国国务院称，中国将美国学者 Min Zin 转入刑事拘留设施",
-      "url": "https://reut.rs/48TAKEC",
-      "pub_raw": "2026-12-04T00:51:42.856Z",
-      "pub_sort_dt": "2026-12-04 08:51:42"
-    },
-    {
-      "source": "Reuters",
-      "title_en": "随着全球安全担忧加剧，中国人工智能模型助力发现加密漏洞",
-      "title_cn": "随着全球安全担忧加剧，中国人工智能模型助力发现加密漏洞",
-      "url": "https://reut.rs/4zXftET",
-      "pub_raw": "2026-12-03T22:37:34.374Z",
-      "pub_sort_dt": "2026-12-04 06:37:34"
-    },
-    {
-      "source": "Reuters",
-      "title_en": "中国在珠海航展前展示人形军用机器人",
-      "title_cn": "中国在珠海航展前展示人形军用机器人",
-      "url": "https://reut.rs/4fcQfel",
-      "pub_raw": "2026-12-03T21:17:50.277Z",
-      "pub_sort_dt": "2026-12-04 05:17:50"
-    },
-    {
-      "source": "Reuters",
-      "title_en": "随着全球对人工智能安全的担忧加剧，中国 DeepSeek 对开源模型设限",
-      "title_cn": "随着全球对人工智能安全的担忧加剧，中国 DeepSeek 对开源模型设限",
-      "url": "https://reut.rs/3XguLas",
-      "pub_raw": "2026-12-03T20:29:49.722Z",
-      "pub_sort_dt": "2026-12-04 04:29:49"
-    },
-    {
-      "source": "Wall Street Journal",
-      "title_en": "黄仁勋暗示，他与中国政府的接触有限",
-      "title_cn": "黄仁勋暗示，他与中国政府的接触有限",
-      "url": "https://on.wsj.com/4A0DhIg",
-      "pub_raw": "2026-12-03T18:21:48.830Z",
-      "pub_sort_dt": "2026-12-04 02:21:48"
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "PAG将中国资产变现的策略",
-      "title_cn": "PAG将中国资产变现的策略",
-      "url": "https://www.bloomberg.com/news/newsletters/2026-12-03/pag-s-playbook-for-monetizing-china-assets",
-      "pub_raw": "2026-12-03T15:09:54.284Z",
-      "pub_sort_dt": "2026-12-03 23:09:54"
-    },
-    {
-      "source": "The Economist",
-      "title_en": "中国地方政府越来越依赖随意罚款",
-      "title_cn": "中国地方政府越来越依赖随意罚款",
-      "url": "https://www.economist.com/china/2026/12/03/chinas-local-governments-rely-ever-more-on-arbitrary-fines",
-      "pub_raw": "2026-12-03T14:53:46.443Z",
-      "pub_sort_dt": "2026-12-03 22:53:46"
     }
   ]
 }
