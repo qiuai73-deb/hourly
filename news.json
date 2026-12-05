@@ -1,99 +1,163 @@
 {
-  "update_cst": "2026-12-05 06:01:28 北京时间",
+  "update_cst": "2026-12-05 18:01:11 北京时间",
   "total_count": 30,
   "source_stat": {
     "China Buzzing": 10,
     "The Economist": 0,
     "Bloomberg": 6,
-    "Financial Times": 4,
+    "Financial Times": 3,
     "Wall Street Journal": 0,
-    "Reuters": 10
+    "Reuters": 11
   },
   "china_news": [
     {
       "source": "China Buzzing",
-      "title_en": "中国核电装机容量将超过法国——ANS / Nuclear Newswire - American Nuclear Society -- ANS",
-      "title_cn": "中国核电装机容量将超过法国——ANS / Nuclear Newswire - 美国核学会 -- ANS",
-      "url": "https://www.ans.org/news/2026-12-04/article-8637/china-to-surpass-france-in-nuclear-power-capacity/",
-      "pub_raw": "2026-12-04T21:26:29.000Z",
-      "pub_sort_dt": "2026-12-05 05:26:29"
+      "title_en": "德国新闻：瓦德富尔敦促巴基斯坦和中国帮助结束乌克兰战争 - DW.com",
+      "title_cn": "德国新闻：瓦德富尔敦促巴基斯坦和中国帮助结束乌克兰战争 - DW.com",
+      "url": "https://www.dw.com/en/germany-news-wadephul-urges-pakistan-china-to-help-end-ukraine-war/live-80147897",
+      "pub_raw": "2026-12-05T08:35:34.000Z",
+      "pub_sort_dt": "2026-12-05 16:35:34"
     },
     {
       "source": "China Buzzing",
-      "title_en": "中国与台湾动态，2026年12月4日 - American Enterprise Institute - AEI",
-      "title_cn": "中国与台湾动态，2026年12月4日 - 美国企业研究所 - AEI",
-      "url": "https://www.aei.org/commentary/china-taiwan-update-december-4-2026/",
-      "pub_raw": "2026-12-04T20:34:41.000Z",
-      "pub_sort_dt": "2026-12-05 04:34:41"
+      "title_en": "中国官方媒体希望一场足球赛事证明什么 - Global Voices",
+      "title_cn": "中国官方媒体希望举办一场足球赛事证明什么 - Global Voices",
+      "url": "https://globalvoices.org/2026/12/05/what-chinas-state-media-asks-a-football-tournament-to-prove/",
+      "pub_raw": "2026-12-05T08:04:06.000Z",
+      "pub_sort_dt": "2026-12-05 16:04:06"
     },
     {
       "source": "China Buzzing",
-      "title_en": "美国就 Nvidia、中国芯片举行听证会前，Lutnick 面临的压力不断增加 - U.S. News & World Report",
-      "title_cn": "美国对Nvidia、中国芯片发起威胁，Lutnick面临的压力不断增加 - 美国新闻与世界报道",
-      "url": "https://www.usnews.com/news/politics/articles/2026-12-04/pressure-mounts-on-lutnick-ahead-of-us-hearing-on-nvidia-china-chips",
-      "pub_raw": "2026-12-04T20:25:00.000Z",
-      "pub_sort_dt": "2026-12-05 04:25:00"
+      "title_en": "中国：卡车在隧道内起火，数十人遇难 - DW.com",
+      "title_cn": "中国：卡车在隧道内起火，货运人遇难 - DW.com",
+      "url": "https://www.dw.com/en/china-dozens-killed-as-truck-catches-fire-inside-tunnel/a-80147833",
+      "pub_raw": "2026-12-05T07:49:14.000Z",
+      "pub_sort_dt": "2026-12-05 15:49:14"
     },
     {
       "source": "China Buzzing",
-      "title_en": "据称，在人工智能的协助下，中国入侵了美国多个政府机构 - The New York Times",
-      "title_cn": "宣称，在人工智能的协助下，中国入侵了美国多个政府机构 - 纽约时报中文网",
-      "url": "https://www.nytimes.com/2026/12/04/us/politics/ai-china-computer-security.html",
-      "pub_raw": "2026-12-04T20:22:24.000Z",
-      "pub_sort_dt": "2026-12-05 04:22:24"
+      "title_en": "中国高速公路隧道火灾造成26人死亡，官媒报道 - BBC",
+      "title_cn": "中国高速公路隧道火灾造成26人死亡，官媒报道 - BBC",
+      "url": "https://www.bbc.com/news/articles/cmg46g5657e6o",
+      "pub_raw": "2026-12-05T06:05:38.000Z",
+      "pub_sort_dt": "2026-12-05 14:05:38"
     },
     {
       "source": "China Buzzing",
-      "title_en": "报告：中国测试了天基拦截器 - Breaking Defense",
-      "title_cn": "报告：中国测试了天基拦截器 - Breaking Defense",
-      "url": "https://breakingdefense.com/2026/12/china-tested-a-space-based-interceptor-report/",
-      "pub_raw": "2026-12-04T20:08:34.000Z",
-      "pub_sort_dt": "2026-12-05 04:08:34"
+      "title_en": "中国的碳排放量居世界首位，同时也是全球最大的绿色技术出口国，遥遥领先 - CNBC",
+      "title_cn": "中国的碳排放量居世界首位，同时也是全球最大的绿色技术出口国，遥遥领先 - CNBC",
+      "url": "https://www.cnbc.com/2026/12/05/china-clean-tech-exports-carbon-emissions.html",
+      "pub_raw": "2026-12-05T06:00:01.000Z",
+      "pub_sort_dt": "2026-12-05 14:00:01"
     },
     {
       "source": "China Buzzing",
-      "title_en": "黄仁勋的证词揭示了对中国问题的盲点 - The New York Times",
-      "title_cn": "黄仁勋的证词揭示了对中国问题的盲点 - 纽约时报",
-      "url": "https://www.nytimes.com/2026/12/04/us/politics/jensen-huang-china-blind-spot.html",
-      "pub_raw": "2026-12-04T19:49:50.000Z",
-      "pub_sort_dt": "2026-12-05 03:49:50"
+      "title_en": "消息人士称，埃克森美孚考察了中国持有权益的委内瑞拉重点石油项目 - The China-Global South Project",
+      "title_cn": "消息人士称，埃克森美孚试点了中国持有权益的重点石油项目——中国-全球南方项目",
+      "url": "https://chinaglobalsouth.com/2026/12/05/exxon-china-venezuela-oil-investment/",
+      "pub_raw": "2026-12-05T05:41:59.000Z",
+      "pub_sort_dt": "2026-12-05 13:41:59"
     },
     {
       "source": "China Buzzing",
-      "title_en": "中国的 Gestala 为超声波脑机接口融资 4500 万美元 - Dealroom",
-      "title_cn": "中国的 Gestala 为探针脑机接口融资 4500 万美元 - Dealroom",
-      "url": "https://app.dealroom.co/news/note/china-s-gestala-raises-45m-for-ultrasound-brain-interface",
-      "pub_raw": "2026-12-04T19:41:10.000Z",
-      "pub_sort_dt": "2026-12-05 03:41:10"
+      "title_en": "物流网络不断扩展，让中国西北部新疆的生活更加便利 - CGTN",
+      "title_cn": "物流网络不断拓展，让中国西北部新疆的生活更加便利 - CGTN",
+      "url": "https://news.cgtn.com/news/2026-12-05/Expanding-logistics-network-makes-life-more-convenient-in-NW-China-s-Xinjiang-1SCEoUgGBVK/p.html",
+      "pub_raw": "2026-12-05T05:40:37.000Z",
+      "pub_sort_dt": "2026-12-05 13:40:37"
     },
     {
       "source": "China Buzzing",
-      "title_en": "美中人工智能“竞赛”实际上毫无意义 - Foreign Policy",
-      "title_cn": "美中人工智能“竞赛”实际上毫无意义 - 外交政策",
-      "url": "https://foreignpolicy.com/2026/12/04/us-china-ai-race-nvidia-jensen-huang-senate-hearing/",
-      "pub_raw": "2026-12-04T18:58:14.000Z",
-      "pub_sort_dt": "2026-12-05 02:58:14"
+      "title_en": "黄在国会遭盘问后，中国民众既同情又愤慨 - The New York Times",
+      "title_cn": "黄在国会惨盘问后，中国民众既同情又愤慨 - 纽约时报",
+      "url": "https://www.nytimes.com/2026/12/05/world/asia/sympathy-china-huang-congress.html",
+      "pub_raw": "2026-12-05T05:24:34.000Z",
+      "pub_sort_dt": "2026-12-05 13:24:34"
     },
     {
       "source": "China Buzzing",
-      "title_en": "苏丹军队取得进展之际，中国签署1,400万美元重建协议 - Al-Monitor",
-      "title_cn": "苏丹军队取得进展之际，中国签署1,400万美元重建协议 - Al-Monitor",
-      "url": "https://www.al-monitor.com/originals/2026/12/china-signs-14m-reconstruction-deal-sudan-army-makes-gains",
-      "pub_raw": "2026-12-04T18:43:49.000Z",
-      "pub_sort_dt": "2026-12-05 02:43:49"
+      "title_en": "中美人工智能竞赛让世界各国旁观者倍感紧张 - The New York Times",
+      "title_cn": "中美人工智能竞赛让各国旁观者倍感紧张 - 纽约时报中文网",
+      "url": "https://www.nytimes.com/2026/12/05/world/europe/ai-us-china-arms-race-existential.html",
+      "pub_raw": "2026-12-05T05:01:08.000Z",
+      "pub_sort_dt": "2026-12-05 13:01:08"
     },
     {
       "source": "China Buzzing",
-      "title_en": "独家：消息人士称，中国在前所未有的太空测试中向导弹发射卫星武器 - Reuters",
-      "title_cn": "独家：消息人士称，中国在太空测试中向导弹发射卫星武器 - 路透社",
-      "url": "https://www.reuters.com/world/china/china-fired-satellite-weapon-missile-unprecedented-space-test-sources-say-2026-12-04/",
-      "pub_raw": "2026-12-04T18:00:37.000Z",
-      "pub_sort_dt": "2026-12-05 02:00:37"
+      "title_en": "中国一交通隧道发生火灾，造成26人死亡 - Al Jazeera",
+      "title_cn": "中国一交通隧道发生火灾，造成26人死亡 - 半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/5/fire-breaks-out-in-chinese-traffic-tunnel-kills-26",
+      "pub_raw": "2026-12-05T04:44:49.000Z",
+      "pub_sort_dt": "2026-12-05 12:44:49"
     }
   ],
   "media_news": [
     {
       "source": "Reuters",
+      "title_en": "据央视报道，中国福建一高速公路隧道内卡车起火，造成26人死亡",
+      "title_cn": "据央视报道，中国福建一高速公路隧道内卡车起火，造成26人死亡",
+      "url": "https://reut.rs/4A1itA4",
+      "pub_raw": "2026-12-05T09:17:32.202Z",
+      "pub_sort_dt": "2026-12-05 17:17:32"
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Nvidia在美国合规审查中标记台湾芯片出货情况",
+      "title_cn": "Nvidia在美国合规审查中标记台湾芯片出货情况",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/nvidia-flags-taiwan-chip-shipments-in-us-compliance-review",
+      "pub_raw": "2026-12-05T07:41:36.292Z",
+      "pub_sort_dt": "2026-12-05 15:41:36"
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "据央视报道，中国福建一高速公路隧道火灾造成26人死亡",
+      "title_cn": "据央视报道，中国福建一高速公路隧道火灾造成26人死亡",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/china-highway-tunnel-fire-kills-22-in-fujian-province-cctv-says",
+      "pub_raw": "2026-12-05T05:02:00.253Z",
+      "pub_sort_dt": "2026-12-05 13:02:00"
+    },
+    {
+      "source": "Reuters",
+      "title_en": "独家：消息人士称，埃克森美孚检查了中国持有股份的委内瑞拉重要石油项目",
+      "title_cn": "独家：消息人士称，埃克森美孚检查了中国持有股份的重要石油项目",
+      "url": "https://reut.rs/4kUXyes",
+      "pub_raw": "2026-12-05T01:33:36.408Z",
+      "pub_sort_dt": "2026-12-05 09:33:36"
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Kinmokusei 在香港大厦17楼供应朴实新鲜的厨师发办料理",
+      "title_cn": "金木星在香港大厦17楼供应朴实新鲜的厨师制作料理",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/kinmokusei-serves-humble-fresh-omakase-on-17th-floor-of-hong-kong-tower",
+      "pub_raw": "2026-12-05T00:13:42.612Z",
+      "pub_sort_dt": "2026-12-05 08:13:42"
+    },
+    {
+      "source": "Reuters",
+      "title_en": "《纽约时报》报道称，与中国有关联的黑客利用人工智能入侵美国政府机构",
+      "title_cn": "《纽约时报》报道称，与中国有关联的黑客利用人工智能入侵美国政府机构",
+      "url": "https://reut.rs/4jiPOlc",
+      "pub_raw": "2026-12-05T00:13:42.555Z",
+      "pub_sort_dt": "2026-12-05 08:13:42"
+    },
+    {
+      "source": "Reuters",
+      "title_en": "在美国就 Nvidia 与中国芯片举行听证会前，Lutnick 面临的压力不断增大",
+      "title_cn": "在美国就Nvidia与中国芯片实现压力会前，Lutnick面临的压力不断增加",
+      "url": "https://reut.rs/4jxquqr",
+      "pub_raw": "2026-12-04T23:57:36.506Z",
+      "pub_sort_dt": "2026-12-05 07:57:36"
+    },
+    {
+      "source": "Reuters",
+      "title_en": "《纽约时报》报道，疑与中国有关联的黑客据称入侵了美国多个机构",
+      "title_cn": "《纽约时报》报道，质疑与中国有关联的黑客入侵美国多家机构",
+      "url": "https://reut.rs/4jBpLog",
+      "pub_raw": "2026-12-04T23:57:36.502Z",
+      "pub_sort_dt": "2026-12-05 07:57:36"
+    },
+    {
+      "source": "Reuters",
       "title_en": "礼来在中国推出减肥药片",
       "title_cn": "礼来在中国生产减肥药片",
       "url": "https://reut.rs/3XLGvBO",
@@ -187,152 +251,152 @@
       "url": "https://www.ft.com/content/5feeaaa9-e3d0-4d3b-b861-6af23a4bb13a?syn-25a6b1a6=1",
       "pub_raw": "2026-12-04T11:25:37.552Z",
       "pub_sort_dt": "2026-12-04 19:25:37"
-    },
-    {
-      "source": "Reuters",
-      "title_en": "台湾招标采购预计10万吨美国原产小麦",
-      "title_cn": "台湾招标采购预计10万吨美国原产小麦",
-      "url": "https://reut.rs/4CLs7tu",
-      "pub_raw": "2026-12-04T11:09:52.032Z",
-      "pub_sort_dt": "2026-12-04 19:09:52"
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "桥水中国考虑推出新工具，宏观基金遭遇亏损",
-      "title_cn": "桥水中国考虑推出新工具，宏观基金遭遇亏损",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/bridgewater-china-mulls-new-tools-as-macro-funds-post-losses",
-      "pub_raw": "2026-12-04T10:21:34.528Z",
-      "pub_sort_dt": "2026-12-04 18:21:34"
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "《侠盗猎车手 VI》因台湾旗帜在中国引发反弹",
-      "title_cn": "《侠盗猎车手 VI》因台湾旗帜在中国引发反弹",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/gta-vi-sparks-china-backlash-over-depictation-of-taiwanese-flag",
-      "pub_raw": "2026-12-04T10:05:37.933Z",
-      "pub_sort_dt": "2026-12-04 18:05:37"
-    },
-    {
-      "source": "Reuters",
-      "title_en": "香港法院判定三人谋杀模特罪名成立",
-      "title_cn": "香港法院判定三人谋杀名成立",
-      "url": "https://reut.rs/4AJap8F",
-      "pub_raw": "2026-12-04T09:33:31.417Z",
-      "pub_sort_dt": "2026-12-04 17:33:31"
-    },
-    {
-      "source": "Reuters",
-      "title_en": "中国将在其规模最大的航展上展示隐形战机和机器人士兵",
-      "title_cn": "中国将在其规模最大的航展上隐形展示战机和机器人士兵",
-      "url": "https://reut.rs/4geGVXJ",
-      "pub_raw": "2026-12-04T09:01:58.288Z",
-      "pub_sort_dt": "2026-12-04 17:01:58"
-    },
-    {
-      "source": "Reuters",
-      "title_en": "数据安全担忧加剧，中国网络安全股大幅上涨",
-      "title_cn": "数据安全担忧加剧，中国网络安全股大幅上涨",
-      "url": "https://reut.rs/4fdMvJF",
-      "pub_raw": "2026-12-04T06:37:36.955Z",
-      "pub_sort_dt": "2026-12-04 14:37:36"
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "中国将制定2027年经济规划，应对美国技术限制",
-      "title_cn": "中国将制定2027年经济规划，应对美国技术",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-03/china-set-to-map-out-2027-economic-plans-under-us-tech-pressure",
-      "pub_raw": "2026-12-04T05:50:01.996Z",
-      "pub_sort_dt": "2026-12-04 13:50:01"
-    },
-    {
-      "source": "Financial Times",
-      "title_en": "中国的 DeepSeek 和 Moonshot 进军机器人的“物理 AI”领域",
-      "title_cn": "中国的 DeepSeek 和 Moonshot 进军机器人的“物理 AI”领域",
-      "url": "https://www.ft.com/content/8591fdf6-be02-4d6c-838c-083c67a6c0de?syn-25a6b1a6=1",
-      "pub_raw": "2026-12-04T05:17:39.545Z",
-      "pub_sort_dt": "2026-12-04 13:17:39"
     }
   ],
   "news": [
     {
       "source": "China Buzzing",
-      "title_en": "中国核电装机容量将超过法国——ANS / Nuclear Newswire - American Nuclear Society -- ANS",
-      "title_cn": "中国核电装机容量将超过法国——ANS / Nuclear Newswire - 美国核学会 -- ANS",
-      "url": "https://www.ans.org/news/2026-12-04/article-8637/china-to-surpass-france-in-nuclear-power-capacity/",
-      "pub_raw": "2026-12-04T21:26:29.000Z",
-      "pub_sort_dt": "2026-12-05 05:26:29"
+      "title_en": "德国新闻：瓦德富尔敦促巴基斯坦和中国帮助结束乌克兰战争 - DW.com",
+      "title_cn": "德国新闻：瓦德富尔敦促巴基斯坦和中国帮助结束乌克兰战争 - DW.com",
+      "url": "https://www.dw.com/en/germany-news-wadephul-urges-pakistan-china-to-help-end-ukraine-war/live-80147897",
+      "pub_raw": "2026-12-05T08:35:34.000Z",
+      "pub_sort_dt": "2026-12-05 16:35:34"
     },
     {
       "source": "China Buzzing",
-      "title_en": "中国与台湾动态，2026年12月4日 - American Enterprise Institute - AEI",
-      "title_cn": "中国与台湾动态，2026年12月4日 - 美国企业研究所 - AEI",
-      "url": "https://www.aei.org/commentary/china-taiwan-update-december-4-2026/",
-      "pub_raw": "2026-12-04T20:34:41.000Z",
-      "pub_sort_dt": "2026-12-05 04:34:41"
+      "title_en": "中国官方媒体希望一场足球赛事证明什么 - Global Voices",
+      "title_cn": "中国官方媒体希望举办一场足球赛事证明什么 - Global Voices",
+      "url": "https://globalvoices.org/2026/12/05/what-chinas-state-media-asks-a-football-tournament-to-prove/",
+      "pub_raw": "2026-12-05T08:04:06.000Z",
+      "pub_sort_dt": "2026-12-05 16:04:06"
     },
     {
       "source": "China Buzzing",
-      "title_en": "美国就 Nvidia、中国芯片举行听证会前，Lutnick 面临的压力不断增加 - U.S. News & World Report",
-      "title_cn": "美国对Nvidia、中国芯片发起威胁，Lutnick面临的压力不断增加 - 美国新闻与世界报道",
-      "url": "https://www.usnews.com/news/politics/articles/2026-12-04/pressure-mounts-on-lutnick-ahead-of-us-hearing-on-nvidia-china-chips",
-      "pub_raw": "2026-12-04T20:25:00.000Z",
-      "pub_sort_dt": "2026-12-05 04:25:00"
+      "title_en": "中国：卡车在隧道内起火，数十人遇难 - DW.com",
+      "title_cn": "中国：卡车在隧道内起火，货运人遇难 - DW.com",
+      "url": "https://www.dw.com/en/china-dozens-killed-as-truck-catches-fire-inside-tunnel/a-80147833",
+      "pub_raw": "2026-12-05T07:49:14.000Z",
+      "pub_sort_dt": "2026-12-05 15:49:14"
     },
     {
       "source": "China Buzzing",
-      "title_en": "据称，在人工智能的协助下，中国入侵了美国多个政府机构 - The New York Times",
-      "title_cn": "宣称，在人工智能的协助下，中国入侵了美国多个政府机构 - 纽约时报中文网",
-      "url": "https://www.nytimes.com/2026/12/04/us/politics/ai-china-computer-security.html",
-      "pub_raw": "2026-12-04T20:22:24.000Z",
-      "pub_sort_dt": "2026-12-05 04:22:24"
+      "title_en": "中国高速公路隧道火灾造成26人死亡，官媒报道 - BBC",
+      "title_cn": "中国高速公路隧道火灾造成26人死亡，官媒报道 - BBC",
+      "url": "https://www.bbc.com/news/articles/cmg46g5657e6o",
+      "pub_raw": "2026-12-05T06:05:38.000Z",
+      "pub_sort_dt": "2026-12-05 14:05:38"
     },
     {
       "source": "China Buzzing",
-      "title_en": "报告：中国测试了天基拦截器 - Breaking Defense",
-      "title_cn": "报告：中国测试了天基拦截器 - Breaking Defense",
-      "url": "https://breakingdefense.com/2026/12/china-tested-a-space-based-interceptor-report/",
-      "pub_raw": "2026-12-04T20:08:34.000Z",
-      "pub_sort_dt": "2026-12-05 04:08:34"
+      "title_en": "中国的碳排放量居世界首位，同时也是全球最大的绿色技术出口国，遥遥领先 - CNBC",
+      "title_cn": "中国的碳排放量居世界首位，同时也是全球最大的绿色技术出口国，遥遥领先 - CNBC",
+      "url": "https://www.cnbc.com/2026/12/05/china-clean-tech-exports-carbon-emissions.html",
+      "pub_raw": "2026-12-05T06:00:01.000Z",
+      "pub_sort_dt": "2026-12-05 14:00:01"
     },
     {
       "source": "China Buzzing",
-      "title_en": "黄仁勋的证词揭示了对中国问题的盲点 - The New York Times",
-      "title_cn": "黄仁勋的证词揭示了对中国问题的盲点 - 纽约时报",
-      "url": "https://www.nytimes.com/2026/12/04/us/politics/jensen-huang-china-blind-spot.html",
-      "pub_raw": "2026-12-04T19:49:50.000Z",
-      "pub_sort_dt": "2026-12-05 03:49:50"
+      "title_en": "消息人士称，埃克森美孚考察了中国持有权益的委内瑞拉重点石油项目 - The China-Global South Project",
+      "title_cn": "消息人士称，埃克森美孚试点了中国持有权益的重点石油项目——中国-全球南方项目",
+      "url": "https://chinaglobalsouth.com/2026/12/05/exxon-china-venezuela-oil-investment/",
+      "pub_raw": "2026-12-05T05:41:59.000Z",
+      "pub_sort_dt": "2026-12-05 13:41:59"
     },
     {
       "source": "China Buzzing",
-      "title_en": "中国的 Gestala 为超声波脑机接口融资 4500 万美元 - Dealroom",
-      "title_cn": "中国的 Gestala 为探针脑机接口融资 4500 万美元 - Dealroom",
-      "url": "https://app.dealroom.co/news/note/china-s-gestala-raises-45m-for-ultrasound-brain-interface",
-      "pub_raw": "2026-12-04T19:41:10.000Z",
-      "pub_sort_dt": "2026-12-05 03:41:10"
+      "title_en": "物流网络不断扩展，让中国西北部新疆的生活更加便利 - CGTN",
+      "title_cn": "物流网络不断拓展，让中国西北部新疆的生活更加便利 - CGTN",
+      "url": "https://news.cgtn.com/news/2026-12-05/Expanding-logistics-network-makes-life-more-convenient-in-NW-China-s-Xinjiang-1SCEoUgGBVK/p.html",
+      "pub_raw": "2026-12-05T05:40:37.000Z",
+      "pub_sort_dt": "2026-12-05 13:40:37"
     },
     {
       "source": "China Buzzing",
-      "title_en": "美中人工智能“竞赛”实际上毫无意义 - Foreign Policy",
-      "title_cn": "美中人工智能“竞赛”实际上毫无意义 - 外交政策",
-      "url": "https://foreignpolicy.com/2026/12/04/us-china-ai-race-nvidia-jensen-huang-senate-hearing/",
-      "pub_raw": "2026-12-04T18:58:14.000Z",
-      "pub_sort_dt": "2026-12-05 02:58:14"
+      "title_en": "黄在国会遭盘问后，中国民众既同情又愤慨 - The New York Times",
+      "title_cn": "黄在国会惨盘问后，中国民众既同情又愤慨 - 纽约时报",
+      "url": "https://www.nytimes.com/2026/12/05/world/asia/sympathy-china-huang-congress.html",
+      "pub_raw": "2026-12-05T05:24:34.000Z",
+      "pub_sort_dt": "2026-12-05 13:24:34"
     },
     {
       "source": "China Buzzing",
-      "title_en": "苏丹军队取得进展之际，中国签署1,400万美元重建协议 - Al-Monitor",
-      "title_cn": "苏丹军队取得进展之际，中国签署1,400万美元重建协议 - Al-Monitor",
-      "url": "https://www.al-monitor.com/originals/2026/12/china-signs-14m-reconstruction-deal-sudan-army-makes-gains",
-      "pub_raw": "2026-12-04T18:43:49.000Z",
-      "pub_sort_dt": "2026-12-05 02:43:49"
+      "title_en": "中美人工智能竞赛让世界各国旁观者倍感紧张 - The New York Times",
+      "title_cn": "中美人工智能竞赛让各国旁观者倍感紧张 - 纽约时报中文网",
+      "url": "https://www.nytimes.com/2026/12/05/world/europe/ai-us-china-arms-race-existential.html",
+      "pub_raw": "2026-12-05T05:01:08.000Z",
+      "pub_sort_dt": "2026-12-05 13:01:08"
     },
     {
       "source": "China Buzzing",
-      "title_en": "独家：消息人士称，中国在前所未有的太空测试中向导弹发射卫星武器 - Reuters",
-      "title_cn": "独家：消息人士称，中国在太空测试中向导弹发射卫星武器 - 路透社",
-      "url": "https://www.reuters.com/world/china/china-fired-satellite-weapon-missile-unprecedented-space-test-sources-say-2026-12-04/",
-      "pub_raw": "2026-12-04T18:00:37.000Z",
-      "pub_sort_dt": "2026-12-05 02:00:37"
+      "title_en": "中国一交通隧道发生火灾，造成26人死亡 - Al Jazeera",
+      "title_cn": "中国一交通隧道发生火灾，造成26人死亡 - 半岛电视台",
+      "url": "https://www.aljazeera.com/news/2026/12/5/fire-breaks-out-in-chinese-traffic-tunnel-kills-26",
+      "pub_raw": "2026-12-05T04:44:49.000Z",
+      "pub_sort_dt": "2026-12-05 12:44:49"
+    },
+    {
+      "source": "Reuters",
+      "title_en": "据央视报道，中国福建一高速公路隧道内卡车起火，造成26人死亡",
+      "title_cn": "据央视报道，中国福建一高速公路隧道内卡车起火，造成26人死亡",
+      "url": "https://reut.rs/4A1itA4",
+      "pub_raw": "2026-12-05T09:17:32.202Z",
+      "pub_sort_dt": "2026-12-05 17:17:32"
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Nvidia在美国合规审查中标记台湾芯片出货情况",
+      "title_cn": "Nvidia在美国合规审查中标记台湾芯片出货情况",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/nvidia-flags-taiwan-chip-shipments-in-us-compliance-review",
+      "pub_raw": "2026-12-05T07:41:36.292Z",
+      "pub_sort_dt": "2026-12-05 15:41:36"
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "据央视报道，中国福建一高速公路隧道火灾造成26人死亡",
+      "title_cn": "据央视报道，中国福建一高速公路隧道火灾造成26人死亡",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/china-highway-tunnel-fire-kills-22-in-fujian-province-cctv-says",
+      "pub_raw": "2026-12-05T05:02:00.253Z",
+      "pub_sort_dt": "2026-12-05 13:02:00"
+    },
+    {
+      "source": "Reuters",
+      "title_en": "独家：消息人士称，埃克森美孚检查了中国持有股份的委内瑞拉重要石油项目",
+      "title_cn": "独家：消息人士称，埃克森美孚检查了中国持有股份的重要石油项目",
+      "url": "https://reut.rs/4kUXyes",
+      "pub_raw": "2026-12-05T01:33:36.408Z",
+      "pub_sort_dt": "2026-12-05 09:33:36"
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Kinmokusei 在香港大厦17楼供应朴实新鲜的厨师发办料理",
+      "title_cn": "金木星在香港大厦17楼供应朴实新鲜的厨师制作料理",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/kinmokusei-serves-humble-fresh-omakase-on-17th-floor-of-hong-kong-tower",
+      "pub_raw": "2026-12-05T00:13:42.612Z",
+      "pub_sort_dt": "2026-12-05 08:13:42"
+    },
+    {
+      "source": "Reuters",
+      "title_en": "《纽约时报》报道称，与中国有关联的黑客利用人工智能入侵美国政府机构",
+      "title_cn": "《纽约时报》报道称，与中国有关联的黑客利用人工智能入侵美国政府机构",
+      "url": "https://reut.rs/4jiPOlc",
+      "pub_raw": "2026-12-05T00:13:42.555Z",
+      "pub_sort_dt": "2026-12-05 08:13:42"
+    },
+    {
+      "source": "Reuters",
+      "title_en": "在美国就 Nvidia 与中国芯片举行听证会前，Lutnick 面临的压力不断增大",
+      "title_cn": "在美国就Nvidia与中国芯片实现压力会前，Lutnick面临的压力不断增加",
+      "url": "https://reut.rs/4jxquqr",
+      "pub_raw": "2026-12-04T23:57:36.506Z",
+      "pub_sort_dt": "2026-12-05 07:57:36"
+    },
+    {
+      "source": "Reuters",
+      "title_en": "《纽约时报》报道，疑与中国有关联的黑客据称入侵了美国多个机构",
+      "title_cn": "《纽约时报》报道，质疑与中国有关联的黑客入侵美国多家机构",
+      "url": "https://reut.rs/4jBpLog",
+      "pub_raw": "2026-12-04T23:57:36.502Z",
+      "pub_sort_dt": "2026-12-05 07:57:36"
     },
     {
       "source": "Reuters",
@@ -429,70 +493,6 @@
       "url": "https://www.ft.com/content/5feeaaa9-e3d0-4d3b-b861-6af23a4bb13a?syn-25a6b1a6=1",
       "pub_raw": "2026-12-04T11:25:37.552Z",
       "pub_sort_dt": "2026-12-04 19:25:37"
-    },
-    {
-      "source": "Reuters",
-      "title_en": "台湾招标采购预计10万吨美国原产小麦",
-      "title_cn": "台湾招标采购预计10万吨美国原产小麦",
-      "url": "https://reut.rs/4CLs7tu",
-      "pub_raw": "2026-12-04T11:09:52.032Z",
-      "pub_sort_dt": "2026-12-04 19:09:52"
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "桥水中国考虑推出新工具，宏观基金遭遇亏损",
-      "title_cn": "桥水中国考虑推出新工具，宏观基金遭遇亏损",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/bridgewater-china-mulls-new-tools-as-macro-funds-post-losses",
-      "pub_raw": "2026-12-04T10:21:34.528Z",
-      "pub_sort_dt": "2026-12-04 18:21:34"
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "《侠盗猎车手 VI》因台湾旗帜在中国引发反弹",
-      "title_cn": "《侠盗猎车手 VI》因台湾旗帜在中国引发反弹",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/gta-vi-sparks-china-backlash-over-depictation-of-taiwanese-flag",
-      "pub_raw": "2026-12-04T10:05:37.933Z",
-      "pub_sort_dt": "2026-12-04 18:05:37"
-    },
-    {
-      "source": "Reuters",
-      "title_en": "香港法院判定三人谋杀模特罪名成立",
-      "title_cn": "香港法院判定三人谋杀名成立",
-      "url": "https://reut.rs/4AJap8F",
-      "pub_raw": "2026-12-04T09:33:31.417Z",
-      "pub_sort_dt": "2026-12-04 17:33:31"
-    },
-    {
-      "source": "Reuters",
-      "title_en": "中国将在其规模最大的航展上展示隐形战机和机器人士兵",
-      "title_cn": "中国将在其规模最大的航展上隐形展示战机和机器人士兵",
-      "url": "https://reut.rs/4geGVXJ",
-      "pub_raw": "2026-12-04T09:01:58.288Z",
-      "pub_sort_dt": "2026-12-04 17:01:58"
-    },
-    {
-      "source": "Reuters",
-      "title_en": "数据安全担忧加剧，中国网络安全股大幅上涨",
-      "title_cn": "数据安全担忧加剧，中国网络安全股大幅上涨",
-      "url": "https://reut.rs/4fdMvJF",
-      "pub_raw": "2026-12-04T06:37:36.955Z",
-      "pub_sort_dt": "2026-12-04 14:37:36"
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "中国将制定2027年经济规划，应对美国技术限制",
-      "title_cn": "中国将制定2027年经济规划，应对美国技术",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-03/china-set-to-map-out-2027-economic-plans-under-us-tech-pressure",
-      "pub_raw": "2026-12-04T05:50:01.996Z",
-      "pub_sort_dt": "2026-12-04 13:50:01"
-    },
-    {
-      "source": "Financial Times",
-      "title_en": "中国的 DeepSeek 和 Moonshot 进军机器人的“物理 AI”领域",
-      "title_cn": "中国的 DeepSeek 和 Moonshot 进军机器人的“物理 AI”领域",
-      "url": "https://www.ft.com/content/8591fdf6-be02-4d6c-838c-083c67a6c0de?syn-25a6b1a6=1",
-      "pub_raw": "2026-12-04T05:17:39.545Z",
-      "pub_sort_dt": "2026-12-04 13:17:39"
     }
   ]
 }
