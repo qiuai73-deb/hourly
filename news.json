@@ -1,101 +1,221 @@
 {
-  "update_cst": "2026-12-07 06:01:21 北京时间",
+  "update_cst": "2026-12-07 18:01:10 北京时间",
   "total_count": 30,
   "source_stat": {
     "China Buzzing": 10,
     "The Economist": 1,
-    "Bloomberg": 5,
-    "Financial Times": 2,
-    "Wall Street Journal": 0,
-    "Reuters": 12
+    "Bloomberg": 7,
+    "Financial Times": 1,
+    "Wall Street Journal": 1,
+    "Reuters": 10
   },
   "china_news": [
     {
       "source": "China Buzzing",
-      "title_en": "美国海军上将称，中国太空武器在测试中拦截了一枚导弹 - CNN",
-      "title_cn": "美国海军上将称，中国太空武器在测试中拦截一枚导弹 - CNN",
-      "url": "https://www.cnn.com/2026/12/06/politics/china-space-weapon-intercepts-missile-in-test",
-      "pub_raw": "2026-12-06T20:47:47.000Z",
-      "pub_sort_dt": "2026-12-07 04:47:47"
+      "title_en": "中国制造的C909客机将首次开通飞往澳大利亚的定期航班 - Reuters",
+      "title_cn": "中国制造的C909客机将首次开通飞往澳大利亚的定期航班 - Reuters",
+      "url": "https://www.reuters.com/world/asia-pacific/china-built-c909-jet-set-first-scheduled-flights-australia-2026-12-07/",
+      "pub_raw": "2026-12-07T09:15:29.000Z",
+      "pub_sort_dt": "2026-12-07 17:15:29"
     },
     {
       "source": "China Buzzing",
-      "title_en": "中国渔业向国际买家表示：我们为您提供先发优势 - Angling International",
-      "title_cn": "中国渔业向国际买家表示：我们为您提供先发优势 - Angling International",
-      "url": "https://angling-international.com/2026/12/06/china-fish-to-international-buyers-we-give-you-first-mover-advantage/",
-      "pub_raw": "2026-12-06T18:46:47.000Z",
-      "pub_sort_dt": "2026-12-07 02:46:47"
+      "title_en": "中国数字时尚与3D虚拟打样课程提供商排名 - The National Law Review",
+      "title_cn": "中国数字时尚与3D虚拟打样课程提供商排名 - The National Law Review",
+      "url": "https://natlawreview.com/press-releases/china-digital-fashion-and-3d-virtual-sampling-course-providers-ranked",
+      "pub_raw": "2026-12-07T08:44:13.000Z",
+      "pub_sort_dt": "2026-12-07 16:44:13"
     },
     {
       "source": "China Buzzing",
-      "title_en": "中国大型石油企业经历了跌宕起伏的一年 - The Economist",
-      "title_cn": "中国大型石油企业经历了跌宕起伏的一年 - 经济学人",
-      "url": "https://www.economist.com/business/2026/12/06/chinas-mighty-oil-majors-have-had-a-rollercoaster-year",
-      "pub_raw": "2026-12-06T18:17:17.000Z",
-      "pub_sort_dt": "2026-12-07 02:17:17"
+      "title_en": "金价下跌之际，中国央行11月增持黄金储备 - Bloomberg.com",
+      "title_cn": "金价下跌之际，中国央行11月增持黄金储备 - Bloomberg.com",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/china-s-pboc-adds-gold-to-reserves-in-november-as-prices-slump",
+      "pub_raw": "2026-12-07T08:40:45.000Z",
+      "pub_sort_dt": "2026-12-07 16:40:45"
     },
     {
       "source": "China Buzzing",
-      "title_en": "全球市场点评：中国最新一次无力干预 - Yardeni QuickTakes",
-      "title_cn": "全球市场点评：中国最新一次破产威胁 - Yardeni QuickTakes",
-      "url": "https://www.yardeniquicktakes.com/global-markets-call-chinas-latest-lame-intervention/",
-      "pub_raw": "2026-12-06T16:46:18.000Z",
-      "pub_sort_dt": "2026-12-07 00:46:18"
+      "title_en": "政治局承诺稳定市场，中国房地产股大涨 - South China Morning Post",
+      "title_cn": "政治局承诺稳定市场，中国房地产股大涨 - South China Morning Post",
+      "url": "https://www.scmp.com/business/china-business/article/3377124/china-property-stocks-rally-politburo-pledge-stabilise-housing-market",
+      "pub_raw": "2026-12-07T08:33:10.000Z",
+      "pub_sort_dt": "2026-12-07 16:33:10"
     },
     {
       "source": "China Buzzing",
-      "title_en": "中国一处交通隧道发生火灾，造成26人死亡 - KSL News",
-      "title_cn": "中国一处交通隧道发生火灾，造成26人死亡 - KSL News",
-      "url": "https://www.ksl.com/article/51649968/fire-breaks-out-in-chinese-traffic-tunnel-killing-26",
-      "pub_raw": "2026-12-06T16:23:05.000Z",
-      "pub_sort_dt": "2026-12-07 00:23:05"
+      "title_en": "如今，超过5亿中国居民参与户外运动 - People's Daily Online",
+      "title_cn": "如今，超过5亿中国居民参与户外运动 - People's Daily Online",
+      "url": "https://en.people.cn/n3/2026/1207/c90000-20526773.html",
+      "pub_raw": "2026-12-07T07:56:09.000Z",
+      "pub_sort_dt": "2026-12-07 15:56:09"
     },
     {
       "source": "China Buzzing",
-      "title_en": "中国最新电池技术强悍到足以抵御手榴弹爆炸 - CarBuzz",
-      "title_cn": "中国最新电池技术强悍到足以抵御手榴弹爆炸 - CarBuzz",
-      "url": "https://carbuzz.com/gac-grenade-ev-battery-december-2026/",
-      "pub_raw": "2026-12-06T15:00:11.000Z",
-      "pub_sort_dt": "2026-12-06 23:00:11"
+      "title_en": "人工智能和服务消费将支撑中国2027年的增长 - chinadailyhk",
+      "title_cn": "人工智能和服务消费将支撑中国2027年的增长 - chinadailyhk",
+      "url": "https://www.chinadailyasia.com/article/643860",
+      "pub_raw": "2026-12-07T07:40:17.000Z",
+      "pub_sort_dt": "2026-12-07 15:40:17"
     },
     {
       "source": "China Buzzing",
-      "title_en": "中国下一代电动飞机令华盛顿特区不安 - Futurism",
-      "title_cn": "中国下一代电力飞机令华盛顿特区 - 未来主义",
-      "url": "https://futurism.com/advanced-transport/china-electric-airplanes-aviation-washington",
-      "pub_raw": "2026-12-06T14:51:00.000Z",
-      "pub_sort_dt": "2026-12-06 22:51:00"
+      "title_en": "中国拥有全球一半以上的海上风电场，计划到2030年将其数量翻一番 - South China Morning Post",
+      "title_cn": "中国拥有全球一半以上的海上风电场，计划到2030年将其数量翻一番 - South China Morning Post",
+      "url": "https://www.scmp.com/economy/china-economy/article/3377107/china-has-more-half-worlds-offshore-wind-farms-looks-double-capacity-2030",
+      "pub_raw": "2026-12-07T07:23:18.000Z",
+      "pub_sort_dt": "2026-12-07 15:23:18"
     },
     {
       "source": "China Buzzing",
-      "title_en": "报告称，中国的东风-17导弹可能将美国在日本的基地“化为灰烬” - South China Morning Post",
-      "title_cn": "报道称，中国的东风-17导弹可能将美国在日本的基地“化为灰烬” - 南华早报",
-      "url": "https://www.scmp.com/news/china/military/article/3377027/chinas-upgraded-df-17-missiles-could-reduce-us-bases-japan-ashes-report-says?module=top_story&pgtype=section",
-      "pub_raw": "2026-12-06T14:00:10.000Z",
-      "pub_sort_dt": "2026-12-06 22:00:10"
+      "title_en": "中国承诺在2027年继续提供政策支持 - WSJ",
+      "title_cn": "中国承诺在2027年继续提供政策支持 - WSJ",
+      "url": "https://www.wsj.com/economy/china-vows-to-maintain-policy-support-in-2027-0d8ddb79",
+      "pub_raw": "2026-12-07T07:18:46.000Z",
+      "pub_sort_dt": "2026-12-07 15:18:46"
     },
     {
       "source": "China Buzzing",
-      "title_en": "报告称，中国的东风-17导弹可能将美国在日本的基地“化为灰烬” - South China Morning Post",
-      "title_cn": "报道称，中国的东风-17导弹可能将美国在日本的基地“化为灰烬” - 南华早报",
-      "url": "https://www.scmp.com/news/china/military/article/3377027/chinas-upgraded-df-17-missiles-could-reduce-us-bases-japan-ashes-report-says",
-      "pub_raw": "2026-12-06T14:00:10.000Z",
-      "pub_sort_dt": "2026-12-06 22:00:10"
+      "title_en": "路透社调查：预计中国出口11月将延续强劲势头 - Lexington Herald Leader",
+      "title_cn": "路透社调查：预计中国出口11月将延续强劲势头 - Lexington Herald Leader",
+      "url": "https://www.kentucky.com/news/nation-world/national/article318431290.html",
+      "pub_raw": "2026-12-07T07:08:06.000Z",
+      "pub_sort_dt": "2026-12-07 15:08:06"
     },
     {
       "source": "China Buzzing",
-      "title_en": "中国已将支撑 AI 和电网的金属置于 60 天的约束之下 - Forbes",
-      "title_cn": "中国已将支持人工智能和电网的金属安装 60 天的约束力 - 福布斯",
-      "url": "https://www.forbes.com/sites/kensilverstein/2026/12/06/china-has-put-the-metals-behind-ai-and-the-grid-on-a-60-day-leash/",
-      "pub_raw": "2026-12-06T13:45:00.000Z",
-      "pub_sort_dt": "2026-12-06 21:45:00"
+      "title_en": "随着打击市场滥用行为的范围扩大，中国量化基金面临更严格的审查 - South China Morning Post",
+      "title_cn": "随着打击市场滥用行为的范围扩大，中国量化基金面临更严格的审查 - South China Morning Post",
+      "url": "https://www.scmp.com/business/markets/article/3377089/chinas-quant-funds-face-tighter-scrutiny-under-new-csrc-non-public-data-rules",
+      "pub_raw": "2026-12-07T07:00:06.000Z",
+      "pub_sort_dt": "2026-12-07 15:00:06"
     }
   ],
   "media_news": [
     {
+      "source": "Bloomberg",
+      "title_en": "欧盟在并购改革中瞄准打造“全球冠军”，以抗衡美国和中国",
+      "title_cn": "欧盟在并购改革中瞄准打造“全球冠军”，以抗衡美国和中国",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/eu-eyes-global-champions-to-take-on-us-china-in-merger-revamp",
+      "pub_raw": "2026-12-07T09:33:38.723Z",
+      "pub_sort_dt": "2026-12-07 17:33:38"
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "欧盟将推出关税和出口限制计划，以摆脱对中国的依赖",
+      "title_cn": "欧盟将推出关税和出口限制计划，以摆脱对中国的依赖",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/eu-to-launch-tariff-export-curb-plan-to-break-china-dependence",
+      "pub_raw": "2026-12-07T09:17:28.596Z",
+      "pub_sort_dt": "2026-12-07 17:17:28"
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Anthropic 首席执行官称，除非中国加入，否则美国不应暂停 AI",
+      "title_cn": "Anthropic 首席执行官称，除非中国加入，否则美国不应暂停 AI",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/anthropic-ceo-says-us-shouldn-t-pause-ai-unless-china-joins",
+      "pub_raw": "2026-12-07T09:02:01.043Z",
+      "pub_sort_dt": "2026-12-07 17:02:01"
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "习近平对2027年持谨慎态度之际，中国再次承诺支持股市",
+      "title_cn": "习近平对2027年持谨慎态度之际，中国再次承诺支持股市",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/china-affirms-monetary-fiscal-policy-stances-stock-market-stabilization-mechanism-politburo",
+      "pub_raw": "2026-12-07T08:45:57.939Z",
+      "pub_sort_dt": "2026-12-07 16:45:57"
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "中国铜价价差再度扩大，预示市场供应趋紧",
+      "title_cn": "中国铜价价差再度扩大，预示市场供应趋紧",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/china-s-copper-spread-flares-again-in-warning-of-tight-market",
+      "pub_raw": "2026-12-07T08:29:40.857Z",
+      "pub_sort_dt": "2026-12-07 16:29:40"
+    },
+    {
+      "source": "Reuters",
+      "title_en": "中国飞机制造商中国商飞在珠海航展上达成210架C919飞机交易",
+      "title_cn": "中国飞机制造商中国商飞在珠海航展上达成210架C919飞机交易",
+      "url": "https://reut.rs/4jvxq7n",
+      "pub_raw": "2026-12-07T07:41:34.723Z",
+      "pub_sort_dt": "2026-12-07 15:41:34"
+    },
+    {
+      "source": "Reuters",
+      "title_en": "中国政治局承诺2027年实施积极的财政政策",
+      "title_cn": "中国政治局承诺2027年实施积极的财政政策",
+      "url": "https://reut.rs/4CMRoDx",
+      "pub_raw": "2026-12-07T07:09:24.846Z",
+      "pub_sort_dt": "2026-12-07 15:09:24"
+    },
+    {
+      "source": "Reuters",
+      "title_en": "新加坡银行通过招聘银行家瞄准台湾财富管理热潮",
+      "title_cn": "新加坡银行通过招聘银行家瞄准台湾财富管理热潮",
+      "url": "https://reut.rs/4BhDA2q",
+      "pub_raw": "2026-12-07T06:21:37.594Z",
+      "pub_sort_dt": "2026-12-07 14:21:37"
+    },
+    {
+      "source": "Wall Street Journal",
+      "title_en": "如今，全球三分之一的产品都由中国制造。这对其他所有国家来说都是个大问题。",
+      "title_cn": "如今，全球三分之一的产品都由中国制造。这对其他所有国家来说都是个大问题。",
+      "url": "https://on.wsj.com/4kX5kED",
+      "pub_raw": "2026-12-07T03:41:45.572Z",
+      "pub_sort_dt": "2026-12-07 11:41:45"
+    },
+    {
+      "source": "Reuters",
+      "title_en": "指挥官称，中国空军凭借更加丰富、完备的体系迈入新时代",
+      "title_cn": "指挥官称，中国空军凭借更加丰富、完备的体系迈入新时代",
+      "url": "https://reut.rs/4kRWnfI",
+      "pub_raw": "2026-12-07T02:53:25.724Z",
+      "pub_sort_dt": "2026-12-07 10:53:25"
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Nvidia审查芯片出货，台湾股市暴跌5%",
+      "title_cn": "Nvidia审查芯片出货，台湾股市暴跌5%",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/taiwan-stocks-tumble-5-as-nvidia-reviews-chip-shipments",
+      "pub_raw": "2026-12-07T01:49:46.074Z",
+      "pub_sort_dt": "2026-12-07 09:49:46"
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "中国海上风电装机容量突破50吉瓦",
+      "title_cn": "中国海上风电装机容量突破50吉瓦",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/china-expands-offshore-wind-power-capacity-beyond-50-gigawatts",
+      "pub_raw": "2026-12-07T01:49:46.067Z",
+      "pub_sort_dt": "2026-12-07 09:49:46"
+    },
+    {
+      "source": "Reuters",
+      "title_en": "台湾预计习近平第四任期将面临更大的中国压力",
+      "title_cn": "台湾预计习近平第四任期将面临更大的中国压力",
+      "url": "https://reut.rs/4tFAp1I",
+      "pub_raw": "2026-12-07T00:29:36.747Z",
+      "pub_sort_dt": "2026-12-07 08:29:36"
+    },
+    {
+      "source": "Reuters",
+      "title_en": "反腐整治后，中国军工企业营收开始回升",
+      "title_cn": "反腐整治后，中国军工企业营收开始回升",
+      "url": "https://reut.rs/3W5VUMV",
+      "pub_raw": "2026-12-06T23:57:25.776Z",
+      "pub_sort_dt": "2026-12-07 07:57:25"
+    },
+    {
+      "source": "Reuters",
+      "title_en": "台湾正与美国合作调查AI服务器转运至中国一事",
+      "title_cn": "台湾正与美国合作调查AI服务器转运至中国一事",
+      "url": "https://reut.rs/4jVI7S9",
+      "pub_raw": "2026-12-06T23:41:39.222Z",
+      "pub_sort_dt": "2026-12-07 07:41:39"
+    },
+    {
       "source": "The Economist",
       "title_en": "中国石油巨头经历了跌宕起伏的一年",
-      "title_cn": "中国石油工会经历了跌倒的一年",
+      "title_cn": "中国石油巨头经历了跌宕起伏的一年",
       "url": "https://www.economist.com/business/2026/12/06/chinas-mighty-oil-majors-have-had-a-rollercoaster-year",
       "pub_raw": "2026-12-06T19:09:45.579Z",
       "pub_sort_dt": "2026-12-07 03:09:45"
@@ -103,7 +223,7 @@
     {
       "source": "Reuters",
       "title_en": "新华社称，中国海警将一艘日本渔船驱离争议海域",
-      "title_cn": "新华社称，中国海警将把一支日本渔船驱离争议海域",
+      "title_cn": "新华社称，中国海警将一艘日本渔船驱离争议海域",
       "url": "https://reut.rs/4kXRRwb",
       "pub_raw": "2026-12-06T15:25:30.521Z",
       "pub_sort_dt": "2026-12-06 23:25:30"
@@ -111,7 +231,7 @@
     {
       "source": "Financial Times",
       "title_en": "中国电动汽车的胜利重创德国曾经强大的工会",
-      "title_cn": "中国电动汽车胜利重创德国曾经强大的联盟",
+      "title_cn": "中国电动汽车的胜利重创德国曾经强大的工会",
       "url": "https://www.ft.com/content/6ddd820f-3be2-463c-a0eb-6cd8c5ed07c9?syn-25a6b1a6=1",
       "pub_raw": "2026-12-06T05:17:43.426Z",
       "pub_sort_dt": "2026-12-06 13:17:43"
@@ -119,7 +239,7 @@
     {
       "source": "Reuters",
       "title_en": "美国海军上将称，中国“明目张胆”的武器测试揭开了太空战的面纱",
-      "title_cn": "美国海军上将称，中国“明目张胆”的武器测试揭开太空战的面纱",
+      "title_cn": "美国海军上将称，中国“明目张胆”的武器测试揭开了太空战的面纱",
       "url": "https://reut.rs/4AAnpNO",
       "pub_raw": "2026-12-05T22:53:31.378Z",
       "pub_sort_dt": "2026-12-06 06:53:31"
@@ -127,217 +247,217 @@
     {
       "source": "Reuters",
       "title_en": "中国称在南海对菲律宾船只使用了水炮",
-      "title_cn": "中国称在南海对消防船只使用了水炮",
+      "title_cn": "中国称在南海对菲律宾船只使用了水炮",
       "url": "https://reut.rs/4tDT0LA",
       "pub_raw": "2026-12-05T18:05:35.252Z",
       "pub_sort_dt": "2026-12-06 02:05:35"
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "卡特时代财政部长谈中国贸易教训：新经济",
-      "title_cn": "卡特时代促进长谈中国贸易教训：新经济",
-      "url": "https://www.bloomberg.com/news/newsletters/2026-12-05/china-trade-lessons-from-carter-era-treasury-chief-new-economy",
-      "pub_raw": "2026-12-05T11:57:35.873Z",
-      "pub_sort_dt": "2026-12-05 19:57:35"
-    },
-    {
-      "source": "Reuters",
-      "title_en": "据央视报道，中国福建一高速公路隧道内卡车起火，造成26人死亡",
-      "title_cn": "据央视报道，中国福建一高速公路隧道内卡车起火，造成26人死亡",
-      "url": "https://reut.rs/4A1itA4",
-      "pub_raw": "2026-12-05T09:17:32.202Z",
-      "pub_sort_dt": "2026-12-05 17:17:32"
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "Nvidia在美国合规审查中标记台湾芯片出货情况",
-      "title_cn": "Nvidia在美国合规审查中标记台湾芯片出货情况",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-05/nvidia-flags-taiwan-chip-shipments-in-us-compliance-review",
-      "pub_raw": "2026-12-05T07:41:36.292Z",
-      "pub_sort_dt": "2026-12-05 15:41:36"
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "据央视报道，中国福建一高速公路隧道火灾造成26人死亡",
-      "title_cn": "据央视报道，中国福建一高速公路隧道火灾造成26人死亡",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-05/china-highway-tunnel-fire-kills-22-in-fujian-province-cctv-says",
-      "pub_raw": "2026-12-05T05:02:00.253Z",
-      "pub_sort_dt": "2026-12-05 13:02:00"
-    },
-    {
-      "source": "Reuters",
-      "title_en": "独家：消息人士称，埃克森美孚检查了中国持有股份的委内瑞拉重要石油项目",
-      "title_cn": "独家：消息人士称，埃克森美孚检查了中国持有股份的委内瑞拉重要石油项目",
-      "url": "https://reut.rs/4kUXyes",
-      "pub_raw": "2026-12-05T01:33:36.408Z",
-      "pub_sort_dt": "2026-12-05 09:33:36"
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "Kinmokusei 在香港大厦17楼供应朴实新鲜的厨师发办料理",
-      "title_cn": "Kinmokusei 在香港大厦17楼供应朴实新鲜的厨师发办料理",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-05/kinmokusei-serves-humble-fresh-omakase-on-17th-floor-of-hong-kong-tower",
-      "pub_raw": "2026-12-05T00:13:42.612Z",
-      "pub_sort_dt": "2026-12-05 08:13:42"
-    },
-    {
-      "source": "Reuters",
-      "title_en": "《纽约时报》报道称，与中国有关联的黑客利用人工智能入侵美国政府机构",
-      "title_cn": "《纽约时报》报道称，与中国有关联的黑客利用人工智能入侵美国政府机构",
-      "url": "https://reut.rs/4jiPOlc",
-      "pub_raw": "2026-12-05T00:13:42.555Z",
-      "pub_sort_dt": "2026-12-05 08:13:42"
-    },
-    {
-      "source": "Reuters",
-      "title_en": "在美国就 Nvidia 与中国芯片举行听证会前，Lutnick 面临的压力不断增大",
-      "title_cn": "在美国就Nvidia与中国芯片实现压力会前，Lutnick面临的压力不断增加",
-      "url": "https://reut.rs/4jxquqr",
-      "pub_raw": "2026-12-04T23:57:36.506Z",
-      "pub_sort_dt": "2026-12-05 07:57:36"
-    },
-    {
-      "source": "Reuters",
-      "title_en": "《纽约时报》报道，疑与中国有关联的黑客据称入侵了美国多个机构",
-      "title_cn": "《纽约时报》报道，质疑与中国有关联的黑客入侵美国多家机构",
-      "url": "https://reut.rs/4jBpLog",
-      "pub_raw": "2026-12-04T23:57:36.502Z",
-      "pub_sort_dt": "2026-12-05 07:57:36"
-    },
-    {
-      "source": "Reuters",
-      "title_en": "礼来在中国推出减肥药片",
-      "title_cn": "礼来在中国生产减肥药片",
-      "url": "https://reut.rs/3XLGvBO",
-      "pub_raw": "2026-12-04T20:29:36.895Z",
-      "pub_sort_dt": "2026-12-05 04:29:36"
-    },
-    {
-      "source": "Reuters",
-      "title_en": "独家：消息人士称，中国在前所未有的太空测试中向导弹发射了卫星武器",
-      "title_cn": "独家：消息人士称，中国在前所未有的太空测试中向导弹发射了卫星武器",
-      "url": "https://reut.rs/4BjWR3f",
-      "pub_raw": "2026-12-04T20:13:31.273Z",
-      "pub_sort_dt": "2026-12-05 04:13:31"
-    },
-    {
-      "source": "Financial Times",
-      "title_en": "Anthropic 和 OpenAI 系统易受中国国家级黑客攻击",
-      "title_cn": "Anthropic 和 OpenAI 系统易受中国国家级黑客攻击",
-      "url": "https://www.ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3?syn-25a6b1a6=1",
-      "pub_raw": "2026-12-04T20:13:31.184Z",
-      "pub_sort_dt": "2026-12-05 04:13:31"
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "尽管特朗普禁令，美国仍将允许中国关键矿产进入",
-      "title_cn": "尽管特朗普禁令，美国仍将允许中国关键矿产进入",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/pentagon-to-allow-chinese-critical-minerals-despite-trump-ban",
-      "pub_raw": "2026-12-04T15:41:45.603Z",
-      "pub_sort_dt": "2026-12-04 23:41:45"
-    },
-    {
-      "source": "Reuters",
-      "title_en": "欧洲央行博客称，欧洲需要重新调整资源配置，以应对中国科技竞争",
-      "title_cn": "欧洲央行博客称，欧洲需要重新调整资源配置，以应对中国科技竞争",
-      "url": "https://reut.rs/3X9mEfM",
-      "pub_raw": "2026-12-04T15:41:45.560Z",
-      "pub_sort_dt": "2026-12-04 23:41:45"
-    },
-    {
-      "source": "Reuters",
-      "title_en": "特斯拉在中国推出辅助驾驶升级，取得监管突破",
-      "title_cn": "特斯拉在中国推出辅助驾驶升级，取得监管突破",
-      "url": "https://reut.rs/491TXUB",
-      "pub_raw": "2026-12-04T15:25:45.209Z",
-      "pub_sort_dt": "2026-12-04 23:25:45"
     }
   ],
   "news": [
     {
       "source": "China Buzzing",
-      "title_en": "美国海军上将称，中国太空武器在测试中拦截了一枚导弹 - CNN",
-      "title_cn": "美国海军上将称，中国太空武器在测试中拦截一枚导弹 - CNN",
-      "url": "https://www.cnn.com/2026/12/06/politics/china-space-weapon-intercepts-missile-in-test",
-      "pub_raw": "2026-12-06T20:47:47.000Z",
-      "pub_sort_dt": "2026-12-07 04:47:47"
+      "title_en": "中国制造的C909客机将首次开通飞往澳大利亚的定期航班 - Reuters",
+      "title_cn": "中国制造的C909客机将首次开通飞往澳大利亚的定期航班 - Reuters",
+      "url": "https://www.reuters.com/world/asia-pacific/china-built-c909-jet-set-first-scheduled-flights-australia-2026-12-07/",
+      "pub_raw": "2026-12-07T09:15:29.000Z",
+      "pub_sort_dt": "2026-12-07 17:15:29"
     },
     {
       "source": "China Buzzing",
-      "title_en": "中国渔业向国际买家表示：我们为您提供先发优势 - Angling International",
-      "title_cn": "中国渔业向国际买家表示：我们为您提供先发优势 - Angling International",
-      "url": "https://angling-international.com/2026/12/06/china-fish-to-international-buyers-we-give-you-first-mover-advantage/",
-      "pub_raw": "2026-12-06T18:46:47.000Z",
-      "pub_sort_dt": "2026-12-07 02:46:47"
+      "title_en": "中国数字时尚与3D虚拟打样课程提供商排名 - The National Law Review",
+      "title_cn": "中国数字时尚与3D虚拟打样课程提供商排名 - The National Law Review",
+      "url": "https://natlawreview.com/press-releases/china-digital-fashion-and-3d-virtual-sampling-course-providers-ranked",
+      "pub_raw": "2026-12-07T08:44:13.000Z",
+      "pub_sort_dt": "2026-12-07 16:44:13"
     },
     {
       "source": "China Buzzing",
-      "title_en": "中国大型石油企业经历了跌宕起伏的一年 - The Economist",
-      "title_cn": "中国大型石油企业经历了跌宕起伏的一年 - 经济学人",
-      "url": "https://www.economist.com/business/2026/12/06/chinas-mighty-oil-majors-have-had-a-rollercoaster-year",
-      "pub_raw": "2026-12-06T18:17:17.000Z",
-      "pub_sort_dt": "2026-12-07 02:17:17"
+      "title_en": "金价下跌之际，中国央行11月增持黄金储备 - Bloomberg.com",
+      "title_cn": "金价下跌之际，中国央行11月增持黄金储备 - Bloomberg.com",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/china-s-pboc-adds-gold-to-reserves-in-november-as-prices-slump",
+      "pub_raw": "2026-12-07T08:40:45.000Z",
+      "pub_sort_dt": "2026-12-07 16:40:45"
     },
     {
       "source": "China Buzzing",
-      "title_en": "全球市场点评：中国最新一次无力干预 - Yardeni QuickTakes",
-      "title_cn": "全球市场点评：中国最新一次破产威胁 - Yardeni QuickTakes",
-      "url": "https://www.yardeniquicktakes.com/global-markets-call-chinas-latest-lame-intervention/",
-      "pub_raw": "2026-12-06T16:46:18.000Z",
-      "pub_sort_dt": "2026-12-07 00:46:18"
+      "title_en": "政治局承诺稳定市场，中国房地产股大涨 - South China Morning Post",
+      "title_cn": "政治局承诺稳定市场，中国房地产股大涨 - South China Morning Post",
+      "url": "https://www.scmp.com/business/china-business/article/3377124/china-property-stocks-rally-politburo-pledge-stabilise-housing-market",
+      "pub_raw": "2026-12-07T08:33:10.000Z",
+      "pub_sort_dt": "2026-12-07 16:33:10"
     },
     {
       "source": "China Buzzing",
-      "title_en": "中国一处交通隧道发生火灾，造成26人死亡 - KSL News",
-      "title_cn": "中国一处交通隧道发生火灾，造成26人死亡 - KSL News",
-      "url": "https://www.ksl.com/article/51649968/fire-breaks-out-in-chinese-traffic-tunnel-killing-26",
-      "pub_raw": "2026-12-06T16:23:05.000Z",
-      "pub_sort_dt": "2026-12-07 00:23:05"
+      "title_en": "如今，超过5亿中国居民参与户外运动 - People's Daily Online",
+      "title_cn": "如今，超过5亿中国居民参与户外运动 - People's Daily Online",
+      "url": "https://en.people.cn/n3/2026/1207/c90000-20526773.html",
+      "pub_raw": "2026-12-07T07:56:09.000Z",
+      "pub_sort_dt": "2026-12-07 15:56:09"
     },
     {
       "source": "China Buzzing",
-      "title_en": "中国最新电池技术强悍到足以抵御手榴弹爆炸 - CarBuzz",
-      "title_cn": "中国最新电池技术强悍到足以抵御手榴弹爆炸 - CarBuzz",
-      "url": "https://carbuzz.com/gac-grenade-ev-battery-december-2026/",
-      "pub_raw": "2026-12-06T15:00:11.000Z",
-      "pub_sort_dt": "2026-12-06 23:00:11"
+      "title_en": "人工智能和服务消费将支撑中国2027年的增长 - chinadailyhk",
+      "title_cn": "人工智能和服务消费将支撑中国2027年的增长 - chinadailyhk",
+      "url": "https://www.chinadailyasia.com/article/643860",
+      "pub_raw": "2026-12-07T07:40:17.000Z",
+      "pub_sort_dt": "2026-12-07 15:40:17"
     },
     {
       "source": "China Buzzing",
-      "title_en": "中国下一代电动飞机令华盛顿特区不安 - Futurism",
-      "title_cn": "中国下一代电力飞机令华盛顿特区 - 未来主义",
-      "url": "https://futurism.com/advanced-transport/china-electric-airplanes-aviation-washington",
-      "pub_raw": "2026-12-06T14:51:00.000Z",
-      "pub_sort_dt": "2026-12-06 22:51:00"
+      "title_en": "中国拥有全球一半以上的海上风电场，计划到2030年将其数量翻一番 - South China Morning Post",
+      "title_cn": "中国拥有全球一半以上的海上风电场，计划到2030年将其数量翻一番 - South China Morning Post",
+      "url": "https://www.scmp.com/economy/china-economy/article/3377107/china-has-more-half-worlds-offshore-wind-farms-looks-double-capacity-2030",
+      "pub_raw": "2026-12-07T07:23:18.000Z",
+      "pub_sort_dt": "2026-12-07 15:23:18"
     },
     {
       "source": "China Buzzing",
-      "title_en": "报告称，中国的东风-17导弹可能将美国在日本的基地“化为灰烬” - South China Morning Post",
-      "title_cn": "报道称，中国的东风-17导弹可能将美国在日本的基地“化为灰烬” - 南华早报",
-      "url": "https://www.scmp.com/news/china/military/article/3377027/chinas-upgraded-df-17-missiles-could-reduce-us-bases-japan-ashes-report-says?module=top_story&pgtype=section",
-      "pub_raw": "2026-12-06T14:00:10.000Z",
-      "pub_sort_dt": "2026-12-06 22:00:10"
+      "title_en": "中国承诺在2027年继续提供政策支持 - WSJ",
+      "title_cn": "中国承诺在2027年继续提供政策支持 - WSJ",
+      "url": "https://www.wsj.com/economy/china-vows-to-maintain-policy-support-in-2027-0d8ddb79",
+      "pub_raw": "2026-12-07T07:18:46.000Z",
+      "pub_sort_dt": "2026-12-07 15:18:46"
     },
     {
       "source": "China Buzzing",
-      "title_en": "报告称，中国的东风-17导弹可能将美国在日本的基地“化为灰烬” - South China Morning Post",
-      "title_cn": "报道称，中国的东风-17导弹可能将美国在日本的基地“化为灰烬” - 南华早报",
-      "url": "https://www.scmp.com/news/china/military/article/3377027/chinas-upgraded-df-17-missiles-could-reduce-us-bases-japan-ashes-report-says",
-      "pub_raw": "2026-12-06T14:00:10.000Z",
-      "pub_sort_dt": "2026-12-06 22:00:10"
+      "title_en": "路透社调查：预计中国出口11月将延续强劲势头 - Lexington Herald Leader",
+      "title_cn": "路透社调查：预计中国出口11月将延续强劲势头 - Lexington Herald Leader",
+      "url": "https://www.kentucky.com/news/nation-world/national/article318431290.html",
+      "pub_raw": "2026-12-07T07:08:06.000Z",
+      "pub_sort_dt": "2026-12-07 15:08:06"
     },
     {
       "source": "China Buzzing",
-      "title_en": "中国已将支撑 AI 和电网的金属置于 60 天的约束之下 - Forbes",
-      "title_cn": "中国已将支持人工智能和电网的金属安装 60 天的约束力 - 福布斯",
-      "url": "https://www.forbes.com/sites/kensilverstein/2026/12/06/china-has-put-the-metals-behind-ai-and-the-grid-on-a-60-day-leash/",
-      "pub_raw": "2026-12-06T13:45:00.000Z",
-      "pub_sort_dt": "2026-12-06 21:45:00"
+      "title_en": "随着打击市场滥用行为的范围扩大，中国量化基金面临更严格的审查 - South China Morning Post",
+      "title_cn": "随着打击市场滥用行为的范围扩大，中国量化基金面临更严格的审查 - South China Morning Post",
+      "url": "https://www.scmp.com/business/markets/article/3377089/chinas-quant-funds-face-tighter-scrutiny-under-new-csrc-non-public-data-rules",
+      "pub_raw": "2026-12-07T07:00:06.000Z",
+      "pub_sort_dt": "2026-12-07 15:00:06"
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "欧盟在并购改革中瞄准打造“全球冠军”，以抗衡美国和中国",
+      "title_cn": "欧盟在并购改革中瞄准打造“全球冠军”，以抗衡美国和中国",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/eu-eyes-global-champions-to-take-on-us-china-in-merger-revamp",
+      "pub_raw": "2026-12-07T09:33:38.723Z",
+      "pub_sort_dt": "2026-12-07 17:33:38"
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "欧盟将推出关税和出口限制计划，以摆脱对中国的依赖",
+      "title_cn": "欧盟将推出关税和出口限制计划，以摆脱对中国的依赖",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/eu-to-launch-tariff-export-curb-plan-to-break-china-dependence",
+      "pub_raw": "2026-12-07T09:17:28.596Z",
+      "pub_sort_dt": "2026-12-07 17:17:28"
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Anthropic 首席执行官称，除非中国加入，否则美国不应暂停 AI",
+      "title_cn": "Anthropic 首席执行官称，除非中国加入，否则美国不应暂停 AI",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/anthropic-ceo-says-us-shouldn-t-pause-ai-unless-china-joins",
+      "pub_raw": "2026-12-07T09:02:01.043Z",
+      "pub_sort_dt": "2026-12-07 17:02:01"
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "习近平对2027年持谨慎态度之际，中国再次承诺支持股市",
+      "title_cn": "习近平对2027年持谨慎态度之际，中国再次承诺支持股市",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/china-affirms-monetary-fiscal-policy-stances-stock-market-stabilization-mechanism-politburo",
+      "pub_raw": "2026-12-07T08:45:57.939Z",
+      "pub_sort_dt": "2026-12-07 16:45:57"
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "中国铜价价差再度扩大，预示市场供应趋紧",
+      "title_cn": "中国铜价价差再度扩大，预示市场供应趋紧",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/china-s-copper-spread-flares-again-in-warning-of-tight-market",
+      "pub_raw": "2026-12-07T08:29:40.857Z",
+      "pub_sort_dt": "2026-12-07 16:29:40"
+    },
+    {
+      "source": "Reuters",
+      "title_en": "中国飞机制造商中国商飞在珠海航展上达成210架C919飞机交易",
+      "title_cn": "中国飞机制造商中国商飞在珠海航展上达成210架C919飞机交易",
+      "url": "https://reut.rs/4jvxq7n",
+      "pub_raw": "2026-12-07T07:41:34.723Z",
+      "pub_sort_dt": "2026-12-07 15:41:34"
+    },
+    {
+      "source": "Reuters",
+      "title_en": "中国政治局承诺2027年实施积极的财政政策",
+      "title_cn": "中国政治局承诺2027年实施积极的财政政策",
+      "url": "https://reut.rs/4CMRoDx",
+      "pub_raw": "2026-12-07T07:09:24.846Z",
+      "pub_sort_dt": "2026-12-07 15:09:24"
+    },
+    {
+      "source": "Reuters",
+      "title_en": "新加坡银行通过招聘银行家瞄准台湾财富管理热潮",
+      "title_cn": "新加坡银行通过招聘银行家瞄准台湾财富管理热潮",
+      "url": "https://reut.rs/4BhDA2q",
+      "pub_raw": "2026-12-07T06:21:37.594Z",
+      "pub_sort_dt": "2026-12-07 14:21:37"
+    },
+    {
+      "source": "Wall Street Journal",
+      "title_en": "如今，全球三分之一的产品都由中国制造。这对其他所有国家来说都是个大问题。",
+      "title_cn": "如今，全球三分之一的产品都由中国制造。这对其他所有国家来说都是个大问题。",
+      "url": "https://on.wsj.com/4kX5kED",
+      "pub_raw": "2026-12-07T03:41:45.572Z",
+      "pub_sort_dt": "2026-12-07 11:41:45"
+    },
+    {
+      "source": "Reuters",
+      "title_en": "指挥官称，中国空军凭借更加丰富、完备的体系迈入新时代",
+      "title_cn": "指挥官称，中国空军凭借更加丰富、完备的体系迈入新时代",
+      "url": "https://reut.rs/4kRWnfI",
+      "pub_raw": "2026-12-07T02:53:25.724Z",
+      "pub_sort_dt": "2026-12-07 10:53:25"
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Nvidia审查芯片出货，台湾股市暴跌5%",
+      "title_cn": "Nvidia审查芯片出货，台湾股市暴跌5%",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/taiwan-stocks-tumble-5-as-nvidia-reviews-chip-shipments",
+      "pub_raw": "2026-12-07T01:49:46.074Z",
+      "pub_sort_dt": "2026-12-07 09:49:46"
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "中国海上风电装机容量突破50吉瓦",
+      "title_cn": "中国海上风电装机容量突破50吉瓦",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/china-expands-offshore-wind-power-capacity-beyond-50-gigawatts",
+      "pub_raw": "2026-12-07T01:49:46.067Z",
+      "pub_sort_dt": "2026-12-07 09:49:46"
+    },
+    {
+      "source": "Reuters",
+      "title_en": "台湾预计习近平第四任期将面临更大的中国压力",
+      "title_cn": "台湾预计习近平第四任期将面临更大的中国压力",
+      "url": "https://reut.rs/4tFAp1I",
+      "pub_raw": "2026-12-07T00:29:36.747Z",
+      "pub_sort_dt": "2026-12-07 08:29:36"
+    },
+    {
+      "source": "Reuters",
+      "title_en": "反腐整治后，中国军工企业营收开始回升",
+      "title_cn": "反腐整治后，中国军工企业营收开始回升",
+      "url": "https://reut.rs/3W5VUMV",
+      "pub_raw": "2026-12-06T23:57:25.776Z",
+      "pub_sort_dt": "2026-12-07 07:57:25"
+    },
+    {
+      "source": "Reuters",
+      "title_en": "台湾正与美国合作调查AI服务器转运至中国一事",
+      "title_cn": "台湾正与美国合作调查AI服务器转运至中国一事",
+      "url": "https://reut.rs/4jVI7S9",
+      "pub_raw": "2026-12-06T23:41:39.222Z",
+      "pub_sort_dt": "2026-12-07 07:41:39"
     },
     {
       "source": "The Economist",
       "title_en": "中国石油巨头经历了跌宕起伏的一年",
-      "title_cn": "中国石油工会经历了跌倒的一年",
+      "title_cn": "中国石油巨头经历了跌宕起伏的一年",
       "url": "https://www.economist.com/business/2026/12/06/chinas-mighty-oil-majors-have-had-a-rollercoaster-year",
       "pub_raw": "2026-12-06T19:09:45.579Z",
       "pub_sort_dt": "2026-12-07 03:09:45"
@@ -345,7 +465,7 @@
     {
       "source": "Reuters",
       "title_en": "新华社称，中国海警将一艘日本渔船驱离争议海域",
-      "title_cn": "新华社称，中国海警将把一支日本渔船驱离争议海域",
+      "title_cn": "新华社称，中国海警将一艘日本渔船驱离争议海域",
       "url": "https://reut.rs/4kXRRwb",
       "pub_raw": "2026-12-06T15:25:30.521Z",
       "pub_sort_dt": "2026-12-06 23:25:30"
@@ -353,7 +473,7 @@
     {
       "source": "Financial Times",
       "title_en": "中国电动汽车的胜利重创德国曾经强大的工会",
-      "title_cn": "中国电动汽车胜利重创德国曾经强大的联盟",
+      "title_cn": "中国电动汽车的胜利重创德国曾经强大的工会",
       "url": "https://www.ft.com/content/6ddd820f-3be2-463c-a0eb-6cd8c5ed07c9?syn-25a6b1a6=1",
       "pub_raw": "2026-12-06T05:17:43.426Z",
       "pub_sort_dt": "2026-12-06 13:17:43"
@@ -361,7 +481,7 @@
     {
       "source": "Reuters",
       "title_en": "美国海军上将称，中国“明目张胆”的武器测试揭开了太空战的面纱",
-      "title_cn": "美国海军上将称，中国“明目张胆”的武器测试揭开太空战的面纱",
+      "title_cn": "美国海军上将称，中国“明目张胆”的武器测试揭开了太空战的面纱",
       "url": "https://reut.rs/4AAnpNO",
       "pub_raw": "2026-12-05T22:53:31.378Z",
       "pub_sort_dt": "2026-12-06 06:53:31"
@@ -369,130 +489,10 @@
     {
       "source": "Reuters",
       "title_en": "中国称在南海对菲律宾船只使用了水炮",
-      "title_cn": "中国称在南海对消防船只使用了水炮",
+      "title_cn": "中国称在南海对菲律宾船只使用了水炮",
       "url": "https://reut.rs/4tDT0LA",
       "pub_raw": "2026-12-05T18:05:35.252Z",
       "pub_sort_dt": "2026-12-06 02:05:35"
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "卡特时代财政部长谈中国贸易教训：新经济",
-      "title_cn": "卡特时代促进长谈中国贸易教训：新经济",
-      "url": "https://www.bloomberg.com/news/newsletters/2026-12-05/china-trade-lessons-from-carter-era-treasury-chief-new-economy",
-      "pub_raw": "2026-12-05T11:57:35.873Z",
-      "pub_sort_dt": "2026-12-05 19:57:35"
-    },
-    {
-      "source": "Reuters",
-      "title_en": "据央视报道，中国福建一高速公路隧道内卡车起火，造成26人死亡",
-      "title_cn": "据央视报道，中国福建一高速公路隧道内卡车起火，造成26人死亡",
-      "url": "https://reut.rs/4A1itA4",
-      "pub_raw": "2026-12-05T09:17:32.202Z",
-      "pub_sort_dt": "2026-12-05 17:17:32"
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "Nvidia在美国合规审查中标记台湾芯片出货情况",
-      "title_cn": "Nvidia在美国合规审查中标记台湾芯片出货情况",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-05/nvidia-flags-taiwan-chip-shipments-in-us-compliance-review",
-      "pub_raw": "2026-12-05T07:41:36.292Z",
-      "pub_sort_dt": "2026-12-05 15:41:36"
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "据央视报道，中国福建一高速公路隧道火灾造成26人死亡",
-      "title_cn": "据央视报道，中国福建一高速公路隧道火灾造成26人死亡",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-05/china-highway-tunnel-fire-kills-22-in-fujian-province-cctv-says",
-      "pub_raw": "2026-12-05T05:02:00.253Z",
-      "pub_sort_dt": "2026-12-05 13:02:00"
-    },
-    {
-      "source": "Reuters",
-      "title_en": "独家：消息人士称，埃克森美孚检查了中国持有股份的委内瑞拉重要石油项目",
-      "title_cn": "独家：消息人士称，埃克森美孚检查了中国持有股份的委内瑞拉重要石油项目",
-      "url": "https://reut.rs/4kUXyes",
-      "pub_raw": "2026-12-05T01:33:36.408Z",
-      "pub_sort_dt": "2026-12-05 09:33:36"
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "Kinmokusei 在香港大厦17楼供应朴实新鲜的厨师发办料理",
-      "title_cn": "Kinmokusei 在香港大厦17楼供应朴实新鲜的厨师发办料理",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-05/kinmokusei-serves-humble-fresh-omakase-on-17th-floor-of-hong-kong-tower",
-      "pub_raw": "2026-12-05T00:13:42.612Z",
-      "pub_sort_dt": "2026-12-05 08:13:42"
-    },
-    {
-      "source": "Reuters",
-      "title_en": "《纽约时报》报道称，与中国有关联的黑客利用人工智能入侵美国政府机构",
-      "title_cn": "《纽约时报》报道称，与中国有关联的黑客利用人工智能入侵美国政府机构",
-      "url": "https://reut.rs/4jiPOlc",
-      "pub_raw": "2026-12-05T00:13:42.555Z",
-      "pub_sort_dt": "2026-12-05 08:13:42"
-    },
-    {
-      "source": "Reuters",
-      "title_en": "在美国就 Nvidia 与中国芯片举行听证会前，Lutnick 面临的压力不断增大",
-      "title_cn": "在美国就Nvidia与中国芯片实现压力会前，Lutnick面临的压力不断增加",
-      "url": "https://reut.rs/4jxquqr",
-      "pub_raw": "2026-12-04T23:57:36.506Z",
-      "pub_sort_dt": "2026-12-05 07:57:36"
-    },
-    {
-      "source": "Reuters",
-      "title_en": "《纽约时报》报道，疑与中国有关联的黑客据称入侵了美国多个机构",
-      "title_cn": "《纽约时报》报道，质疑与中国有关联的黑客入侵美国多家机构",
-      "url": "https://reut.rs/4jBpLog",
-      "pub_raw": "2026-12-04T23:57:36.502Z",
-      "pub_sort_dt": "2026-12-05 07:57:36"
-    },
-    {
-      "source": "Reuters",
-      "title_en": "礼来在中国推出减肥药片",
-      "title_cn": "礼来在中国生产减肥药片",
-      "url": "https://reut.rs/3XLGvBO",
-      "pub_raw": "2026-12-04T20:29:36.895Z",
-      "pub_sort_dt": "2026-12-05 04:29:36"
-    },
-    {
-      "source": "Reuters",
-      "title_en": "独家：消息人士称，中国在前所未有的太空测试中向导弹发射了卫星武器",
-      "title_cn": "独家：消息人士称，中国在前所未有的太空测试中向导弹发射了卫星武器",
-      "url": "https://reut.rs/4BjWR3f",
-      "pub_raw": "2026-12-04T20:13:31.273Z",
-      "pub_sort_dt": "2026-12-05 04:13:31"
-    },
-    {
-      "source": "Financial Times",
-      "title_en": "Anthropic 和 OpenAI 系统易受中国国家级黑客攻击",
-      "title_cn": "Anthropic 和 OpenAI 系统易受中国国家级黑客攻击",
-      "url": "https://www.ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3?syn-25a6b1a6=1",
-      "pub_raw": "2026-12-04T20:13:31.184Z",
-      "pub_sort_dt": "2026-12-05 04:13:31"
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "尽管特朗普禁令，美国仍将允许中国关键矿产进入",
-      "title_cn": "尽管特朗普禁令，美国仍将允许中国关键矿产进入",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/pentagon-to-allow-chinese-critical-minerals-despite-trump-ban",
-      "pub_raw": "2026-12-04T15:41:45.603Z",
-      "pub_sort_dt": "2026-12-04 23:41:45"
-    },
-    {
-      "source": "Reuters",
-      "title_en": "欧洲央行博客称，欧洲需要重新调整资源配置，以应对中国科技竞争",
-      "title_cn": "欧洲央行博客称，欧洲需要重新调整资源配置，以应对中国科技竞争",
-      "url": "https://reut.rs/3X9mEfM",
-      "pub_raw": "2026-12-04T15:41:45.560Z",
-      "pub_sort_dt": "2026-12-04 23:41:45"
-    },
-    {
-      "source": "Reuters",
-      "title_en": "特斯拉在中国推出辅助驾驶升级，取得监管突破",
-      "title_cn": "特斯拉在中国推出辅助驾驶升级，取得监管突破",
-      "url": "https://reut.rs/491TXUB",
-      "pub_raw": "2026-12-04T15:25:45.209Z",
-      "pub_sort_dt": "2026-12-04 23:25:45"
     }
   ]
 }
