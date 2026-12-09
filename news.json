@@ -1,97 +1,249 @@
 {
-  "update_cst": "2026-12-09 06:01:10 北京时间",
+  "update_cst": "2026-12-09 18:01:11 北京时间",
   "total_count": 30,
   "source_stat": {
     "China Buzzing": 10,
-    "The Economist": 1,
-    "Bloomberg": 10,
-    "Financial Times": 1,
-    "Wall Street Journal": 1,
-    "Reuters": 7
+    "The Economist": 0,
+    "Bloomberg": 13,
+    "Financial Times": 4,
+    "Wall Street Journal": 0,
+    "Reuters": 3
   },
   "china_news": [
     {
       "source": "China Buzzing",
-      "title_en": "卫星图像揭示中国空天飞机载荷舱内部 - SpaceNews",
-      "title_cn": "卫星图像揭示中国空天飞机载荷舱内部 - SpaceNews",
-      "url": "https://spacenews.com/satellite-imagery-reveals-interior-of-chinas-spaceplane-payload-bay/",
-      "pub_raw": "2026-12-08T19:14:06.000Z",
-      "pub_sort_dt": "2026-12-09 03:14:06"
+      "title_en": "中国对中情局帮助美国人工智能公司一事的报道“深感担忧” - Bloomberg",
+      "title_cn": "中国对中情局帮助美国人工智能公司一事的报道“深感担忧” - Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/china-gravely-concerned-by-report-that-cia-helps-us-ai-firms",
+      "pub_raw": "2026-12-09T07:27:00.000Z",
+      "pub_sort_dt": "2026-12-09 15:27:00"
     },
     {
       "source": "China Buzzing",
-      "title_en": "与 Megaspeed 有关联的高管被控将价值数十亿美元的 Nvidia 芯片转运至中国 - BBC",
-      "title_cn": "与 Megaspeed 有关联的高管被控将价值数十亿美元的 Nvidia 芯片转运至中国 - BBC",
-      "url": "https://www.bbc.com/news/articles/cm3wg2131z7yo",
-      "pub_raw": "2026-12-08T18:58:15.000Z",
-      "pub_sort_dt": "2026-12-09 02:58:15"
+      "title_en": "中国、俄罗斯和蒙古国承诺抵制“外部干涉” - South China Morning Post",
+      "title_cn": "中国、俄罗斯和蒙古国承诺抵制“外部干涉” - South China Morning Post",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3377406/china-russia-and-mongolia-pledge-resist-external-interference-and-boost-connectivity",
+      "pub_raw": "2026-12-09T07:11:30.000Z",
+      "pub_sort_dt": "2026-12-09 15:11:30"
     },
     {
       "source": "China Buzzing",
-      "title_en": "曾与 Megaspeed 合作的高管被控将 Nvidia 技术转移至中国 - CBS News",
-      "title_cn": "曾与 Megaspeed 合作的高管被控将 Nvidia 技术转移至中国 - CBS News",
-      "url": "https://www.cbsnews.com/news/chinese-executive-indictment-megaspeed-diverting-chips-china/",
-      "pub_raw": "2026-12-08T18:41:00.000Z",
-      "pub_sort_dt": "2026-12-09 02:41:00"
+      "title_en": "中国经济的得与失 - The Economist",
+      "title_cn": "中国经济的得与失 - The Economist",
+      "url": "https://www.economist.com/the-world-in-brief/2026/12/09/19ba1495-64ff-4b9d-9f59-bb69aa461f2d",
+      "pub_raw": "2026-12-09T06:48:35.000Z",
+      "pub_sort_dt": "2026-12-09 14:48:35"
     },
     {
       "source": "China Buzzing",
-      "title_en": "独家：美国官员及其妻子称，中国在特朗普与习近平会晤前秘密审判美国地震学家 - Reuters",
-      "title_cn": "独家：美国官员及其妻子称，中国在特朗普与习近平会晤前秘密审判美国地震学家 - Reuters",
-      "url": "https://www.reuters.com/world/us/china-secretly-tries-us-seismologist-ahead-trump-xi-meeting-us-officials-wife-2026-12-08/",
-      "pub_raw": "2026-12-08T17:51:43.000Z",
-      "pub_sort_dt": "2026-12-09 01:51:43"
+      "title_en": "中国在航展上展示蜂群无人机和攻击无人机，各方对手评估其能力 - Reuters",
+      "title_cn": "中国在航展上展示蜂群无人机和攻击无人机，各方对手评估其能力 - Reuters",
+      "url": "https://www.reuters.com/business/aerospace-defense/china-displays-swarm-strike-drones-air-show-rivals-assess-capabilities-2026-12-09/",
+      "pub_raw": "2026-12-09T06:39:43.000Z",
+      "pub_sort_dt": "2026-12-09 14:39:43"
     },
     {
       "source": "China Buzzing",
-      "title_en": "改革正让中国法院更加公正，人工智能也在助力 - The Economist",
-      "title_cn": "改革正让中国法院更加公正，人工智能也在助力 - The Economist",
-      "url": "https://www.economist.com/china/2026/12/08/reforms-are-making-chinas-courts-more-just-ai-is-helping-too",
-      "pub_raw": "2026-12-08T17:28:02.000Z",
-      "pub_sort_dt": "2026-12-09 01:28:02"
+      "title_en": "华发困境凸显中国受房地产冲击地方政府的债务风险 - Reuters",
+      "title_cn": "华发困境凸显中国受房地产冲击地方政府的债务风险 - Reuters",
+      "url": "https://www.reuters.com/business/finance/huafa-woes-spotlight-debt-risks-chinas-property-hit-local-governments-2026-12-09/",
+      "pub_raw": "2026-12-09T05:01:25.000Z",
+      "pub_sort_dt": "2026-12-09 13:01:25"
     },
     {
       "source": "China Buzzing",
-      "title_en": "中俄在北京会谈中承诺加强安全合作 - Al Jazeera",
-      "title_cn": "中俄在北京会谈中承诺加强安全合作 - Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/8/china-and-russia-pledge-closer-security-ties-at-beijing-talks",
-      "pub_raw": "2026-12-08T17:16:46.000Z",
-      "pub_sort_dt": "2026-12-09 01:16:46"
+      "title_en": "欧盟将公布应对与中国贸易战的“紧急制动”机制 - Al Jazeera",
+      "title_cn": "欧盟将公布应对与中国贸易战的“紧急制动”机制 - Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/9/eu-set-to-unveil-kill-switch-in-case-of-trade-war-with-china",
+      "pub_raw": "2026-12-09T04:45:30.000Z",
+      "pub_sort_dt": "2026-12-09 12:45:30"
     },
     {
       "source": "China Buzzing",
-      "title_en": "中国展示新型反潜能力，力求保护航空母舰 - Defense News",
-      "title_cn": "中国展示新型反潜能力，力求保护航空母舰 - Defense News",
-      "url": "https://www.defensenews.com/global/asia-pacific/2026/12/08/china-unveils-new-submarine-hunting-capabilities-as-it-seeks-to-protect-aircraft-carriers/",
-      "pub_raw": "2026-12-08T17:09:06.000Z",
-      "pub_sort_dt": "2026-12-09 01:09:06"
+      "title_en": "国内需求持续低迷，中国通胀势头减弱 - WSJ",
+      "title_cn": "国内需求持续低迷，中国通胀势头减弱 - WSJ",
+      "url": "https://www.wsj.com/economy/chinas-inflationary-momentum-fades-as-domestic-demand-stays-subdued-4fba88d6",
+      "pub_raw": "2026-12-09T04:28:00.000Z",
+      "pub_sort_dt": "2026-12-09 12:28:00"
     },
     {
       "source": "China Buzzing",
-      "title_en": "波兰总理图斯克在北京会谈中与中国国家主席习近平谈及乌克兰和贸易 - U.S. News & World Report",
-      "title_cn": "波兰总理图斯克在北京会谈中与中国国家主席习近平谈及乌克兰和贸易 - U.S. News & World Report",
-      "url": "https://www.usnews.com/news/world/articles/2026-12-08/polands-tusk-raises-ukraine-trade-with-chinas-xi-in-beijing-talks",
-      "pub_raw": "2026-12-08T15:28:26.000Z",
-      "pub_sort_dt": "2026-12-08 23:28:26"
+      "title_en": "中国人民解放军在全国性行动中针对失势官员的“有害影响” - South China Morning Post",
+      "title_cn": "中国人民解放军在全国性行动中针对失势官员的“有害影响” - South China Morning Post",
+      "url": "https://www.scmp.com/news/china/politics/article/3377289/pla-targets-pernicious-influence-disgraced-officials-china-wide-campaign",
+      "pub_raw": "2026-12-09T04:00:10.000Z",
+      "pub_sort_dt": "2026-12-09 12:00:10"
     },
     {
       "source": "China Buzzing",
-      "title_en": "攻击卫星新图像凸显中国太空领域的快速进步 - The New York Times",
-      "title_cn": "攻击卫星新图像凸显中国太空领域的快速进步 - The New York Times",
-      "url": "https://www.nytimes.com/2026/12/08/us/politics/china-attack-satellite-space.html",
-      "pub_raw": "2026-12-08T14:59:04.000Z",
-      "pub_sort_dt": "2026-12-08 22:59:04"
+      "title_en": "美国众议院将审议包含对华芯片新限制的国防法案 - Reuters",
+      "title_cn": "美国众议院将审议包含对华芯片新限制的国防法案 - Reuters",
+      "url": "https://www.reuters.com/world/us-house-set-consider-defense-bill-with-new-china-chip-restrictions-2026-12-09/",
+      "pub_raw": "2026-12-09T03:32:57.000Z",
+      "pub_sort_dt": "2026-12-09 11:32:57"
     },
     {
       "source": "China Buzzing",
-      "title_en": "Polymarket清洗：习近平的竞争对手任由他的市场摆布 - Newsweek",
-      "title_cn": "Polymarket清洗：习近平的竞争对手任由他的市场摆布 - Newsweek",
-      "url": "https://www.newsweek.com/polymarket-purge-rivals-to-xi-are-at-mercy-of-his-market-12803875",
-      "pub_raw": "2026-12-08T14:55:00.000Z",
-      "pub_sort_dt": "2026-12-08 22:55:00"
+      "title_en": "路透社：中美领导人会晤前，中国秘密审判地震学家 - CNBC",
+      "title_cn": "路透社：中美领导人会晤前，中国秘密审判地震学家 - CNBC",
+      "url": "https://www.cnbc.com/2026/12/09/china-us-seismologist-trump-xi-meeting-.html",
+      "pub_raw": "2026-12-09T02:25:00.000Z",
+      "pub_sort_dt": "2026-12-09 10:25:00"
     }
   ],
   "media_news": [
+    {
+      "source": "Reuters",
+      "title_en": "致命洪灾发生数月后，中国恢复签发西藏日喀则边境地区通行证",
+      "title_cn": "致命洪灾发生数月后，中国恢复签发西藏日喀则边境地区通行证",
+      "url": "https://reut.rs/4k39fP3",
+      "pub_raw": "2026-12-09T09:16:46.967Z",
+      "pub_sort_dt": "2026-12-09 17:16:46"
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "中国供应过剩加剧油价下跌，通胀降温",
+      "title_cn": "中国供应过剩加剧油价下跌，通胀降温",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/china-s-producer-inflation-cools-for-first-time-in-four-months",
+      "pub_raw": "2026-12-09T08:44:38.809Z",
+      "pub_sort_dt": "2026-12-09 16:44:38"
+    },
+    {
+      "source": "Reuters",
+      "title_en": "香港发布有记录以来首次12月雷暴警告",
+      "title_cn": "香港发布有记录以来首次12月雷暴警告",
+      "url": "https://reut.rs/4jDj32p",
+      "pub_raw": "2026-12-09T08:44:38.777Z",
+      "pub_sort_dt": "2026-12-09 16:44:38"
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "恒大香港旧总部在银行更换后更换接管人",
+      "title_cn": "恒大香港旧总部在银行更换后更换接管人",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/evergrande-s-old-hong-kong-hq-changes-receivers-after-bank-shift",
+      "pub_raw": "2026-12-09T08:28:28.729Z",
+      "pub_sort_dt": "2026-12-09 16:28:28"
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "中国对“中情局帮助美国人工智能公司”的报道表示“严重关切”",
+      "title_cn": "中国对“中情局帮助美国人工智能公司”的报道表示“严重关切”",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/china-gravely-concerned-by-report-that-cia-helps-us-ai-firms",
+      "pub_raw": "2026-12-09T07:40:34.757Z",
+      "pub_sort_dt": "2026-12-09 15:40:34"
+    },
+    {
+      "source": "Financial Times",
+      "title_en": "布鲁塞尔将公布“紧急关停机制”及其他遏制中国出口的工具",
+      "title_cn": "布鲁塞尔将公布“紧急关停机制”及其他遏制中国出口的工具",
+      "url": "https://www.ft.com/content/018c21f7-3e9e-473c-8da3-2aea1488c505?syn-25a6b1a6=1",
+      "pub_raw": "2026-12-09T07:40:33.933Z",
+      "pub_sort_dt": "2026-12-09 15:40:33"
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "中国挑战美国支持的主办联合国海洋事务机构的竞标",
+      "title_cn": "中国挑战美国支持的主办联合国海洋事务机构的竞标",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/china-challenges-us-backed-bid-to-host-un-body-overseeing-oceans",
+      "pub_raw": "2026-12-09T07:24:34.038Z",
+      "pub_sort_dt": "2026-12-09 15:24:34"
+    },
+    {
+      "source": "Reuters",
+      "title_en": "台湾批准上海市副市长赴台参加年度城市论坛",
+      "title_cn": "台湾批准上海市副市长赴台参加年度城市论坛",
+      "url": "https://reut.rs/49cl0N2",
+      "pub_raw": "2026-12-09T06:36:33.463Z",
+      "pub_sort_dt": "2026-12-09 14:36:33"
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "中国开发商供股引发36亿美元抛售",
+      "title_cn": "中国开发商供股引发36亿美元抛售",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/chinese-developer-cr-land-seeks-up-to-3-billion-in-rights-issue",
+      "pub_raw": "2026-12-09T06:20:32.133Z",
+      "pub_sort_dt": "2026-12-09 14:20:32"
+    },
+    {
+      "source": "Financial Times",
+      "title_en": "中国冲击2.0正在撼动全球贸易",
+      "title_cn": "中国冲击2.0正在撼动全球贸易",
+      "url": "https://www.ft.com/content/259dcf79-0aec-476c-8e47-1283e2894ee5?syn-25a6b1a6=1",
+      "pub_raw": "2026-12-09T05:16:30.510Z",
+      "pub_sort_dt": "2026-12-09 13:16:30"
+    },
+    {
+      "source": "Financial Times",
+      "title_en": "北京控制南海的企图",
+      "title_cn": "北京控制南海的企图",
+      "url": "https://ig.ft.com/south-china-sea/?syn-25a6b1a6=1",
+      "pub_raw": "2026-12-09T05:16:30.193Z",
+      "pub_sort_dt": "2026-12-09 13:16:30"
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "私人贷款机构施压 Neocloud，要求其放弃中国客户小红书",
+      "title_cn": "私人贷款机构施压 Neocloud，要求其放弃中国客户小红书",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/private-lenders-push-neocloud-to-drop-chinese-client-xiaohongshu",
+      "pub_raw": "2026-12-09T03:40:36.173Z",
+      "pub_sort_dt": "2026-12-09 11:40:36"
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "美国称中国高管为 Megaspeed 转移 AI 芯片",
+      "title_cn": "美国称中国高管为 Megaspeed 转移 AI 芯片",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/us-says-chinese-ceo-worked-with-megaspeed-to-divert-nvidia-chips",
+      "pub_raw": "2026-12-09T02:37:01.393Z",
+      "pub_sort_dt": "2026-12-09 10:37:01"
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "故障发生后，中国提议对电力零售商实施信用评级",
+      "title_cn": "故障发生后，中国提议对电力零售商实施信用评级",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/china-proposes-credit-ratings-for-power-retailers-after-failures",
+      "pub_raw": "2026-12-09T02:20:58.672Z",
+      "pub_sort_dt": "2026-12-09 10:20:58"
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "SK海力士在评估封装业务期间将保留中国工厂",
+      "title_cn": "SK海力士在评估封装业务期间将保留中国工厂",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/sk-hynix-to-keep-china-plant-as-it-reviews-packaging-operations",
+      "pub_raw": "2026-12-09T02:05:01.586Z",
+      "pub_sort_dt": "2026-12-09 10:05:01"
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "俄罗斯购买具有潜在军事用途的中国深海机器人",
+      "title_cn": "俄罗斯购买具有潜在军事用途的中国深海机器人",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/russia-buys-chinese-deep-sea-robots-with-potential-military-use",
+      "pub_raw": "2026-12-09T00:28:40.852Z",
+      "pub_sort_dt": "2026-12-09 08:28:40"
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "中国股市期待重要经济会议带来新的催化因素",
+      "title_cn": "中国股市期待重要经济会议带来新的催化因素",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/chinese-stocks-seek-fresh-catalyst-from-key-economic-meeting",
+      "pub_raw": "2026-12-09T00:28:40.841Z",
+      "pub_sort_dt": "2026-12-09 08:28:40"
+    },
+    {
+      "source": "Financial Times",
+      "title_en": "FirstFT：美国在英伟达芯片走私调查中起诉中国商人",
+      "title_cn": "FirstFT：美国在英伟达芯片走私调查中起诉中国商人",
+      "url": "https://www.ft.com/content/37086e32-a3ba-4c95-96b4-7b2fee6cec4e?syn-25a6b1a6=1",
+      "pub_raw": "2026-12-08T23:24:45.071Z",
+      "pub_sort_dt": "2026-12-09 07:24:45"
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "珍警告称，人工智能正使中国走上实现3万亿美元贸易顺差的道路",
+      "title_cn": "珍警告称，人工智能正使中国走上实现3万亿美元贸易顺差的道路",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/jen-warns-ai-puts-china-on-path-toward-3-trillion-trade-surplus",
+      "pub_raw": "2026-12-08T23:08:51.216Z",
+      "pub_sort_dt": "2026-12-09 07:08:51"
+    },
     {
       "source": "Bloomberg",
       "title_en": "美国称，英伟达芯片被中国高管转移",
@@ -99,240 +251,240 @@
       "url": "https://www.bloomberg.com/news/newsletters/2026-12-08/nvidia-chips-diverted-by-chinese-executive-us-says",
       "pub_raw": "2026-12-08T21:48:38.776Z",
       "pub_sort_dt": "2026-12-09 05:48:38"
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "美国称，中国籍CEO代表Megaspeed转移AI芯片",
-      "title_cn": "美国称，中国籍CEO代表Megaspeed转移AI芯片",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-08/us-says-chinese-ceo-worked-with-megaspeed-to-divert-nvidia-chips",
-      "pub_raw": "2026-12-08T21:16:55.858Z",
-      "pub_sort_dt": "2026-12-09 05:16:55"
-    },
-    {
-      "source": "Reuters",
-      "title_en": "肯尼亚与中国签署2.5亿美元公路扩建贷款协议",
-      "title_cn": "肯尼亚与中国签署2.5亿美元公路扩建贷款协议",
-      "url": "https://reut.rs/4fijGfa",
-      "pub_raw": "2026-12-08T19:40:51.465Z",
-      "pub_sort_dt": "2026-12-09 03:40:51"
-    },
-    {
-      "source": "Reuters",
-      "title_en": "印度允许炼油商使用中国船舶进口海湾地区的石油和天然气",
-      "title_cn": "印度允许炼油商使用中国船舶进口海湾地区的石油和天然气",
-      "url": "https://reut.rs/4Afgad8",
-      "pub_raw": "2026-12-08T18:52:47.824Z",
-      "pub_sort_dt": "2026-12-09 02:52:47"
-    },
-    {
-      "source": "Financial Times",
-      "title_en": "SEC 指控多名经纪商涉嫌欺诈，案件与所谓的中国“拉高出货”骗局有关",
-      "title_cn": "SEC 指控多名经纪商涉嫌欺诈，案件与所谓的中国“拉高出货”骗局有关",
-      "url": "https://www.ft.com/content/908eaa19-36c4-443a-9bbb-63083a7e97bf?syn-25a6b1a6=1",
-      "pub_raw": "2026-12-08T18:36:58.780Z",
-      "pub_sort_dt": "2026-12-09 02:36:58"
-    },
-    {
-      "source": "The Economist",
-      "title_en": "改革正让中国法院更加公正，AI也在助力",
-      "title_cn": "改革正让中国法院更加公正，AI也在助力",
-      "url": "https://www.economist.com/china/2026/12/08/reforms-are-making-chinas-courts-more-just-ai-is-helping-too",
-      "pub_raw": "2026-12-08T18:20:40.502Z",
-      "pub_sort_dt": "2026-12-09 02:20:40"
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "为什么印度股市持续跑赢中国",
-      "title_cn": "为什么印度股市持续跑赢中国",
-      "url": "https://www.bloomberg.com/opinion/articles/2026-12-08/why-india-keeps-beating-china-in-stocks",
-      "pub_raw": "2026-12-08T18:20:40.488Z",
-      "pub_sort_dt": "2026-12-09 02:20:40"
-    },
-    {
-      "source": "Wall Street Journal",
-      "title_en": "美国指控中国高管帮助 Megaspeed 转运英伟达芯片",
-      "title_cn": "美国指控中国高管帮助 Megaspeed 转运英伟达芯片",
-      "url": "https://on.wsj.com/3XyJwW3",
-      "pub_raw": "2026-12-08T17:48:40.565Z",
-      "pub_sort_dt": "2026-12-09 01:48:40"
-    },
-    {
-      "source": "Reuters",
-      "title_en": "独家：消息人士称，大众汽车董事会在是否于欧洲使用中国软件的问题上意见分歧",
-      "title_cn": "独家：消息人士称，大众汽车董事会在是否于欧洲使用中国软件的问题上意见分歧",
-      "url": "https://reut.rs/4jBTVHX",
-      "pub_raw": "2026-12-08T17:16:53.334Z",
-      "pub_sort_dt": "2026-12-09 01:16:53"
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "《纽约时报》称，Megaspeed高管与中国间谍机构有联系",
-      "title_cn": "《纽约时报》称，Megaspeed高管与中国间谍机构有联系",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-08/megaspeed-executives-in-touch-with-chinese-spy-agency-nyt-says",
-      "pub_raw": "2026-12-08T16:44:38.467Z",
-      "pub_sort_dt": "2026-12-09 00:44:38"
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "紧急：美国起诉书称，一名代表 Megaspeed 行事的中国 CEO 将英伟达 AI 芯片转运至中国",
-      "title_cn": "紧急：美国起诉书称，一名代表 Megaspeed 行事的中国 CEO 将英伟达 AI 芯片转运至中国",
-      "url": "https://www.bloomberg.com/en/news/thp/2026-12-08/ap-newsalert-chinese-ceo-working-with-megaspeed-conspired-to-divert-nvidia-s-high-powered-ai-chips-to-china-a-us-indictment",
-      "pub_raw": "2026-12-08T16:44:38.463Z",
-      "pub_sort_dt": "2026-12-09 00:44:38"
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "印度解除对中国油轮进口海湾石油的限制",
-      "title_cn": "印度解除对中国油轮进口海湾石油的限制",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-08/india-lifts-curbs-on-chinese-tankers-for-gulf-oil-imports",
-      "pub_raw": "2026-12-08T16:13:07.715Z",
-      "pub_sort_dt": "2026-12-09 00:13:07"
-    },
-    {
-      "source": "Reuters",
-      "title_en": "香港银行监管机构敦促银行为量子威胁做好准备",
-      "title_cn": "香港银行监管机构敦促银行为量子威胁做好准备",
-      "url": "https://reut.rs/4fr9EbE",
-      "pub_raw": "2026-12-08T16:13:07.648Z",
-      "pub_sort_dt": "2026-12-09 00:13:07"
-    },
-    {
-      "source": "Reuters",
-      "title_en": "独家：消息人士称，中国专家在一家由受美国制裁的航空航天公司运营的伊朗工厂安装了设备",
-      "title_cn": "独家：消息人士称，中国专家在一家由受美国制裁的航空航天公司运营的伊朗工厂安装了设备",
-      "url": "https://reut.rs/4tMyqbZ",
-      "pub_raw": "2026-12-08T15:57:07.689Z",
-      "pub_sort_dt": "2026-12-08 23:57:07"
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "波兰总理称，欧盟态度强硬之际，中国迫切希望避免贸易战",
-      "title_cn": "波兰总理称，欧盟态度强硬之际，中国迫切希望避免贸易战",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-08/xi-calls-for-stronger-dialogue-with-poland-amid-global-turmoil",
-      "pub_raw": "2026-12-08T14:53:05.046Z",
-      "pub_sort_dt": "2026-12-08 22:53:05"
-    },
-    {
-      "source": "Reuters",
-      "title_en": "消息人士称，中国12月汽油出口可能反弹，柴油出口保持稳定",
-      "title_cn": "消息人士称，中国12月汽油出口可能反弹，柴油出口保持稳定",
-      "url": "https://reut.rs/4l0USMd",
-      "pub_raw": "2026-12-08T14:04:49.126Z",
-      "pub_sort_dt": "2026-12-08 22:04:49"
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "中国开发商华润置地拟通过供股筹资至多30亿美元",
-      "title_cn": "中国开发商华润置地拟通过供股筹资至多30亿美元",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-08/chinese-developer-cr-land-seeks-up-to-3-billion-in-rights-issue",
-      "pub_raw": "2026-12-08T13:32:38.901Z",
-      "pub_sort_dt": "2026-12-08 21:32:38"
-    },
-    {
-      "source": "Reuters",
-      "title_en": "台湾首批新型美国制造“SkyGuardian”无人机正式服役",
-      "title_cn": "台湾首批新型美国制造“SkyGuardian”无人机正式服役",
-      "url": "https://reut.rs/4AeEY4X",
-      "pub_raw": "2026-12-08T12:28:44.363Z",
-      "pub_sort_dt": "2026-12-08 20:28:44"
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "国会推动禁止中国汽车，理由是对汽车制造商及国家安全的担忧",
-      "title_cn": "国会推动禁止中国汽车，理由是对汽车制造商及国家安全的担忧",
-      "url": "https://www.bloomberg.com/news/newsletters/2026-12-08/congress-pushes-to-ban-chinese-cars-over-automaker-national-security-concerns",
-      "pub_raw": "2026-12-08T12:12:40.919Z",
-      "pub_sort_dt": "2026-12-08 20:12:40"
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "欧盟与中国的贸易关系",
-      "title_cn": "欧盟与中国的贸易关系",
-      "url": "https://www.bloomberg.com/news/newsletters/2026-12-08/eu-and-china-trade-relationship",
-      "pub_raw": "2026-12-08T12:12:40.902Z",
-      "pub_sort_dt": "2026-12-08 20:12:40"
     }
   ],
   "news": [
     {
       "source": "China Buzzing",
-      "title_en": "卫星图像揭示中国空天飞机载荷舱内部 - SpaceNews",
-      "title_cn": "卫星图像揭示中国空天飞机载荷舱内部 - SpaceNews",
-      "url": "https://spacenews.com/satellite-imagery-reveals-interior-of-chinas-spaceplane-payload-bay/",
-      "pub_raw": "2026-12-08T19:14:06.000Z",
-      "pub_sort_dt": "2026-12-09 03:14:06"
+      "title_en": "中国对中情局帮助美国人工智能公司一事的报道“深感担忧” - Bloomberg",
+      "title_cn": "中国对中情局帮助美国人工智能公司一事的报道“深感担忧” - Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/china-gravely-concerned-by-report-that-cia-helps-us-ai-firms",
+      "pub_raw": "2026-12-09T07:27:00.000Z",
+      "pub_sort_dt": "2026-12-09 15:27:00"
     },
     {
       "source": "China Buzzing",
-      "title_en": "与 Megaspeed 有关联的高管被控将价值数十亿美元的 Nvidia 芯片转运至中国 - BBC",
-      "title_cn": "与 Megaspeed 有关联的高管被控将价值数十亿美元的 Nvidia 芯片转运至中国 - BBC",
-      "url": "https://www.bbc.com/news/articles/cm3wg2131z7yo",
-      "pub_raw": "2026-12-08T18:58:15.000Z",
-      "pub_sort_dt": "2026-12-09 02:58:15"
+      "title_en": "中国、俄罗斯和蒙古国承诺抵制“外部干涉” - South China Morning Post",
+      "title_cn": "中国、俄罗斯和蒙古国承诺抵制“外部干涉” - South China Morning Post",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3377406/china-russia-and-mongolia-pledge-resist-external-interference-and-boost-connectivity",
+      "pub_raw": "2026-12-09T07:11:30.000Z",
+      "pub_sort_dt": "2026-12-09 15:11:30"
     },
     {
       "source": "China Buzzing",
-      "title_en": "曾与 Megaspeed 合作的高管被控将 Nvidia 技术转移至中国 - CBS News",
-      "title_cn": "曾与 Megaspeed 合作的高管被控将 Nvidia 技术转移至中国 - CBS News",
-      "url": "https://www.cbsnews.com/news/chinese-executive-indictment-megaspeed-diverting-chips-china/",
-      "pub_raw": "2026-12-08T18:41:00.000Z",
-      "pub_sort_dt": "2026-12-09 02:41:00"
+      "title_en": "中国经济的得与失 - The Economist",
+      "title_cn": "中国经济的得与失 - The Economist",
+      "url": "https://www.economist.com/the-world-in-brief/2026/12/09/19ba1495-64ff-4b9d-9f59-bb69aa461f2d",
+      "pub_raw": "2026-12-09T06:48:35.000Z",
+      "pub_sort_dt": "2026-12-09 14:48:35"
     },
     {
       "source": "China Buzzing",
-      "title_en": "独家：美国官员及其妻子称，中国在特朗普与习近平会晤前秘密审判美国地震学家 - Reuters",
-      "title_cn": "独家：美国官员及其妻子称，中国在特朗普与习近平会晤前秘密审判美国地震学家 - Reuters",
-      "url": "https://www.reuters.com/world/us/china-secretly-tries-us-seismologist-ahead-trump-xi-meeting-us-officials-wife-2026-12-08/",
-      "pub_raw": "2026-12-08T17:51:43.000Z",
-      "pub_sort_dt": "2026-12-09 01:51:43"
+      "title_en": "中国在航展上展示蜂群无人机和攻击无人机，各方对手评估其能力 - Reuters",
+      "title_cn": "中国在航展上展示蜂群无人机和攻击无人机，各方对手评估其能力 - Reuters",
+      "url": "https://www.reuters.com/business/aerospace-defense/china-displays-swarm-strike-drones-air-show-rivals-assess-capabilities-2026-12-09/",
+      "pub_raw": "2026-12-09T06:39:43.000Z",
+      "pub_sort_dt": "2026-12-09 14:39:43"
     },
     {
       "source": "China Buzzing",
-      "title_en": "改革正让中国法院更加公正，人工智能也在助力 - The Economist",
-      "title_cn": "改革正让中国法院更加公正，人工智能也在助力 - The Economist",
-      "url": "https://www.economist.com/china/2026/12/08/reforms-are-making-chinas-courts-more-just-ai-is-helping-too",
-      "pub_raw": "2026-12-08T17:28:02.000Z",
-      "pub_sort_dt": "2026-12-09 01:28:02"
+      "title_en": "华发困境凸显中国受房地产冲击地方政府的债务风险 - Reuters",
+      "title_cn": "华发困境凸显中国受房地产冲击地方政府的债务风险 - Reuters",
+      "url": "https://www.reuters.com/business/finance/huafa-woes-spotlight-debt-risks-chinas-property-hit-local-governments-2026-12-09/",
+      "pub_raw": "2026-12-09T05:01:25.000Z",
+      "pub_sort_dt": "2026-12-09 13:01:25"
     },
     {
       "source": "China Buzzing",
-      "title_en": "中俄在北京会谈中承诺加强安全合作 - Al Jazeera",
-      "title_cn": "中俄在北京会谈中承诺加强安全合作 - Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/8/china-and-russia-pledge-closer-security-ties-at-beijing-talks",
-      "pub_raw": "2026-12-08T17:16:46.000Z",
-      "pub_sort_dt": "2026-12-09 01:16:46"
+      "title_en": "欧盟将公布应对与中国贸易战的“紧急制动”机制 - Al Jazeera",
+      "title_cn": "欧盟将公布应对与中国贸易战的“紧急制动”机制 - Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/9/eu-set-to-unveil-kill-switch-in-case-of-trade-war-with-china",
+      "pub_raw": "2026-12-09T04:45:30.000Z",
+      "pub_sort_dt": "2026-12-09 12:45:30"
     },
     {
       "source": "China Buzzing",
-      "title_en": "中国展示新型反潜能力，力求保护航空母舰 - Defense News",
-      "title_cn": "中国展示新型反潜能力，力求保护航空母舰 - Defense News",
-      "url": "https://www.defensenews.com/global/asia-pacific/2026/12/08/china-unveils-new-submarine-hunting-capabilities-as-it-seeks-to-protect-aircraft-carriers/",
-      "pub_raw": "2026-12-08T17:09:06.000Z",
-      "pub_sort_dt": "2026-12-09 01:09:06"
+      "title_en": "国内需求持续低迷，中国通胀势头减弱 - WSJ",
+      "title_cn": "国内需求持续低迷，中国通胀势头减弱 - WSJ",
+      "url": "https://www.wsj.com/economy/chinas-inflationary-momentum-fades-as-domestic-demand-stays-subdued-4fba88d6",
+      "pub_raw": "2026-12-09T04:28:00.000Z",
+      "pub_sort_dt": "2026-12-09 12:28:00"
     },
     {
       "source": "China Buzzing",
-      "title_en": "波兰总理图斯克在北京会谈中与中国国家主席习近平谈及乌克兰和贸易 - U.S. News & World Report",
-      "title_cn": "波兰总理图斯克在北京会谈中与中国国家主席习近平谈及乌克兰和贸易 - U.S. News & World Report",
-      "url": "https://www.usnews.com/news/world/articles/2026-12-08/polands-tusk-raises-ukraine-trade-with-chinas-xi-in-beijing-talks",
-      "pub_raw": "2026-12-08T15:28:26.000Z",
-      "pub_sort_dt": "2026-12-08 23:28:26"
+      "title_en": "中国人民解放军在全国性行动中针对失势官员的“有害影响” - South China Morning Post",
+      "title_cn": "中国人民解放军在全国性行动中针对失势官员的“有害影响” - South China Morning Post",
+      "url": "https://www.scmp.com/news/china/politics/article/3377289/pla-targets-pernicious-influence-disgraced-officials-china-wide-campaign",
+      "pub_raw": "2026-12-09T04:00:10.000Z",
+      "pub_sort_dt": "2026-12-09 12:00:10"
     },
     {
       "source": "China Buzzing",
-      "title_en": "攻击卫星新图像凸显中国太空领域的快速进步 - The New York Times",
-      "title_cn": "攻击卫星新图像凸显中国太空领域的快速进步 - The New York Times",
-      "url": "https://www.nytimes.com/2026/12/08/us/politics/china-attack-satellite-space.html",
-      "pub_raw": "2026-12-08T14:59:04.000Z",
-      "pub_sort_dt": "2026-12-08 22:59:04"
+      "title_en": "美国众议院将审议包含对华芯片新限制的国防法案 - Reuters",
+      "title_cn": "美国众议院将审议包含对华芯片新限制的国防法案 - Reuters",
+      "url": "https://www.reuters.com/world/us-house-set-consider-defense-bill-with-new-china-chip-restrictions-2026-12-09/",
+      "pub_raw": "2026-12-09T03:32:57.000Z",
+      "pub_sort_dt": "2026-12-09 11:32:57"
     },
     {
       "source": "China Buzzing",
-      "title_en": "Polymarket清洗：习近平的竞争对手任由他的市场摆布 - Newsweek",
-      "title_cn": "Polymarket清洗：习近平的竞争对手任由他的市场摆布 - Newsweek",
-      "url": "https://www.newsweek.com/polymarket-purge-rivals-to-xi-are-at-mercy-of-his-market-12803875",
-      "pub_raw": "2026-12-08T14:55:00.000Z",
-      "pub_sort_dt": "2026-12-08 22:55:00"
+      "title_en": "路透社：中美领导人会晤前，中国秘密审判地震学家 - CNBC",
+      "title_cn": "路透社：中美领导人会晤前，中国秘密审判地震学家 - CNBC",
+      "url": "https://www.cnbc.com/2026/12/09/china-us-seismologist-trump-xi-meeting-.html",
+      "pub_raw": "2026-12-09T02:25:00.000Z",
+      "pub_sort_dt": "2026-12-09 10:25:00"
+    },
+    {
+      "source": "Reuters",
+      "title_en": "致命洪灾发生数月后，中国恢复签发西藏日喀则边境地区通行证",
+      "title_cn": "致命洪灾发生数月后，中国恢复签发西藏日喀则边境地区通行证",
+      "url": "https://reut.rs/4k39fP3",
+      "pub_raw": "2026-12-09T09:16:46.967Z",
+      "pub_sort_dt": "2026-12-09 17:16:46"
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "中国供应过剩加剧油价下跌，通胀降温",
+      "title_cn": "中国供应过剩加剧油价下跌，通胀降温",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/china-s-producer-inflation-cools-for-first-time-in-four-months",
+      "pub_raw": "2026-12-09T08:44:38.809Z",
+      "pub_sort_dt": "2026-12-09 16:44:38"
+    },
+    {
+      "source": "Reuters",
+      "title_en": "香港发布有记录以来首次12月雷暴警告",
+      "title_cn": "香港发布有记录以来首次12月雷暴警告",
+      "url": "https://reut.rs/4jDj32p",
+      "pub_raw": "2026-12-09T08:44:38.777Z",
+      "pub_sort_dt": "2026-12-09 16:44:38"
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "恒大香港旧总部在银行更换后更换接管人",
+      "title_cn": "恒大香港旧总部在银行更换后更换接管人",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/evergrande-s-old-hong-kong-hq-changes-receivers-after-bank-shift",
+      "pub_raw": "2026-12-09T08:28:28.729Z",
+      "pub_sort_dt": "2026-12-09 16:28:28"
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "中国对“中情局帮助美国人工智能公司”的报道表示“严重关切”",
+      "title_cn": "中国对“中情局帮助美国人工智能公司”的报道表示“严重关切”",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/china-gravely-concerned-by-report-that-cia-helps-us-ai-firms",
+      "pub_raw": "2026-12-09T07:40:34.757Z",
+      "pub_sort_dt": "2026-12-09 15:40:34"
+    },
+    {
+      "source": "Financial Times",
+      "title_en": "布鲁塞尔将公布“紧急关停机制”及其他遏制中国出口的工具",
+      "title_cn": "布鲁塞尔将公布“紧急关停机制”及其他遏制中国出口的工具",
+      "url": "https://www.ft.com/content/018c21f7-3e9e-473c-8da3-2aea1488c505?syn-25a6b1a6=1",
+      "pub_raw": "2026-12-09T07:40:33.933Z",
+      "pub_sort_dt": "2026-12-09 15:40:33"
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "中国挑战美国支持的主办联合国海洋事务机构的竞标",
+      "title_cn": "中国挑战美国支持的主办联合国海洋事务机构的竞标",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/china-challenges-us-backed-bid-to-host-un-body-overseeing-oceans",
+      "pub_raw": "2026-12-09T07:24:34.038Z",
+      "pub_sort_dt": "2026-12-09 15:24:34"
+    },
+    {
+      "source": "Reuters",
+      "title_en": "台湾批准上海市副市长赴台参加年度城市论坛",
+      "title_cn": "台湾批准上海市副市长赴台参加年度城市论坛",
+      "url": "https://reut.rs/49cl0N2",
+      "pub_raw": "2026-12-09T06:36:33.463Z",
+      "pub_sort_dt": "2026-12-09 14:36:33"
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "中国开发商供股引发36亿美元抛售",
+      "title_cn": "中国开发商供股引发36亿美元抛售",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/chinese-developer-cr-land-seeks-up-to-3-billion-in-rights-issue",
+      "pub_raw": "2026-12-09T06:20:32.133Z",
+      "pub_sort_dt": "2026-12-09 14:20:32"
+    },
+    {
+      "source": "Financial Times",
+      "title_en": "中国冲击2.0正在撼动全球贸易",
+      "title_cn": "中国冲击2.0正在撼动全球贸易",
+      "url": "https://www.ft.com/content/259dcf79-0aec-476c-8e47-1283e2894ee5?syn-25a6b1a6=1",
+      "pub_raw": "2026-12-09T05:16:30.510Z",
+      "pub_sort_dt": "2026-12-09 13:16:30"
+    },
+    {
+      "source": "Financial Times",
+      "title_en": "北京控制南海的企图",
+      "title_cn": "北京控制南海的企图",
+      "url": "https://ig.ft.com/south-china-sea/?syn-25a6b1a6=1",
+      "pub_raw": "2026-12-09T05:16:30.193Z",
+      "pub_sort_dt": "2026-12-09 13:16:30"
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "私人贷款机构施压 Neocloud，要求其放弃中国客户小红书",
+      "title_cn": "私人贷款机构施压 Neocloud，要求其放弃中国客户小红书",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/private-lenders-push-neocloud-to-drop-chinese-client-xiaohongshu",
+      "pub_raw": "2026-12-09T03:40:36.173Z",
+      "pub_sort_dt": "2026-12-09 11:40:36"
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "美国称中国高管为 Megaspeed 转移 AI 芯片",
+      "title_cn": "美国称中国高管为 Megaspeed 转移 AI 芯片",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/us-says-chinese-ceo-worked-with-megaspeed-to-divert-nvidia-chips",
+      "pub_raw": "2026-12-09T02:37:01.393Z",
+      "pub_sort_dt": "2026-12-09 10:37:01"
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "故障发生后，中国提议对电力零售商实施信用评级",
+      "title_cn": "故障发生后，中国提议对电力零售商实施信用评级",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/china-proposes-credit-ratings-for-power-retailers-after-failures",
+      "pub_raw": "2026-12-09T02:20:58.672Z",
+      "pub_sort_dt": "2026-12-09 10:20:58"
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "SK海力士在评估封装业务期间将保留中国工厂",
+      "title_cn": "SK海力士在评估封装业务期间将保留中国工厂",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/sk-hynix-to-keep-china-plant-as-it-reviews-packaging-operations",
+      "pub_raw": "2026-12-09T02:05:01.586Z",
+      "pub_sort_dt": "2026-12-09 10:05:01"
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "俄罗斯购买具有潜在军事用途的中国深海机器人",
+      "title_cn": "俄罗斯购买具有潜在军事用途的中国深海机器人",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/russia-buys-chinese-deep-sea-robots-with-potential-military-use",
+      "pub_raw": "2026-12-09T00:28:40.852Z",
+      "pub_sort_dt": "2026-12-09 08:28:40"
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "中国股市期待重要经济会议带来新的催化因素",
+      "title_cn": "中国股市期待重要经济会议带来新的催化因素",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/chinese-stocks-seek-fresh-catalyst-from-key-economic-meeting",
+      "pub_raw": "2026-12-09T00:28:40.841Z",
+      "pub_sort_dt": "2026-12-09 08:28:40"
+    },
+    {
+      "source": "Financial Times",
+      "title_en": "FirstFT：美国在英伟达芯片走私调查中起诉中国商人",
+      "title_cn": "FirstFT：美国在英伟达芯片走私调查中起诉中国商人",
+      "url": "https://www.ft.com/content/37086e32-a3ba-4c95-96b4-7b2fee6cec4e?syn-25a6b1a6=1",
+      "pub_raw": "2026-12-08T23:24:45.071Z",
+      "pub_sort_dt": "2026-12-09 07:24:45"
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "珍警告称，人工智能正使中国走上实现3万亿美元贸易顺差的道路",
+      "title_cn": "珍警告称，人工智能正使中国走上实现3万亿美元贸易顺差的道路",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/jen-warns-ai-puts-china-on-path-toward-3-trillion-trade-surplus",
+      "pub_raw": "2026-12-08T23:08:51.216Z",
+      "pub_sort_dt": "2026-12-09 07:08:51"
     },
     {
       "source": "Bloomberg",
@@ -341,158 +493,6 @@
       "url": "https://www.bloomberg.com/news/newsletters/2026-12-08/nvidia-chips-diverted-by-chinese-executive-us-says",
       "pub_raw": "2026-12-08T21:48:38.776Z",
       "pub_sort_dt": "2026-12-09 05:48:38"
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "美国称，中国籍CEO代表Megaspeed转移AI芯片",
-      "title_cn": "美国称，中国籍CEO代表Megaspeed转移AI芯片",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-08/us-says-chinese-ceo-worked-with-megaspeed-to-divert-nvidia-chips",
-      "pub_raw": "2026-12-08T21:16:55.858Z",
-      "pub_sort_dt": "2026-12-09 05:16:55"
-    },
-    {
-      "source": "Reuters",
-      "title_en": "肯尼亚与中国签署2.5亿美元公路扩建贷款协议",
-      "title_cn": "肯尼亚与中国签署2.5亿美元公路扩建贷款协议",
-      "url": "https://reut.rs/4fijGfa",
-      "pub_raw": "2026-12-08T19:40:51.465Z",
-      "pub_sort_dt": "2026-12-09 03:40:51"
-    },
-    {
-      "source": "Reuters",
-      "title_en": "印度允许炼油商使用中国船舶进口海湾地区的石油和天然气",
-      "title_cn": "印度允许炼油商使用中国船舶进口海湾地区的石油和天然气",
-      "url": "https://reut.rs/4Afgad8",
-      "pub_raw": "2026-12-08T18:52:47.824Z",
-      "pub_sort_dt": "2026-12-09 02:52:47"
-    },
-    {
-      "source": "Financial Times",
-      "title_en": "SEC 指控多名经纪商涉嫌欺诈，案件与所谓的中国“拉高出货”骗局有关",
-      "title_cn": "SEC 指控多名经纪商涉嫌欺诈，案件与所谓的中国“拉高出货”骗局有关",
-      "url": "https://www.ft.com/content/908eaa19-36c4-443a-9bbb-63083a7e97bf?syn-25a6b1a6=1",
-      "pub_raw": "2026-12-08T18:36:58.780Z",
-      "pub_sort_dt": "2026-12-09 02:36:58"
-    },
-    {
-      "source": "The Economist",
-      "title_en": "改革正让中国法院更加公正，AI也在助力",
-      "title_cn": "改革正让中国法院更加公正，AI也在助力",
-      "url": "https://www.economist.com/china/2026/12/08/reforms-are-making-chinas-courts-more-just-ai-is-helping-too",
-      "pub_raw": "2026-12-08T18:20:40.502Z",
-      "pub_sort_dt": "2026-12-09 02:20:40"
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "为什么印度股市持续跑赢中国",
-      "title_cn": "为什么印度股市持续跑赢中国",
-      "url": "https://www.bloomberg.com/opinion/articles/2026-12-08/why-india-keeps-beating-china-in-stocks",
-      "pub_raw": "2026-12-08T18:20:40.488Z",
-      "pub_sort_dt": "2026-12-09 02:20:40"
-    },
-    {
-      "source": "Wall Street Journal",
-      "title_en": "美国指控中国高管帮助 Megaspeed 转运英伟达芯片",
-      "title_cn": "美国指控中国高管帮助 Megaspeed 转运英伟达芯片",
-      "url": "https://on.wsj.com/3XyJwW3",
-      "pub_raw": "2026-12-08T17:48:40.565Z",
-      "pub_sort_dt": "2026-12-09 01:48:40"
-    },
-    {
-      "source": "Reuters",
-      "title_en": "独家：消息人士称，大众汽车董事会在是否于欧洲使用中国软件的问题上意见分歧",
-      "title_cn": "独家：消息人士称，大众汽车董事会在是否于欧洲使用中国软件的问题上意见分歧",
-      "url": "https://reut.rs/4jBTVHX",
-      "pub_raw": "2026-12-08T17:16:53.334Z",
-      "pub_sort_dt": "2026-12-09 01:16:53"
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "《纽约时报》称，Megaspeed高管与中国间谍机构有联系",
-      "title_cn": "《纽约时报》称，Megaspeed高管与中国间谍机构有联系",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-08/megaspeed-executives-in-touch-with-chinese-spy-agency-nyt-says",
-      "pub_raw": "2026-12-08T16:44:38.467Z",
-      "pub_sort_dt": "2026-12-09 00:44:38"
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "紧急：美国起诉书称，一名代表 Megaspeed 行事的中国 CEO 将英伟达 AI 芯片转运至中国",
-      "title_cn": "紧急：美国起诉书称，一名代表 Megaspeed 行事的中国 CEO 将英伟达 AI 芯片转运至中国",
-      "url": "https://www.bloomberg.com/en/news/thp/2026-12-08/ap-newsalert-chinese-ceo-working-with-megaspeed-conspired-to-divert-nvidia-s-high-powered-ai-chips-to-china-a-us-indictment",
-      "pub_raw": "2026-12-08T16:44:38.463Z",
-      "pub_sort_dt": "2026-12-09 00:44:38"
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "印度解除对中国油轮进口海湾石油的限制",
-      "title_cn": "印度解除对中国油轮进口海湾石油的限制",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-08/india-lifts-curbs-on-chinese-tankers-for-gulf-oil-imports",
-      "pub_raw": "2026-12-08T16:13:07.715Z",
-      "pub_sort_dt": "2026-12-09 00:13:07"
-    },
-    {
-      "source": "Reuters",
-      "title_en": "香港银行监管机构敦促银行为量子威胁做好准备",
-      "title_cn": "香港银行监管机构敦促银行为量子威胁做好准备",
-      "url": "https://reut.rs/4fr9EbE",
-      "pub_raw": "2026-12-08T16:13:07.648Z",
-      "pub_sort_dt": "2026-12-09 00:13:07"
-    },
-    {
-      "source": "Reuters",
-      "title_en": "独家：消息人士称，中国专家在一家由受美国制裁的航空航天公司运营的伊朗工厂安装了设备",
-      "title_cn": "独家：消息人士称，中国专家在一家由受美国制裁的航空航天公司运营的伊朗工厂安装了设备",
-      "url": "https://reut.rs/4tMyqbZ",
-      "pub_raw": "2026-12-08T15:57:07.689Z",
-      "pub_sort_dt": "2026-12-08 23:57:07"
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "波兰总理称，欧盟态度强硬之际，中国迫切希望避免贸易战",
-      "title_cn": "波兰总理称，欧盟态度强硬之际，中国迫切希望避免贸易战",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-08/xi-calls-for-stronger-dialogue-with-poland-amid-global-turmoil",
-      "pub_raw": "2026-12-08T14:53:05.046Z",
-      "pub_sort_dt": "2026-12-08 22:53:05"
-    },
-    {
-      "source": "Reuters",
-      "title_en": "消息人士称，中国12月汽油出口可能反弹，柴油出口保持稳定",
-      "title_cn": "消息人士称，中国12月汽油出口可能反弹，柴油出口保持稳定",
-      "url": "https://reut.rs/4l0USMd",
-      "pub_raw": "2026-12-08T14:04:49.126Z",
-      "pub_sort_dt": "2026-12-08 22:04:49"
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "中国开发商华润置地拟通过供股筹资至多30亿美元",
-      "title_cn": "中国开发商华润置地拟通过供股筹资至多30亿美元",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-08/chinese-developer-cr-land-seeks-up-to-3-billion-in-rights-issue",
-      "pub_raw": "2026-12-08T13:32:38.901Z",
-      "pub_sort_dt": "2026-12-08 21:32:38"
-    },
-    {
-      "source": "Reuters",
-      "title_en": "台湾首批新型美国制造“SkyGuardian”无人机正式服役",
-      "title_cn": "台湾首批新型美国制造“SkyGuardian”无人机正式服役",
-      "url": "https://reut.rs/4AeEY4X",
-      "pub_raw": "2026-12-08T12:28:44.363Z",
-      "pub_sort_dt": "2026-12-08 20:28:44"
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "国会推动禁止中国汽车，理由是对汽车制造商及国家安全的担忧",
-      "title_cn": "国会推动禁止中国汽车，理由是对汽车制造商及国家安全的担忧",
-      "url": "https://www.bloomberg.com/news/newsletters/2026-12-08/congress-pushes-to-ban-chinese-cars-over-automaker-national-security-concerns",
-      "pub_raw": "2026-12-08T12:12:40.919Z",
-      "pub_sort_dt": "2026-12-08 20:12:40"
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "欧盟与中国的贸易关系",
-      "title_cn": "欧盟与中国的贸易关系",
-      "url": "https://www.bloomberg.com/news/newsletters/2026-12-08/eu-and-china-trade-relationship",
-      "pub_raw": "2026-12-08T12:12:40.902Z",
-      "pub_sort_dt": "2026-12-08 20:12:40"
     }
   ]
 }
